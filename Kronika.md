@@ -332,7 +332,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 ### Ile osób mieszkało w Drzonowie?
 
-*Do 1910 roku liczymy razem wieś, dwór i folwarki*
+*Do 1910 roku liczymy razem wieś, dwór i folwarki, potem całą gminę*
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
@@ -348,6 +348,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1925 | 425 | Cała gmina. [11](http://poewangelicku.pl/przewodnik/dziedzictwo/drzonowo.html) |
 | 1933 | 394 | Spis powszechny. Cała gmina. [77](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 495 | 114 gospodarstw domowych. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) [77](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 2002 | 372 | Spis powszechny, najpewniej razem z okolicznymi osadami. [78](https://www.polskawliczbach.pl/wies_Drzonowo_bialy_bor_zachodniopomorskie) |
+| 2021 | 367 | Spis powszechny, najpewniej razem z okolicznymi osadami. [78](https://www.polskawliczbach.pl/wies_Drzonowo_bialy_bor_zachodniopomorskie) |
 | dziś | ok. 190 | Za Wikipedią. [54](https://pl.wikipedia.org/wiki/Drzonowo_(powiat_szczecinecki)) |
 
 ### Imiona i nazwiska
@@ -398,7 +400,7 @@ Miejscowości o nazwie Schönau było bardzo dużo. Zawsze sprawdzaj, czy obok 
 
 Polska nazwa Drzonowo też się powtarza. Ta wieś leży dziś w gminie Biały Bór, w powiecie szczecineckim. Do końca 1957 roku należała do powiatu człuchowskiego. [53](https://pl.wikipedia.org/wiki/Drzonowo_(gromada))
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [78](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [79](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -729,7 +731,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 77. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Schönau: 1925: 432, 1933: 394, 1939: 495. — Sprawdzono ze źródłem · XII 2026
 
-78. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+78. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Drzonowo_bialy_bor_zachodniopomorskie) · PL  
+   Mieszkańcy w spisach powszechnych: 372 w 2002 roku i 367 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
+
+79. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
