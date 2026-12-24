@@ -80,7 +80,7 @@ Nagłówek tabeli i wiersz wsi. Kościół luterański, macierzysty dla Dyminka
 
 ### Mimo sprzeciwu pastora
 
-Mieszkańcy osady Wehnershof należeli do tej samej parafii. W 1818 roku kilku gospodarzy zbudowało sobie własny, mały i drewniany. Kronikarz zapisał, że zrobili to „mimo protestu pastora ze Schönau”. [10](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up) Dziś to [Międzybórz](https://adamzorib.github.io/miedzyborz/).
+Mieszkańcy osady Wehnershof należeli do tej samej parafii. W 1818 roku kilku gospodarzy zbudowało sobie własny kościół, mały i drewniany. Kronikarz zapisał, że zrobili to „mimo protestu pastora ze Schönau”. [10](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up) Dziś to [Międzybórz](https://adamzorib.github.io/miedzyborz/).
 
 ### Ułan o dwóch miejscach urodzenia
 
@@ -184,7 +184,7 @@ Około północy przed wieś dotarły czołgi radzieckiej 18. Brygady Pancernej 
 
 ### Drzonowo
 
-Polską nazwę ogłoszono w 1947 roku. [51](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) Rok później wykaz gromad podał też nowe nazwy folwarków: Karolówka i Dąbrówka. [52](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120) Od 1954 do końca 1971 roku działała gromada Drzonowo. W 1958 roku przeniesiono ją do powiatu szczecineckiego. [53](https://pl.wikipedia.org/wiki/Drzonowo_(gromada))
+Polską nazwę ogłoszono w 1947 roku. [51](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) Rok później wykaz gromad podał też nowe nazwy folwarków: Karolówka, dziś Karolewo, i Dąbrówka. [52](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120) [69](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106176344) Od 1954 do końca 1971 roku działała gromada Drzonowo. W 1958 roku przeniesiono ją do powiatu szczecineckiego. [53](https://pl.wikipedia.org/wiki/Drzonowo_(gromada))
 
 ![Nowe nazwy](assets/nazwy1948.webp)
 
@@ -202,7 +202,7 @@ W lipcu tego samego roku przyjechały dzieci z kolonii wrocławskiej fabryki w
 
 ### Fajka
 
-We wrześniu 1966 roku dwaj pracownicy gorzelni poszli na dożynki do pobliskiego PGR-u. Według prokuratora jeden z nich miał nową fajkę z kiosku i dawał ją innym do spróbowania. Potem zobaczył fajkę u innego gościa i uznał ją za swoją. Doszło do bójki. Człowiek z fajką po kilkunastu dniach zmarł w szpitalu. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66557)
+We wrześniu 1966 roku dwaj pracownicy gorzelni poszli na dożynki do pobliskiego PGR-u. Według prokuratora jeden z nich miał nową fajkę z kiosku i dawał ją innym do spróbowania. Potem zobaczył fajkę u innego gościa i uznał ją za swoją. Doszło do bójki. Ten gość po kilkunastu dniach zmarł w szpitalu. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66557)
 
 ### Nocny strażnik
 
