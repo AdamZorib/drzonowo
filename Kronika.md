@@ -1,0 +1,665 @@
+# Kronika. Historia wsi od średniowiecza do 2026 roku
+
+Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
+
+## Do 1466 · Kościana włócznia i sześćdziesiąt włók
+
+Drzonowo leży przy drodze ze Szczecinka do Białego Boru, nad jeziorem. Do 1945 roku nazywało się Schönau. Należało do powiatu człuchowskiego, dziś jest w powiecie szczecineckim. [44](https://maps.mapywig.org/) [49](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [51](https://pl.wikipedia.org/wiki/Drzonowo_(gromada))
+
+### Włócznia obok łosia
+
+W 1877 roku pastor Asticker wysłał do muzeum w Królewcu ostrze włóczni. Miało ponad dwadzieścia centymetrów i było zrobione z kości albo z rogu. Znaleziono je w torfowisku, obok czaszki łosia. [1](https://www.digitale-sammlungen.de/de/view/bsb11355726?page=656) Dziesięć lat później badacz pradziejów zaliczył je do epoki kamienia. [2](https://www.digitale-sammlungen.de/de/view/bsb11470501?page=64)
+
+Czy to włócznia zabiła łosia? Nikt tego nie zapisał. Nie wiemy też, które to było torfowisko. Ale trudno o lepszy początek historii wsi.
+
+![Ostrze z torfowiska](assets/wlocznia1877.webp)
+
+Muzeum w Królewcu dziękuje pastorowi Astickerowi. Ostatnie słowa: „znalezione na torfowisku obok czaszki łosia”. [1](https://www.digitale-sammlungen.de/de/view/bsb11355726?page=656)
+
+### Dzień świętej Łucji, 1378 rok
+
+13 grudnia 1378 roku na zamku w Człuchowie wielki mistrz Winrich von Kniprode wydał [przywilej](https://adamzorib.github.io/czarne/slownik.html#przywilej). Dał 60 [włók](https://adamzorib.github.io/czarne/slownik.html#wloka) Hermanowi Zcenge i dzieciom jego krewnego Kunekego, który najpewniej już nie żył. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Rodzina miała wystawiać na wojnę dwóch lekkozbrojnych. Miała też pomagać przy zamkach. Wielki mistrz przyznał, że ziemia jest tu słaba, i darował daninę w owsie. Na znak, kto tu rządzi, trzeba było co roku na świętego Marcina oddać dwa funty wosku i dwa feniki. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+![Przywilej dla Hermana Zcenge](assets/przywilej1378.webp)
+
+Wydanie Paula Panskego z 1921 roku. W połowie tekstu: „wend der ackir geringe ist do-selbins”, bo rola jest tam licha. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Kto dziedziczy po Michelu?
+
+W 1438 roku rada miejska w Białogardzie napisała do komtura w Człuchowie. We wsi Schonowe zmarł Michel Parchelyn. Rada poświadczyła, kto jest jego najbliższym krewnym: Claus Kartzeke. Ojciec zmarłego też miał na imię Claus. Był krawcem i pochodził spod Białogardu. Świadkowie przysięgli to z wyciągniętymi ramionami. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+List przetrwał w archiwum w Gdańsku. To najstarszy ślad zwykłego mieszkańca tej wsi, a przynajmniej kogoś, kto w niej umarł.
+
+Niemieckie opracowanie z 1976 roku podaje, że w 1411 roku wieś z kościołem spalili pomorscy rycerze. Dokumentu z tamtych czasów nie znaleźliśmy. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg)
+
+## 1466–1772 · Kościół, dwór i granica za polem
+
+### Podatek z 1570 roku
+
+Po wojnie trzynastoletniej wieś należała do Polski, a sąsiednie pola na zachodzie już do Pomorza. W 1570 roku szlachcic Hennig Hertzberg miał tu folwark. Chłopi uprawiali 32 włóki, a trzech zagrodników miało małe działki. Stał kościół. [6](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573)
+
+![Schonaw, wieś z kościołem](assets/pobor1570.webp)
+
+Rejestr podatkowy. Hennig Hertzberg ma folwark, a chłopi uprawiają 32 włóki. [6](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573)
+
+### Pastor przekracza granicę
+
+Około 1585 roku zbudowano nowy kościół i plebanię. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) Później do parafii doszły dwie filie. W 1638 roku stanął kościół w Dyminku. W 1683 roku drugi, w Dołgiem. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) Dołgie leżało już na Pomorzu. Pastor w drodze do części swoich wiernych przekraczał więc granicę państwa.
+
+Jeszcze w 1793 roku z powodu tej jednej filii zasiadał w pomorskim zgromadzeniu duchownych w Szczecinku, choć mieszkał w Prusach Zachodnich. [15](https://www.digitale-sammlungen.de/de/view/bsb10429208?page=552)
+
+![Kolorowy pas to granica](assets/mapa1800.webp)
+
+Po prawej Prusy Zachodnie, po lewej Pomorze. Kościół w Dolgen stoi już za granicą, choć obsługiwał go pastor ze Schönau. [43](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+
+### Rok 1638
+
+To samo opracowanie z 1976 roku pisze, że w 1638 roku dżuma zabrała tu około 130 osób. Dwie kobiety miano wtedy spalić jako czarownice. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) Autor nie podał, skąd to wie. Zapisujemy to, bo milczenie byłoby gorsze, ale źródła nadal szukamy.
+
+### Panna Kleist
+
+W siedemnastym i osiemnastym wieku dobra należały do Kleistów. [7](https://www.digitale-sammlungen.de/de/view/bsb11523042?page=22) Jedna z córek tej rodziny została damą dworu księżnej Holstein-Beck. [8](https://www.digitale-sammlungen.de/de/view/bsb10328377?page=215) Znamy nazwisko jej męża, matki i chlebodawczyni. Jej imienia autor nie zapisał.
+
+### Pięćdziesiąt trzy lata na jednej plebanii
+
+Pastor Johann Peter Eckhardi pochodził z Białego Boru. Zmarł w 1737 roku. Jego następcą został Wilhelm Grützmacher, a wdowa po Eckhardim wyszła za Grützmachera. [13](https://www.digitale-sammlungen.de/de/view/bsb11495564?page=27) Dzięki temu mogła zostać na plebanii. Takie małżeństwa nie były wtedy rzadkie.
+
+Grützmacher służył w Schönau do 1790 roku. Zaczynał za polskiego króla Augusta III, a kończył jako poddany króla pruskiego. [11](http://poewangelicku.pl/przewodnik/dziedzictwo/drzonowo.html)
+
+## 1772–1871 · Spór o kościół i ułan, który zniknął
+
+### Trzydzieści dymów
+
+W 1789 roku wieś miała 30 domów, trzy folwarki i trzech właścicieli. [14](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=349) Około 1818 roku mieszkało w niej 158 osób. [16](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=272) W 1800 roku stanął nowy, drewniany kościół z osobną dzwonnicą. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
+
+![Trzydzieści dymów, trzech panów](assets/goldbeck1789.webp)
+
+Nagłówek tabeli i wiersz wsi. Kościół luterański, macierzysty dla Dyminka. [14](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=349)
+
+### Mimo sprzeciwu pastora
+
+Mieszkańcy osady Wehnershof należeli do tej samej parafii. W 1818 roku kilku gospodarzy zbudowało sobie własny, mały i drewniany. Kronikarz zapisał, że zrobili to „mimo protestu pastora ze Schönau”. [10](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up) Pewnie bał się, że straci nie tylko słuchaczy, ale i opłaty.
+
+### Ułan o dwóch miejscach urodzenia
+
+28 lutego 1843 roku z garnizonu w Gryficach zniknął ułan Franz Steindorf. Służył cztery miesiące. Mówił, że urodził się w Schönebeck. Lista poborowa podawała Schönau. Szukano człowieka o jasnych włosach, z dużym zakrzywionym nosem i lekkim seplenieniem. [18](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158) Czy go znaleziono, nie wiemy.
+
+![List gończy za ułanem](assets/dezerter1843.webp)
+
+Franz Steindorf, 23 lata. Mówił, że urodził się gdzie indziej, ale lista poborowa wskazała Schönau. [18](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158)
+
+### Nowy folwark, nowa nazwa
+
+W 1847 roku na polach dóbr powstał nowy folwark. Urząd zgodził się, by nazwać go Schönwalde. [19](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=320) Po wojnie dostał nazwę Dąbrówka. [50](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120) Osobno leżały Karlshof i Dohnrey. Kilkanaście lat później w dworze, wsi i dwóch folwarkach mieszkało razem 340 osób. Wszyscy byli ewangelikami. [22](https://archive.org/details/bub_gb_cQMrAQAAMAAJ)
+
+### Bernhard Manske
+
+W 1866 roku Prusy walczyły z Austrią. Na liście strat stoi fizylier Bernhard Manske ze Schönau. Zginął od pchnięcia w szyję i twarz. [21](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=156)
+
+## 1871–1918 · Pociąg o 5:52
+
+### 1 października 1878 roku
+
+Tego dnia otwarto kolej ze Szczecinka w stronę Słupska i wybrzeża. [24](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372) Schönau dostało przystanek. Pociąg do Słupska odjeżdżał o 5:52 rano i o 2:57 po południu. Do Szczecinka o 9:34 i o 8:36 wieczorem. Jazda do Szczecinka trwała niecałą godzinę. [25](https://www.digitale-sammlungen.de/de/view/bsb11370493?page=268)
+
+Dworzec postawiono pod lasem, półtora kilometra od wsi. [44](https://maps.mapywig.org/) [37](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) Stoi do dziś.
+
+![Pierwszy rozkład jazdy](assets/rozklad1878.webp)
+
+Schönau jest w trzecim wierszu. Do Słupska pociąg odchodził o 5:52 rano i 2:57 po południu. [25](https://www.digitale-sammlungen.de/de/view/bsb11370493?page=268)
+
+![Stacja Drzonowo](assets/stacja.webp)
+
+Dworzec stoi półtora kilometra od wsi. Fot. Tomasz Sienicki, 27 września 2016, Wikimedia Commons, CC BY 4.0. [68](https://commons.wikimedia.org/wiki/File:Drzonowo_Stacja_2_20160927_ubt.jpg)
+
+### Listy i depesze
+
+21 kwietnia 1887 roku na przystanku otwarto pocztę. Listonosz chodził stąd do siedmiu miejscowości. [28](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=298) W 1893 roku doszedł telegraf. [29](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=473) Piętnaście lat po pierwszym pociągu wieś była już w zasięgu całego świata.
+
+![Listonosz z przystanku](assets/poczta1887.webp)
+
+Lista siedmiu miejscowości, do których odtąd chodziła poczta ze Schönau. [28](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=298)
+
+### Nowy kościół
+
+28 października 1883 roku poświęcono murowany kościół. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) To ten sam, który stoi w Drzonowie do dziś. W 1890 roku parafia liczyła 1100 osób. W jednym roku były w niej 63 chrzty, 18 ślubów i 24 pogrzeby. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
+
+![Kościół z 1883 roku](assets/kosciol.webp)
+
+Dziś pod wezwaniem Krzyża Świętego. Fot. Torrosbak, 15 września 2025, Wikimedia Commons, CC BY-SA 4.0. [64](https://commons.wikimedia.org/wiki/File:Drzonowo_11.jpg)
+
+### Bracia Hartwigowie
+
+Hartwigowie mieli dobra co najmniej od 1839 roku. [17](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=722) Pod koniec wieku zaczęły się kłopoty. W czerwcu 1896 roku sąd w Białym Borze odebrał Paulowi Hartwigowi prawo do zarządzania majątkiem. Powód: rozrzutność. Opiekunem został jego brat Max, a drugim opiekunem brat Eduard. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_146_257709)
+
+Trzy lata później na przymusową sprzedaż trafił folwark Carla Hartwiga, Karlshof, prawie 660 hektarów. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_262_259506) Czy Carl był kolejnym bratem, źródła nie mówią.
+
+![Praca dla inspektora](assets/inspektor1893.webp)
+
+Dobra Schönau szukają człowieka „nieżonatego, prostego i energicznego”. Pensja: 240 marek. [30](https://www.digitale-sammlungen.de/de/view/bsb11517669?page=423)
+
+### „Jak pan mógł?!”
+
+3 listopada 1898 roku w Chojnicach wybierano posła. Głosowało się wtedy jawnie. Nauczyciel Buttke z Dyminka oddał głos przeciw landratowi. Według skargi, która trafiła do sejmu, podbiegł do niego powiatowy inspektor szkolny Lettau, chwycił go za ubranie na piersi i krzyknął przez całą salę: „Jak pan mógł głosować na Hilgendorffa?!”. Jednym ze świadków był Hartwig ze Schönwalde. [36](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22) Skargę pisała przegrana strona, więc drugiej wersji nie znamy.
+
+### Botanik patrzy przez okno
+
+8 lipca 1907 roku botanik Fritz Römer jechał porannym pociągiem z Białego Boru do Schönau. Już z okna wagonu spisywał wierzby i dziewannę. Lipiec był bardzo mokry. Koło dworca zobaczył wielkie wrzosowiska, a we wsi dwa jeziorka połączone rowem. [39](https://archive.org/details/schriften484919071908phys)
+
+Na torfowisku ludzie pływali rowami w łódkach, które przypominały mu niecki do ciasta. Na cmentarzu w Fernheide groby porastał rojnik. [39](https://archive.org/details/schriften484919071908phys) Szukał roślin, a przy okazji zostawił nam jeden z najżywszych opisów okolicy.
+
+## 1918–1945 · Czterdzieści nowych gospodarstw
+
+### Trzy klasy, dwóch nauczycieli
+
+W 1927 roku do szkoły w Schönau chodziło 85 dzieci, 40 chłopców i 45 dziewcząt. Uczyło ich dwóch nauczycieli. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up)
+
+### Koniec majątku
+
+W 1932 roku ziemię dworu podzielono na 40 gospodarstw dla osadników. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) Na mapie z 1936 roku widać nowe zagrody przy drogach na południe od wsi. Stoją w równych odstępach. [44](https://maps.mapywig.org/) Przed wojną wieś liczyła 495 mieszkańców, najwięcej w swojej historii. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg)
+
+### Beton w polu
+
+Od 1934 roku wokół wsi budowano odcinek Wału Pomorskiego, czyli niemieckich umocnień. Według miłośników fortyfikacji z Miastka było tu ponad pięćdziesiąt schronów i rów przeciwczołgowy. [48](https://web.archive.org/web/20090601063305/http://pkeu_miastko.republika.pl/pkeu/DANE/drzonowo.htm)
+
+### Noc z 25 na 26 lutego 1945 roku
+
+Około północy przed wieś dotarły czołgi radzieckiej 18. Brygady Pancernej Gwardii. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) O świcie Drzonowo było zdobyte. Zaatakowały je dwa oddziały jednocześnie. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3325) Walczono także o stację. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69605) Co przeżyli mieszkańcy, nie wiemy. Relacji z tamtej nocy nie znaleźliśmy.
+
+## Od 1945 · Iskry, wiecha i pisarze w szkole
+
+### Drzonowo
+
+Polską nazwę ogłoszono w 1947 roku. [49](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) Rok później wykaz gromad podał też nowe nazwy folwarków: Karolówka i Dąbrówka. [50](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120) Od 1954 do końca 1971 roku działała gromada Drzonowo. W 1958 roku przeniesiono ją do powiatu szczecineckiego. [51](https://pl.wikipedia.org/wiki/Drzonowo_(gromada))
+
+![Nowe nazwy](assets/nazwy1948.webp)
+
+Dziennik urzędowy z listą gromad. W pierwszych wierszach Drzonowo i jego dawne folwarki. [50](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120)
+
+### Fajka
+
+We wrześniu 1966 roku dwaj pracownicy gorzelni poszli na dożynki do pobliskiego PGR-u. Jeden z nich zobaczył u obcego człowieka fajkę i uznał ją za swoją. Doszło do bójki. Człowiek z fajką zmarł w szpitalu. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66557)
+
+### Nocny strażnik
+
+W nocy z 24 na 25 sierpnia 1967 roku ktoś włamał się do sklepów w Drzonowie. Zginął wtedy nocny strażnik Bronisław Sulima. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70948) Dwa miesiące później ci sami ludzie zabili kobietę w innej wsi. Główny sprawca został skazany na śmierć. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69651) [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70948)
+
+### Najlepszy listonosz
+
+W tym samym roku gazeta nagrodziła listonosza Henryka Mielczarka z Drzonowa. Zebrał dużo zamówień na prenumeratę. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66637) Poczta działa we wsi do dziś.
+
+![Poczta w Drzonowie](assets/poczta2025.webp)
+
+Dom numer 2 przy głównej ulicy. Fot. Torrosbak, 15 września 2025, Wikimedia Commons, CC BY-SA 4.0. [66](https://commons.wikimedia.org/wiki/File:Drzonowo_21.jpg)
+
+### Dwadzieścia trzy pożary
+
+Sierpień 1969 roku był bardzo suchy. Parowozy na linii Drzonowo–Gwda Wielka sypały iskrami. 1 sierpnia od tych iskier wybuchło 18 pożarów, a następnego dnia 23. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69985) To znaczy, że paliło się mniej więcej co godzinę.
+
+### Zapisani bez pytania
+
+W 1971 roku urzędnicy włączyli rolników ze Stępienia do spółki wodnej z siedzibą w Drzonowie. Nikt ich o to nie zapytał. Rolnicy pisali do gazety, radia i ministerstwa. Dopiero wtedy ktoś przyjechał, żeby z nimi porozmawiać. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70786)
+
+### Szkoła w trzech budynkach
+
+W 1982 roku dzieci uczyły się w trzech różnych budynkach. Najmłodsze dowożono cztery kilometry do Białej. W każdej izbie stał piec, a ubikacje były na podwórku. W listopadzie na nowej części szkoły zawisła wiecha. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3698) W tym samym czasie dzieci z Bielicy woził rozklekotany samochód, bo autobus tam nie dojeżdżał. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3742)
+
+W 1989 roku do szkoły przyjechali pisarze z grupy GAL. Spotkali się z dziećmi za darmo. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/4009)
+
+### Trzy tysiące siedemset metrów w dół
+
+W 1977 roku wywiercono koło Drzonowa otwór badawczy. Miał 3716 metrów głębokości i sięgnął skał sprzed około trzystu milionów lat. [62](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0161objasnienia.pdf)
+
+### Dziś
+
+W Drzonowie mieszka około 190 osób. Zostały kościół, dawny dwór, resztki parku i spichlerz wpisany do rejestru zabytków. [52](https://pl.wikipedia.org/wiki/Drzonowo_(powiat_szczecinecki)) Nad jeziorem jest pomost z ławkami. [67](https://commons.wikimedia.org/wiki/File:Drzonowo_2.jpg)
+
+![Spichlerz dworski](assets/spichlerz.webp)
+
+W rejestrze zabytków od 1998 roku. Fot. Torrosbak, 15 września 2025, Wikimedia Commons, CC BY-SA 4.0. [65](https://commons.wikimedia.org/wiki/File:Drzonowo_24.jpg) [52](https://pl.wikipedia.org/wiki/Drzonowo_(powiat_szczecinecki))
+
+![Pomost nad jeziorem](assets/jezioro.webp)
+
+Jezioro leży tuż za dawnym dworem. Fot. Torrosbak, 15 września 2025, Wikimedia Commons, CC BY-SA 4.0. [67](https://commons.wikimedia.org/wiki/File:Drzonowo_2.jpg)
+
+## Kalendarium
+
+Wybierz datę, aby przejść do odpowiedniej części kroniki.
+
+**13 XII 1378** — Przywilej na 60 włók dla rodziny Zcenge. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**29 VIII 1438** — List w sprawie spadku po Michelu Parchelynie. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**1570** — Rejestr podatkowy: kościół, folwark i 32 włóki chłopskie. [6](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573)
+
+**ok. 1585** — Nowy kościół i plebania. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
+
+**1638** — Kościół w Dyminku. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
+
+**1683** — Kościół w Dołgiem, po drugiej stronie granicy. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
+
+**1737** — Pastorem zostaje Wilhelm Grützmacher. [11](http://poewangelicku.pl/przewodnik/dziedzictwo/drzonowo.html)
+
+**1789** — 30 domów i trzech właścicieli. [14](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=349)
+
+**1800** — Drewniany kościół z osobną dzwonnicą. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
+
+**1818** — Wehnershof buduje własny kościół. [10](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up)
+
+**28 II 1843** — Ucieka ułan Franz Steindorf. [18](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158)
+
+**20 IV 1847** — Nowy folwark dostaje nazwę Schönwalde. [19](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=320)
+
+**1877** — Kościane ostrze trafia do muzeum w Królewcu. [1](https://www.digitale-sammlungen.de/de/view/bsb11355726?page=656)
+
+**1 X 1878** — Otwarcie kolei ze Szczecinka. [24](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372)
+
+**28 X 1883** — Poświęcenie murowanego kościoła. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
+
+**21 IV 1887** — Poczta na przystanku. [28](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=298)
+
+**21 VIII 1893** — Telegraf. [29](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=473)
+
+**3 VI 1896** — Sąd odbiera Paulowi Hartwigowi zarząd majątkiem. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_146_257709)
+
+**3 XI 1898** — Awantura na wyborach w Chojnicach. [36](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
+
+**8 VII 1907** — Fritz Römer opisuje rośliny koło wsi. [39](https://archive.org/details/schriften484919071908phys)
+
+**1932** — Podział majątku na 40 gospodarstw. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg)
+
+**26 II 1945** — O świcie wieś zajmuje Armia Czerwona. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3325)
+
+**1947** — Urzędowa nazwa Drzonowo. [49](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
+
+**5 X 1954** — Powstaje gromada Drzonowo. [51](https://pl.wikipedia.org/wiki/Drzonowo_(gromada))
+
+**1 I 1958** — Przejście do powiatu szczecineckiego. [51](https://pl.wikipedia.org/wiki/Drzonowo_(gromada))
+
+**24/25 VIII 1967** — Ginie nocny strażnik Bronisław Sulima. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70948)
+
+**2 VIII 1969** — 23 pożary od iskier z parowozów. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69985)
+
+**14 IX 1974** — Poświęcenie kościoła po remoncie. [11](http://poewangelicku.pl/przewodnik/dziedzictwo/drzonowo.html)
+
+**1977** — Otwór badawczy o głębokości 3716 metrów. [62](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0161objasnienia.pdf)
+
+**XI 1982** — Wiecha na nowej części szkoły. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3698)
+
+**1989** — Powstaje parafia Krzyża Świętego. [11](http://poewangelicku.pl/przewodnik/dziedzictwo/drzonowo.html)
+
+**7 VIII 1998** — Spichlerz trafia do rejestru zabytków. [52](https://pl.wikipedia.org/wiki/Drzonowo_(powiat_szczecinecki))
+
+## Liczby, nazwy, osoby
+
+### Ile osób mieszkało w Drzonowie?
+
+*Do 1910 roku liczymy razem wieś, dwór i folwarki*
+
+| Rok | Osoby | Co policzono |
+|---|---|---|
+| ok. 1818 | 158 | Sama wieś. [16](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=272) |
+| 1847 | 239 | 30 domów. [20](https://www.digitale-sammlungen.de/de/view/bsb11416183?page=944) |
+| 1868 | 340 | Wieś z dworem 220, Schönwalde 85, Karlshof 35. Data wydania książki. [22](https://archive.org/details/bub_gb_cQMrAQAAMAAJ) |
+| 1885 | 296 | 41 we wsi i 255 na ziemi dworskiej. [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [27](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) |
+| 1895 | 365 | 48 we wsi i 317 na ziemi dworskiej. [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) |
+| 1905 | 376 | 46 we wsi i 330 na ziemi dworskiej. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866) |
+| 1910 | 353 | 42 we wsi i 311 na ziemi dworskiej. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
+| 1925 | 425 | Cała gmina. [11](http://poewangelicku.pl/przewodnik/dziedzictwo/drzonowo.html) |
+| przed 1945 | 495 | 114 gospodarstw domowych. Źródło nie podaje roku. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) |
+| dziś | ok. 190 | Za Wikipedią. [52](https://pl.wikipedia.org/wiki/Drzonowo_(powiat_szczecinecki)) |
+
+### Imiona i nazwiska
+
+**Herman Zcenge** — pierwszy znany właściciel, 1378 rok
+
+**Kuneke Zcenger** — krewny Hermana, ojciec obdarowanych dzieci
+
+**Michel Parchelyn** — zmarł we wsi przed 1438 rokiem
+
+**Claus Parchelyn** — krawiec spod Białogardu, ojciec Michela
+
+**Hennig Hertzberg** — właściciel w 1570 roku
+
+**Johann Peter Eckhardi** — pastor do 1737 roku
+
+**Wilhelm Grützmacher** — pastor przez 53 lata
+
+**Franz Steindorf** — ułan, który uciekł w 1843 roku
+
+**Bernhard Manske** — żołnierz, zginął w 1866 roku
+
+**Asticker** — pastor, podarował muzeum ostrze włóczni
+
+**Paul, Max i Eduard Hartwigowie** — bracia, koniec XIX wieku
+
+**Carl Hartwig** — właściciel folwarku Karlshof
+
+**Buttke** — nauczyciel z Dyminka
+
+**Lettau** — powiatowy inspektor szkolny
+
+**Fritz Römer** — botanik z Połczyna
+
+**Bronisław Sulima** — nocny strażnik, zginął w 1967 roku
+
+**Henryk Mielczarek** — listonosz
+
+### Gdzie szukać śladów rodziny?
+
+Miejscowości o nazwie Schönau było bardzo dużo. Zawsze sprawdzaj, czy obok stoi *Kreis Schlochau* albo *Baldenburg*. Do parafii ewangelickiej należały też Dyminek i Dołgie, a przez pewien czas inne sąsiednie osady. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
+
+Polska nazwa Drzonowo też się powtarza. Ta wieś leży dziś w gminie Biały Bór, w powiecie szczecineckim. Do końca 1957 roku należała do powiatu człuchowskiego. [51](https://pl.wikipedia.org/wiki/Drzonowo_(gromada))
+
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [69](https://adamzorib.github.io/czarne/przodkowie.html)
+
+### Co warto odnaleźć w domowych zbiorach?
+
+Zdjęcie szkoły sprzed 1982 roku, pocztówkę ze Schönau, fotografię parowozu na stacji albo wspomnienie z pierwszych lat po wojnie. O tym, kto i skąd tu przyjechał, wiemy na razie bardzo mało.
+
+## Mapa okolicy
+
+Dotknij punktu na mapie, aby poznać jego związek z Drzonowem. Możesz przełączać polskie i niemieckie podpisy.
+
+### Drzonowo (Schönau)
+
+Wieś z dworem, kościołem i jeziorem. Pierwszy znany dokument jest z 1378 roku. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [44](https://maps.mapywig.org/)
+
+### Stacja (Bahnhof Schönau)
+
+Otwarta w 1878 roku, półtora kilometra od wsi. Od 1887 roku także z pocztą. [24](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372) [28](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=298)
+
+### Dąbrówka (Schönwalde)
+
+Folwark założony na polach dóbr, nazwany w 1847 roku. [19](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=320) [50](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120)
+
+### Karolewo (Karlshof)
+
+Folwark Carla Hartwiga, wystawiony na przymusową sprzedaż w 1899 roku. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_262_259506) [63](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106176344)
+
+### Gluszewo (Dohnrey)
+
+Folwark przy samej granicy. W 1869 roku połączono go z dobrami Schönau. [23](https://www.digitale-sammlungen.de/de/view/bsb11039417?page=273) [43](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [50](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120)
+
+### Dołgie (Dolgen)
+
+Filia parafii po pomorskiej stronie granicy. Kościół z 1683 roku. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
+
+### Dyminek (Demmin)
+
+Druga filia parafii. Stąd wracał botanik Römer wzdłuż nasypu kolejowego. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) [39](https://archive.org/details/schriften484919071908phys)
+
+### Fernheide (Fernheide)
+
+Na tutejszym cmentarzu Römer zobaczył groby porośnięte rojnikiem. [39](https://archive.org/details/schriften484919071908phys)
+
+### Trzmielewo (Stremlau)
+
+Wieś nad długim jeziorem, na północ od Drzonowa. [50](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120) [44](https://maps.mapywig.org/)
+
+**Kroniki okolicy** [Biernatka](https://adamzorib.github.io/biernatka/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Łoża](https://adamzorib.github.io/loza/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Sokole](https://adamzorib.github.io/sokole/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Kijno](https://adamzorib.github.io/kijno/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/)
+
+## Spacer po Drzonowie z mapy
+
+Mapa pokazuje Schönau w 1936 roku. Zaczynamy na skrzyżowaniu, a kończymy przy nowych zagrodach za wsią.
+
+### Skrzyżowanie (Straßenkreuzung)
+
+Droga ze Szczecinka do Białego Boru przecina się tu z drogą na zachód. [44](https://maps.mapywig.org/)
+
+### Folwark (Gut)
+
+Budynki gospodarcze dworu nad samym jeziorem. [44](https://maps.mapywig.org/)
+
+### Dwór i park (Gutshaus mit Park)
+
+Ścieżki parku dochodziły do brzegu jeziora. Z parku zostały resztki. [44](https://maps.mapywig.org/) [52](https://pl.wikipedia.org/wiki/Drzonowo_(powiat_szczecinecki))
+
+### Jezioro (Dorfsee)
+
+Mapa podaje wysokość lustra wody: 151,5 metra nad poziomem morza. [44](https://maps.mapywig.org/)
+
+### Kościół (Kirche)
+
+Murowany, z 1883 roku. Stoi do dziś. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) [64](https://commons.wikimedia.org/wiki/File:Drzonowo_11.jpg)
+
+### Cmentarz (Friedhof)
+
+Leżał na końcu krótkiej drogi za kościołem. [44](https://maps.mapywig.org/)
+
+### Rowy na łąkach (Entwässerungsgräben)
+
+Rowy odwadniające łąki. Na mapie wyglądają jak gałąź. [44](https://maps.mapywig.org/)
+
+### Nowe zagrody (Siedlungshöfe)
+
+Pojedyncze gospodarstwa przy drodze. Najpewniej należały do osadników, którzy dostali ziemię w 1932 roku. [44](https://maps.mapywig.org/) [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg)
+
+## Schönau im Kreis Schlochau
+
+Drzonowo, bis 1945 Schönau, gehört heute zur Gemeinde Biały Bór (Baldenburg). Am 13. Dezember 1378 verlieh Hochmeister Winrich von Kniprode Herman Zcenge und den Kindern seines Verwandten 60 Hufen zu Schonaw. 1570 besaß Hennig Hertzberg das Gut. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [6](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573)
+
+Zum Kirchspiel gehörten die Filialen Demmin und, jenseits der Grenze zu Pommern, Dolgen. Pastor Wilhelm Grützmacher amtierte hier 53 Jahre. Die heutige Kirche wurde am 28. Oktober 1883 geweiht. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) [11](http://poewangelicku.pl/przewodnik/dziedzictwo/drzonowo.html)
+
+Am 1. Oktober 1878 wurde die Bahn von Neustettin eröffnet, 1887 kam eine Postagentur an die Haltestelle. 1932 wurde das Gut in 40 Siedlerstellen aufgeteilt. [24](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372) [28](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=298) [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg)
+
+Einwohner mit Gut und Vorwerken: 296 im Jahr 1885, 365 im Jahr 1895, 353 im Jahr 1910. Gemeinde 1925: 425. [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [27](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [11](http://poewangelicku.pl/przewodnik/dziedzictwo/drzonowo.html)
+
+Nicht zu verwechseln mit den vielen anderen Orten namens Schönau. Entscheidend ist der Zusatz Kreis Schlochau oder Post Baldenburg.
+
+## Źródła i opracowania
+
+Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego sprawdzenia” zbiera rozbieżności w datach i statystykach oraz teczki znane z opisów. W grupie niemieckiej są także indeksy niemieckich dokumentów.
+
+1. [Altpreußische Monatsschrift, t. 14, 1877](https://www.digitale-sammlungen.de/de/view/bsb11355726?page=656) · DE  
+   Dary dla zbiorów Towarzystwa Prussia: pastor Asticker (Astecker) ze Schönau pod Schlochau podarował ostrze włóczni długości 21,5 cm, znalezione na torfowisku obok czaszki łosia. — Odczyt ze skanu · XII 2026
+
+2. [A. Lissauer, Die prähistorischen Denkmäler der Provinz Westpreussen, Lipsk 1887](https://www.digitale-sammlungen.de/de/view/bsb11470501?page=64) · DE  
+   S. 40, epoka neolityczna, nr 7: Schönau, Kr. Schlochau, ostrze włóczni z kości w Prussia-Museum w Królewcu. — Odczyt ze skanu · XII 2026
+
+3. [P. Panske, Handfesten der Komturei Schlochau, Danzig 1921](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   Nr 122, s. 135 (obraz 157): przywilej wielkiego mistrza Winricha von Kniprode, Człuchów, 13 XII 1378, 60 włók „zcu Schonaw” dla Hermana Zcenge i dzieci Kunekego Zcengera. — Odczyt ze skanu · XII 2026
+
+4. [P. Panske, Handfesten der Komturei Schlochau, Danzig 1921](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   Nr 177, s. 186–187 (obrazy 208–209): list rady Białogardu do komtura człuchowskiego z 29 VIII 1438 o spadku po Michale Parchelynie, zmarłym w Schonowe; oryginał: archiwum gdańskie, dział 320 nr 207. — Odczyt ze skanu · XII 2026
+
+5. [Der Kreis Schlochau, Kilonia 1976, tekst na stronie ziomkostwa (gminy okręgu Baldenburg)](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) · DE  
+   Hasło Schönau: najazd 1411, husyci 1433, wojna trzynastoletnia, dżuma 1638, dwie kobiety spalone jako czarownice, parcelacja 1932, liczby z 1939 r. — Opracowanie wtórne · odczyt XII 2026
+
+6. [I. T. Baranowski, Polska XVI wieku… Prusy Królewskie, cz. I, Warszawa 1911 (Źródła dziejowe XXIII)](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573) · ŁAC  
+   S. 233: rejestr poborowy 1570: „Schonaw villa in qua templum”, Hennig Hertzberg, 32 łany osiadłe, 3 zagrodników, 21 florenów 22 grosze. — Odczyt ze skanu · XII 2026
+
+7. [Słownik geograficzny Królestwa Polskiego, t. XII, Warszawa 1892](https://www.digitale-sammlungen.de/de/view/bsb11523042?page=22) · PL  
+   S. 18, hasła „Szonówek” 1) wieś i 2) dobra: przywilej 1378, pobór 1648 (p. Kleist 28 fl.), sympla 1717 (Maurycy Kleist), spis 1885, dzwony, szkoła 1887. — Odczyt ze skanu · XII 2026
+
+8. [Allgemeines Teutsches Adels-Lexicon, dodatki, 1776](https://www.digitale-sammlungen.de/de/view/bsb10328377?page=215) · DE  
+   Otto Lebrecht von Gerlach na Zebblin był żonaty z panną von Kleist „aus dem Hause Schönau in Pommerellen”, byłą damą dworu księżnej Holstein-Beck; jej matka z rodu Versen na Tychowie. — Tekst rozpoznany maszynowo · XII 2026
+
+9. [A. Harnoch, Chronik und Statistik der evangelischen Kirchen in den Provinzen Ost- und Westpreußen, Neidenburg 1890](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) · DE  
+   S. 505–506 (obrazy n274–n275): „Schönau, Demmin und Dolgen”: kościół z lat 1585–1588, drewniany z 1800 r., obecny poświęcony 28 X 1883; pastor Reichnow 1652; 1100 dusz, 8 cmentarzy. — Odczyt ze skanu · XII 2026
+
+10. [A. Harnoch, Chronik und Statistik der evangelischen Kirchen in den Provinzen Ost- und Westpreußen, Neidenburg 1890](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up) · DE  
+   S. 498: kościół filialny w Wehnershof, zbudowany w 1818 mimo protestu pastora ze Schönau. — Odczyt ze skanu · XII 2026
+
+11. [Po ewangelicku. Przewodnik: Drzonowo (Ł. Sikorra)](http://poewangelicku.pl/przewodnik/dziedzictwo/drzonowo.html) · PL  
+   Dzieje parafii, lista pastorów, dzwony 1588 i 1794, właściciele dóbr według Bära (nr 1355), wykaz literatury, kościół po 1945 r. — Opracowanie wtórne · odczyt XII 2026
+
+12. [K. G. H. Lambeck i in., Geschichte der Begründung und des Wachsthums der Reformation in Westpreussen, 1850](https://www.digitale-sammlungen.de/de/view/bsb10449712?page=163) · DE  
+   S. 151: „Demmin, Tochterkirche von Schönau, erbaut 1638”; „Dolgen, Filia von Schönau, 1683 fundirt”. — Tekst rozpoznany maszynowo · XII 2026
+
+13. [Programm des Königlichen Fürstin-Hedwig-Gymnasiums zu Neustettin, 1894](https://www.digitale-sammlungen.de/de/view/bsb11495564?page=27) · DE  
+   S. 25: pastor Johann Peter Eckhardi ze Schönau, urodzony w Białym Borze, ślub 14 VI 1730 w Soltnitz z Anną Elisabeth Engelke; wdowa wyszła za jego następcę Grützmachera (za Rhesą). — Tekst rozpoznany maszynowo · XII 2026
+
+14. [J. F. Goldbeck, Vollständige Topographie des Königreichs Preussen, cz. II, Marienwerder 1789](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=349) · DE  
+   S. 201: „Schönau, Adel. Dorf nebst 3 Vorwerker und einer luther. Kirche, Mater von Demmin”, 30 dymów, patronat trzech szlacheckich właścicieli. — Odczyt ze skanu · XII 2026
+
+15. [J. E. Fabri, opis Pomorza, 1793](https://www.digitale-sammlungen.de/de/view/bsb10429208?page=552) · DE  
+   Pastor ze Schönau należy do synodu szczecineckiego z powodu filii Dolgen. — Tekst rozpoznany maszynowo · XII 2026
+
+16. [A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch, t. 4, Halle 1823](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=272) · DE  
+   Nr 2537: „Schönau, Hauptgut, Schlochau, Marw., adl. Besitzung, Mutterkirche, 158, Baldenburg”. — Odczyt ze skanu · XII 2026
+
+17. [Amtsblatt für den Regierungsbezirk Marienwerder, 1839](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=722) · DE  
+   Właściciel dóbr Hartwig ze Schönau wybrany dla okręgu wiejskiego Baldenburg. — Tekst rozpoznany maszynowo · XII 2026
+
+18. [Amtsblatt für den Regierungsbezirk Marienwerder, 1843](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158) · DE  
+   List gończy: ułan Franz Steindorf ze Schönau, 23 lata, dezerter. — Odczyt ze skanu · XII 2026
+
+19. [Amtsblatt für den Regierungsbezirk Marienwerder, 1847](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=320) · DE  
+   Obwieszczenie z 20 IV 1847: nowy folwark na gruntach dóbr Schönau otrzymuje nazwę Schönwalde. — Odczyt ze skanu · XII 2026
+
+20. [Topographisch-statistisch-historisches Lexikon von Deutschland, 1847](https://www.digitale-sammlungen.de/de/view/bsb11416183?page=944) · DE  
+   „Schönau”: 30 domów, 239 mieszkańców, „Hauptgut mit Mutterkirche”. — Tekst rozpoznany maszynowo · XII 2026
+
+21. [Königlich Preußischer Staats-Anzeiger, 1866, lista strat](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=156) · DE  
+   Bernhard Manske ze Schönau, powiat Schlochau, poległ: pchnięcie w szyję i twarz. — Odczyt ze skanu · XII 2026
+
+22. [J. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, Gdańsk 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ) · DE  
+   S. 144–145 (obrazy n229–n230), nr 279 i 281: Schönau, dobra i wieś, 61 budynków, 220 mieszkańców; Schönwalde, 85. S. 134–135 (n216–n217), nr 151: Karlshof, 35. — Odczyt ze skanu · XII 2026
+
+23. [Amtsblatt für den Regierungsbezirk Marienwerder, 1869](https://www.digitale-sammlungen.de/de/view/bsb11039417?page=273) · DE  
+   Rozkaz króla z 8 X 1869: folwark Dohnrey połączony z obszarem dworskim Schönau. — Tekst rozpoznany maszynowo · XII 2026
+
+24. [Ogłoszenie o otwarciu kolei Neustettin–Stolpmünde, 1878](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372) · DE  
+   Otwarcie 1 X 1878; stacja Schönau. — Odczyt ze skanu · XII 2026
+
+25. [Rozkład jazdy kolei Neustettin–Stolpmünde, 1878](https://www.digitale-sammlungen.de/de/view/bsb11370493?page=268) · DE  
+   Ogłoszenie nr 18 o otwarciu kolei 1 X 1878. Ze Schönau do Słupska 5:52 i 2:57 po południu, do Szczecinka 9:34 i 8:36 wieczorem. — Odczyt ze skanu · XII 2026
+
+26. [Gemeindelexikon für die Provinz Westpreußen, spis 1 XII 1885, Berlin 1887](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) · DE  
+   S. 160–161, nr 72: gmina Schönau, 135 ha, 7 domów, 41 osób. — Odczyt ze skanu · XII 2026
+
+27. [Gemeindelexikon für die Provinz Westpreußen, spis 1 XII 1885, Berlin 1887](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) · DE  
+   S. 164–165, nr 134: dwór Schönau, 2164 ha, 32 domy, 255 osób; osady Bahnhof, Dohnrey, Karlshof, Schönwalde. — Odczyt ze skanu · XII 2026
+
+28. [Amtsblatt für den Regierungsbezirk Marienwerder, 1887](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=298) · DE  
+   Od 21 IV 1887 agentura pocztowa na stacji Schönau i wykaz obsługiwanych miejscowości. — Odczyt ze skanu · XII 2026
+
+29. [Amtsblatt für den Regierungsbezirk Marienwerder, 1893](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=473) · DE  
+   Od 21 VIII 1893 telegraf przy agenturze pocztowej Schönau. — Odczyt ze skanu · XII 2026
+
+30. [Ogłoszenie o pracy, 1893](https://www.digitale-sammlungen.de/de/view/bsb11517669?page=423) · DE  
+   „Domäne Schönau” szuka inspektora za 240 marek rocznie. — Odczyt ze skanu · XII 2026
+
+31. [Gemeindelexikon für die Provinz Westpreußen, spis 2 XII 1895, Berlin 1898](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) · DE  
+   S. 158–159, nr 72: gmina 135,0 ha, 48 osób. — Odczyt ze skanu · XII 2026
+
+32. [Gemeindelexikon für die Provinz Westpreußen, spis 2 XII 1895, Berlin 1898](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) · DE  
+   S. 162–163, nr 134: dwór 2163,3 ha, 28 domów, 317 osób. — Odczyt ze skanu · XII 2026
+
+33. [Der Gesellige, Graudenz, nr 146 z 24 VI 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_146_257709) · DE  
+   Sąd w Baldenburgu 3 VI 1896: rolnik Paul Hartwig ze Schönwalde ubezwłasnowolniony za rozrzutność; opiekunem brat Max (Schönwalde), drugim opiekunem brat Eduard (Schönau). — Tekst rozpoznany maszynowo · XII 2026
+
+34. [Der Gesellige, Graudenz, nr 160 z 12 VII 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_160_259216) · DE  
+   Ogłoszenie o pracy: „Dom. Schönau, Kr. Schlochau Westpreußen”, płaca 240 marek rocznie. — Tekst rozpoznany maszynowo · XII 2026
+
+35. [Der Gesellige, Graudenz, nr 262 z 7 XI 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_262_259506) · DE  
+   Licytacja majątku Carlshof z folwarkiem Dohnrey, wpisanego na Carla Hartwiga: 659,73 ha, termin 3 III 1900 w Baldenburgu. — Tekst rozpoznany maszynowo · XII 2026
+
+36. [Verhandlungen des Hauses der Abgeordneten, sprawozdanie komisji do sprawdzania wyborów, 1899](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22) · DE  
+   Protest po wyborach z 3 XI 1898 w Chojnicach: inspektor Lettau i nauczyciel Buttke z Demmin; świadkowie Fengler (Buchholz) i Hartwig (Schönwalde). — Tekst rozpoznany maszynowo · XII 2026
+
+37. [Westpreussisches Güter-Adressbuch, Szczecin 1903](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) · DE  
+   S. 142 (obraz n177): Karlshof z folwarkiem Dohnrey, 754 ha. S. 146–147 (obrazy n181–n182): Schönau, Eduard Hartwig, gorzelnia parowa; Schönwalde, dr Erich Weiss, 387 ha. — Odczyt ze skanu · XII 2026
+
+38. [Gemeindelexikon für die Provinz Westpreußen, spis 1 XII 1905, Berlin 1908](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866) · DE  
+   Obraz n69, nr 75: gmina Schönau 135 ha, 7 domów, 46 osób. S. 116–117 (obraz n70), nr 136: dwór 1983,1 ha, 30 domów, 330 osób. — Odczyt ze skanu · XII 2026
+
+39. [Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, t. 49, 1908](https://archive.org/details/schriften484919071908phys) · DE  
+   S. 239–241: F. Römer, Bericht über floristische Untersuchungen im Kreise Schlochau im Juli 1907. 8 lipca pociągiem z Baldenburga do Schönau, jeziorka przy wsi, powrót z Demmina wzdłuż nasypu. — Tekst rozpoznany maszynowo · XII 2026
+
+40. [Gemeindelexikon, Regierungsbezirk Marienwerder, spis 1 XII 1910, Berlin 1912](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) · DE  
+   Obrazy n63–n64, nr 75: gmina 135,0 ha, 7 domów, 42 osoby, wszyscy ewangelicy mówiący po niemiecku. — Odczyt ze skanu · XII 2026
+
+41. [Gemeindelexikon, Regierungsbezirk Marienwerder, spis 1 XII 1910, Berlin 1912](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) · DE  
+   Obrazy n65–n66, nr 136: dwór 1983,1 ha, 33 domy, 311 osób, w tym 15 mówiących po polsku. — Odczyt ze skanu · XII 2026
+
+42. [Die öffentlichen Volksschulen in Preußen nach dem Stande vom 1. Mai 1927, cz. 2, Langensalza 1928](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up) · DE  
+   S. 77, nr 376: Schönau, szkoła ewangelicka, 3 klasy, 85 dzieci, 2 nauczycieli. — Odczyt ze skanu · XII 2026
+
+43. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV, pomiar 1796–1802](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
+   Mapa 1:150 000 ze zbioru Davida Rumseya: Schönau, Demmin, Dohnrey, Entenkrug i granica z Pomorzem. — Odczyt ze skanu · XII 2026
+
+44. [Mapy 1:25 000: Kasimirshof 1928, Baldenburg 1936, Neustettin 1936, Demmin 1935 (arkusze 2166, 2167, 2266, 2267)](https://maps.mapywig.org/) · MAPA  
+   Wieś z dworem, jeziorem i dworcem oraz Schönwalde, Karlshof i Dohnrey na styku czterech arkuszy. — Odczyt ze skanu · XII 2026
+
+45. [„Głos Pomorza” nr 47 z 25 II 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) · PL  
+   H. Czeponko: o północy 25/26 II 1945 oddział 18. Brygady Pancernej Gwardii na przedpolu Drzonowa. — Tekst rozpoznany maszynowo · XII 2026
+
+46. [„Głos Pomorza” nr 48 z 26 II 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3325) · PL  
+   H. Czeponko, „Bobolice już nasze”: Drzonowo zdobyte o świcie 26 II 1945 po równoczesnym uderzeniu 2. batalionu lejtnanta Wołkowa i oddziału wydzielonego. — Tekst rozpoznany maszynowo · XII 2026
+
+47. [„Głos Koszaliński” nr 22, I 1969](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69605) · PL  
+   Wspomnienie walk: stacja kolejowa Drzonowo i duże zgrupowanie niemieckie. — Tekst rozpoznany maszynowo · XII 2026
+
+48. [Strona miłośników umocnień z Miastka: odcinek Drzonowo](https://web.archive.org/web/20090601063305/http://pkeu_miastko.republika.pl/pkeu/DANE/drzonowo.htm) · PL  
+   Odcinek Wału Pomorskiego budowany od 1934 r., ponad 50 schronów; opis nocy 25/26 II 1945. — Opracowanie wtórne · odczyt XII 2026
+
+49. [Szczeciński Dziennik Wojewódzki 1947, nr 7](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) · PL  
+   Poz. 41, ogłoszenie z 6 III 1947, s. 250–251 (obrazy n11–n12), lp. 60: „Drzonowo, wa, drzonowski, Schönau”. — Odczyt ze skanu · XII 2026
+
+50. [Szczeciński Dziennik Wojewódzki 1948, nr 13 z 5 VIII 1948](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120) · PL  
+   S. 181 (obraz n16): gmina Brzezie, gromada Drzonowo: Drzonowo (Schönau), Karolówka (Karlshof), Dąbrówka (Schönwalde); Gluszewo (Dohnrey) w gromadzie Dyminek. — Odczyt ze skanu · XII 2026
+
+51. [Wikipedia: Drzonowo (gromada)](https://pl.wikipedia.org/wiki/Drzonowo_(gromada)) · PL  
+   Gromada 5 X 1954–31 XII 1971, skład, zmiana powiatu 1 I 1958. — Opracowanie wtórne · odczyt XII 2026
+
+52. [Wikipedia: Drzonowo (powiat szczecinecki)](https://pl.wikipedia.org/wiki/Drzonowo_(powiat_szczecinecki)) · PL  
+   Jezioro, zabytki, poczta, szkoła, kościół. — Opracowanie wtórne · odczyt XII 2026
+
+53. [„Głos Koszaliński” nr 27, I/II 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66557) · PL  
+   „Fajka przyczyną tragedii”: dwaj pracownicy gorzelni w Drzonowie i bójka na dożynkach w pobliskim pegeerze (druk „Przybyradź”). — Tekst rozpoznany maszynowo · XII 2026
+
+54. [„Głos Koszaliński” nr 138 z VI 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66637) · PL  
+   Konkurs doręczycieli: Henryk Mielczarek z Drzonowa z nagrodą. — Tekst rozpoznany maszynowo · XII 2026
+
+55. [„Głos Koszaliński” nr 27 z 31 I 1969](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69651) · PL  
+   Wyrok sądu wojewódzkiego na sesji w Szczecinku. — Tekst rozpoznany maszynowo · XII 2026
+
+56. [„Głos Koszaliński” nr 94, IV 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70948) · PL  
+   „Kara śmierci dla mordercy”: rewizja nadzwyczajna, nazwisko zabitego strażnika Bronisława Sulimy. — Tekst rozpoznany maszynowo · XII 2026
+
+57. [„Głos Koszaliński” nr 206, VIII 1969](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69985) · PL  
+   Pożary od iskier parowozów na linii Drzonowo–Gwda Wielka: 1 sierpnia 18, następnego dnia 23. — Tekst rozpoznany maszynowo · XII 2026
+
+58. [„Głos Koszaliński” nr 77 z III 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70786) · PL  
+   Spółka wodna w Drzonowie i skargi włączonych do niej rolników ze Stępienia. — Tekst rozpoznany maszynowo · XII 2026
+
+59. [„Głos Pomorza” nr 225 z XI 1982](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3698) · PL  
+   Wiecha na rozbudowywanej szkole: dzieci uczą się w trzech budynkach, najmłodsze w Białej. — Tekst rozpoznany maszynowo · XII 2026
+
+60. [„Głos Pomorza” nr 1 z 3 I 1983](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3742) · PL  
+   Bielica bez autobusu: siedem kilometrów pieszo do Drzonowa; dzieci dowozi „bonanza”. — Tekst rozpoznany maszynowo · XII 2026
+
+61. [„Głos Pomorza” nr 130 z 5 VI 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/4009) · PL  
+   Grupa literacka „GAL” w szkołach w Drzonowie, Kaliskach i Sępolnie Wielkim. — Tekst rozpoznany maszynowo · XII 2026
+
+62. [E. Prussak, Objaśnienia do Mapy hydrogeologicznej Polski 1:50 000, arkusz Czarne (0161), Warszawa 2004](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0161objasnienia.pdf) · PL  
+   Otwór badawczy Drzonowo, 1977, 3716 m (za stroną „Rok 1986” portalu; pliku nie otwierano ponownie). — Opracowanie wtórne · odczyt XII 2026
+
+63. [Dziennik Urzędowy Województwa Koszalińskiego 1993, nr 10](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106176344) · PL  
+   Poz. 67: zarządzenie kuratora nr 68/93 z 18 V 1993, obwód szkoły podstawowej w Drzonowie. — Tekst rozpoznany maszynowo · XII 2026
+
+64. [Wikimedia Commons: Drzonowo 11.jpg](https://commons.wikimedia.org/wiki/File:Drzonowo_11.jpg) · PL  
+   Kościół Krzyża Świętego, 15 IX 2025, fot. Torrosbak, CC BY-SA 4.0. — Sprawdzono ze źródłem · XII 2026
+
+65. [Wikimedia Commons: Drzonowo 24.jpg](https://commons.wikimedia.org/wiki/File:Drzonowo_24.jpg) · PL  
+   Spichlerz folwarczny nr 19, 15 IX 2025, fot. Torrosbak, CC BY-SA 4.0. — Sprawdzono ze źródłem · XII 2026
+
+66. [Wikimedia Commons: Drzonowo 21.jpg](https://commons.wikimedia.org/wiki/File:Drzonowo_21.jpg) · PL  
+   Budynek nr 2, poczta, 15 IX 2025, fot. Torrosbak, CC BY-SA 4.0. — Sprawdzono ze źródłem · XII 2026
+
+67. [Wikimedia Commons: Drzonowo 2.jpg](https://commons.wikimedia.org/wiki/File:Drzonowo_2.jpg) · PL  
+   Pomost nad Jeziorem Drzonowskim, 15 IX 2025, fot. Torrosbak, CC BY-SA 4.0. — Sprawdzono ze źródłem · XII 2026
+
+68. [Wikimedia Commons: Drzonowo Stacja 2 20160927 ubt.jpg](https://commons.wikimedia.org/wiki/File:Drzonowo_Stacja_2_20160927_ubt.jpg) · PL  
+   Stacja kolejowa, 27 IX 2016, fot. Tomasz Sienicki, CC BY 4.0. — Sprawdzono ze źródłem · XII 2026
+
+69. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+   Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+## O opracowaniu
+
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część drobnych druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Wiadomości o roku 1411, o dżumie i o procesach czarownic z 1638 roku znamy tylko z niemieckiej książki z 1976 roku. Okładka to fragment zdjęcia z 15 września 2025 roku, autor podpisuje się Torrosbak, Wikimedia Commons, licencja CC BY-SA 4.0. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
