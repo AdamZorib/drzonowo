@@ -170,7 +170,7 @@ W 1927 roku do szkoły w Schönau chodziło 85 dzieci, 40 chłopców i 45 dz
 
 ### Koniec majątku
 
-W 1932 roku ziemię dworu podzielono na 40 gospodarstw dla osadników. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) Na mapie z 1936 roku widać nowe zagrody przy drogach na południe od wsi. Stoją w równych odstępach. [46](https://maps.mapywig.org/) Przed wojną wieś liczyła 495 mieszkańców, najwięcej ze wszystkich znanych nam liczb. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg)
+W 1932 roku ziemię dworu podzielono na 40 gospodarstw dla osadników. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) Na mapie z 1936 roku widać nowe zagrody przy drogach na południe od wsi. Stoją w równych odstępach. [46](https://maps.mapywig.org/) W 1933 roku gmina miała 394 mieszkańców, a w 1939 roku 495. To najwięcej ze wszystkich znanych nam liczb. [77](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg)
 
 ### Beton w polu
 
@@ -346,7 +346,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 376 | 46 we wsi i 330 na ziemi dworskiej. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866) |
 | 1910 | 353 | 42 we wsi i 311 na ziemi dworskiej. [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
 | 1925 | 425 | Cała gmina. [11](http://poewangelicku.pl/przewodnik/dziedzictwo/drzonowo.html) |
-| przed 1945 | 495 | 114 gospodarstw domowych. Źródło nie podaje roku. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) |
+| 1933 | 394 | Spis powszechny. Cała gmina. [77](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 495 | 114 gospodarstw domowych. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) [77](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | dziś | ok. 190 | Za Wikipedią. [54](https://pl.wikipedia.org/wiki/Drzonowo_(powiat_szczecinecki)) |
 
 ### Imiona i nazwiska
@@ -397,7 +398,7 @@ Miejscowości o nazwie Schönau było bardzo dużo. Zawsze sprawdzaj, czy obok 
 
 Polska nazwa Drzonowo też się powtarza. Ta wieś leży dziś w gminie Biały Bór, w powiecie szczecineckim. Do końca 1957 roku należała do powiatu człuchowskiego. [53](https://pl.wikipedia.org/wiki/Drzonowo_(gromada))
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [77](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [78](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -725,7 +726,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 76. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) · DE  
    S. 486–487, nr 79, i s. 490–491, nr 169 „Schönau”: wieś 42 osoby, dobra z folwarkami 317, razem 36 domów; w 1867 roku 41 i 336 osób. Wieś stoi na obrazie 500. — Odczyt ze skanu · XII 2026
 
-77. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+77. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Mieszkańcy gminy Schönau: 1925: 432, 1933: 394, 1939: 495. — Sprawdzono ze źródłem · XII 2026
+
+78. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
