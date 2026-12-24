@@ -124,7 +124,7 @@ Lista siedmiu miejscowości, do których odtąd chodziła poczta ze Schönau. [2
 
 ### Siedziba okręgu
 
-W 1874 roku Schönau zostało siedzibą [okręgu urzędowego](https://adamzorib.github.io/czarne/slownik.html#okreg). Należało do niego dziesięć gmin i dworów z okolicy. Naczelnikiem został Hartwig, właściciel dóbr. [24](http://www.territorial.de/pommern/schlocha/schoenau.htm)
+W 1874 roku Schönau zostało siedzibą [okręgu urzędowego](https://adamzorib.github.io/czarne/slownik.html#okreg). Należało do niego dziesięć gmin i dworów z okolicy. Naczelnikiem został Hartwig, właściciel dóbr. [24](http://www.territorial.de/pommern/schlocha/schoenau.htm) Hartwig był też patronem szkoły. W 1887 roku Volkmar Freiberg, lat dwadzieścia pięć, uczył w niej sam sto dzieci. [77](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up)
 
 ### Nowy kościół
 
@@ -170,7 +170,7 @@ W 1927 roku do szkoły w Schönau chodziło 85 dzieci, 40 chłopców i 45 dz
 
 ### Koniec majątku
 
-W 1932 roku ziemię dworu podzielono na 40 gospodarstw dla osadników. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) Na mapie z 1936 roku widać nowe zagrody przy drogach na południe od wsi. Stoją w równych odstępach. [46](https://maps.mapywig.org/) W 1933 roku gmina miała 394 mieszkańców, a w 1939 roku 495. To najwięcej ze wszystkich znanych nam liczb. [77](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg)
+W 1932 roku ziemię dworu podzielono na 40 gospodarstw dla osadników. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) Na mapie z 1936 roku widać nowe zagrody przy drogach na południe od wsi. Stoją w równych odstępach. [46](https://maps.mapywig.org/) W 1933 roku gmina miała 394 mieszkańców, a w 1939 roku 495. To najwięcej ze wszystkich znanych nam liczb. [78](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg)
 
 ### Beton w polu
 
@@ -346,10 +346,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 376 | 46 we wsi i 330 na ziemi dworskiej. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866) |
 | 1910 | 353 | 42 we wsi i 311 na ziemi dworskiej. [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
 | 1925 | 425 | Cała gmina. [11](http://poewangelicku.pl/przewodnik/dziedzictwo/drzonowo.html) |
-| 1933 | 394 | Spis powszechny. Cała gmina. [77](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1939 | 495 | 114 gospodarstw domowych. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) [77](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 2002 | 372 | Spis powszechny, najpewniej razem z okolicznymi osadami. [78](https://www.polskawliczbach.pl/wies_Drzonowo_bialy_bor_zachodniopomorskie) |
-| 2021 | 367 | Spis powszechny, najpewniej razem z okolicznymi osadami. [78](https://www.polskawliczbach.pl/wies_Drzonowo_bialy_bor_zachodniopomorskie) |
+| 1933 | 394 | Spis powszechny. Cała gmina. [78](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 495 | 114 gospodarstw domowych. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) [78](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 2002 | 372 | Spis powszechny, najpewniej razem z okolicznymi osadami. [79](https://www.polskawliczbach.pl/wies_Drzonowo_bialy_bor_zachodniopomorskie) |
+| 2021 | 367 | Spis powszechny, najpewniej razem z okolicznymi osadami. [79](https://www.polskawliczbach.pl/wies_Drzonowo_bialy_bor_zachodniopomorskie) |
 | dziś | ok. 190 | Za Wikipedią. [54](https://pl.wikipedia.org/wiki/Drzonowo_(powiat_szczecinecki)) |
 
 ### Imiona i nazwiska
@@ -400,7 +400,7 @@ Miejscowości o nazwie Schönau było bardzo dużo. Zawsze sprawdzaj, czy obok 
 
 Polska nazwa Drzonowo też się powtarza. Ta wieś leży dziś w gminie Biały Bór, w powiecie szczecineckim. Do końca 1957 roku należała do powiatu człuchowskiego. [53](https://pl.wikipedia.org/wiki/Drzonowo_(gromada))
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [79](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [80](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -446,7 +446,7 @@ Na tutejszym cmentarzu Römer zobaczył groby obsadzone rojnikiem. [41](https://
 
 Wieś nad długim jeziorem, na północ od Drzonowa. [52](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120) [46](https://maps.mapywig.org/)
 
-**Kroniki okolicy** [Brzezie](https://adamzorib.github.io/brzezie/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Gwda Wielka](https://adamzorib.github.io/gwda-wielka/) · [Gwda Mała](https://adamzorib.github.io/gwda-mala/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Brzezie](https://adamzorib.github.io/brzezie/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Gwda Wielka](https://adamzorib.github.io/gwda-wielka/) · [Gwda Mała](https://adamzorib.github.io/gwda-mala/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Koczała](https://adamzorib.github.io/koczala/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Drzonowie z mapy
 
@@ -728,13 +728,16 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 76. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) · DE  
    S. 486–487, nr 79, i s. 490–491, nr 169 „Schönau”: wieś 42 osoby, dobra z folwarkami 317, razem 36 domów; w 1867 roku 41 i 336 osób. Wieś stoi na obrazie 500. — Odczyt ze skanu · XII 2026
 
-77. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+77. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up) · DE  
+   S. 126, nr 40: jednoklasowa szkoła ewangelicka, 100 uczniów, nauczyciel Volkmar Freiberg; patron: właściciel dóbr Hartwig. — Odczyt ze skanu · XII 2026
+
+78. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Schönau: 1925: 432, 1933: 394, 1939: 495. — Sprawdzono ze źródłem · XII 2026
 
-78. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Drzonowo_bialy_bor_zachodniopomorskie) · PL  
+79. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Drzonowo_bialy_bor_zachodniopomorskie) · PL  
    Mieszkańcy w spisach powszechnych: 372 w 2002 roku i 367 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
 
-79. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+80. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
