@@ -190,6 +190,10 @@ Polską nazwę ogłoszono w 1947 roku. [51](https://archive.org/details/jbc.bj
 
 Dziennik urzędowy z listą gromad. W pierwszych wierszach Drzonowo i jego dawne folwarki. [52](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120)
 
+### Czterdzieści sześć rodzin
+
+We wrześniu 1947 roku mieszkało tu 19 rodzin polskich i 27 ukraińskich. Ukraińcy stanowili więc ponad połowę wsi. Nie przyjechali z własnej woli. Wojsko wysiedliło ich z południowego wschodu Polski w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [75](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
 ### Od piątej rano
 
 30 maja 1965 roku były wybory. Partia dbała, żeby głosowali wszyscy. W Drzonowie ludzie zbierali się pod lokalem już od piątej rano. Przed jedenastą zagłosowało ponad osiemdziesiąt procent. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65851)
@@ -300,6 +304,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1947** — Urzędowa nazwa Drzonowo. [51](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
 
+**14 IX 1947** — 19 rodzin polskich i 27 ukraińskich. [75](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
 **5 X 1954** — Powstaje gromada Drzonowo. [53](https://pl.wikipedia.org/wiki/Drzonowo_(gromada))
 
 **1 I 1958** — Przejście do powiatu szczecineckiego. [53](https://pl.wikipedia.org/wiki/Drzonowo_(gromada))
@@ -389,7 +395,7 @@ Miejscowości o nazwie Schönau było bardzo dużo. Zawsze sprawdzaj, czy obok 
 
 Polska nazwa Drzonowo też się powtarza. Ta wieś leży dziś w gminie Biały Bór, w powiecie szczecineckim. Do końca 1957 roku należała do powiatu człuchowskiego. [53](https://pl.wikipedia.org/wiki/Drzonowo_(gromada))
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [75](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [76](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -711,7 +717,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 74. [Wikimedia Commons: Drzonowo Stacja 2 20160927 ubt.jpg](https://commons.wikimedia.org/wiki/File:Drzonowo_Stacja_2_20160927_ubt.jpg) · PL  
    Stacja kolejowa, 27 IX 2016, fot. Tomasz Sienicki, CC BY 4.0. — Sprawdzono ze źródłem · XII 2026
 
-75. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+75. [R. Drozd, artykuł o ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+   S. 236–238, tabela 1, za sprawozdaniem starostwa w Człuchowie: Drzonowo: 19 rodzin polskich i 27 ukraińskich. — Odczyt ze skanu · XII 2026
+
+76. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
