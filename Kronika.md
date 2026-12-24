@@ -92,7 +92,7 @@ Franz Steindorf, 23 lata. Mówił, że urodził się gdzie indziej, ale lista po
 
 ### Nowy folwark, nowa nazwa
 
-W 1847 roku na polach dóbr powstał nowy folwark. Urząd zgodził się, by nazwać go Schönwalde. [19](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=320) Po wojnie dostał nazwę Dąbrówka. [52](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120) Osobno leżały Karlshof i Dohnrey. Kilkanaście lat później w dworze, wsi i dwóch folwarkach mieszkało razem 340 osób. Wszyscy byli ewangelikami. [22](https://archive.org/details/bub_gb_cQMrAQAAMAAJ)
+W 1847 roku na polach dóbr powstał nowy folwark. Urząd zgodził się, by nazwać go Schönwalde. [19](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=320) Po wojnie dostał nazwę Dąbrówka. [52](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120) Osobno leżały Karlshof i Dohnrey. W grudniu 1867 roku we wsi, we dworze i na folwarkach mieszkało razem 377 osób. Cztery lata później było ich 359. Prawie wszyscy byli ewangelikami, katolików było pięcioro. [76](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504)
 
 ### Bernhard Manske
 
@@ -280,9 +280,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **20 IV 1847** — Nowy folwark dostaje nazwę Schönwalde. [19](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=320)
 
-**1877** — Kościane ostrze trafia do muzeum w Królewcu. [1](https://www.digitale-sammlungen.de/de/view/bsb11355726?page=656)
-
 **18 VI 1874** — Schönau jest siedzibą okręgu urzędowego. [24](http://www.territorial.de/pommern/schlocha/schoenau.htm)
+
+**1877** — Kościane ostrze trafia do muzeum w Królewcu. [1](https://www.digitale-sammlungen.de/de/view/bsb11355726?page=656)
 
 **1 X 1878** — Otwarcie kolei ze Szczecinka. [25](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372)
 
@@ -338,7 +338,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | ok. 1818 | 158 | Według słownika z 1823 roku. Co dokładnie policzono, nie podano. [16](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=272) |
 | 1847 | 239 | 30 domów. [20](https://www.digitale-sammlungen.de/de/view/bsb11416183?page=944) |
-| 1868 | 340 | Wieś z dworem 220, Schönwalde 85, Karlshof 35. Data wydania książki. [22](https://archive.org/details/bub_gb_cQMrAQAAMAAJ) |
+| przed 1867 | 340 | Wieś z dworem 220, Schönwalde 85, Karlshof 35. Druk z 1868 roku. [22](https://archive.org/details/bub_gb_cQMrAQAAMAAJ) |
+| 1867 | 377 | We wsi 41, na ziemi dworskiej 336. [76](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) |
+| 1871 | 359 | 36 domów. We wsi 42, na ziemi dworskiej 317: we dworze 188, w Schönwalde 69, w Karlshof 26, w Dohnrey 34. 354 ewangelików, 5 katolików. [76](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) |
 | 1885 | 296 | 41 we wsi i 255 na ziemi dworskiej. [27](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) |
 | 1895 | 365 | 48 we wsi i 317 na ziemi dworskiej. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) |
 | 1905 | 376 | 46 we wsi i 330 na ziemi dworskiej. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866) |
@@ -395,7 +397,7 @@ Miejscowości o nazwie Schönau było bardzo dużo. Zawsze sprawdzaj, czy obok 
 
 Polska nazwa Drzonowo też się powtarza. Ta wieś leży dziś w gminie Biały Bór, w powiecie szczecineckim. Do końca 1957 roku należała do powiatu człuchowskiego. [53](https://pl.wikipedia.org/wiki/Drzonowo_(gromada))
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [76](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [77](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -720,7 +722,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 75. [R. Drozd, artykuł o ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
    S. 236–238, tabela 1, za sprawozdaniem starostwa w Człuchowie: Drzonowo: 19 rodzin polskich i 27 ukraińskich. — Odczyt ze skanu · XII 2026
 
-76. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+76. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) · DE  
+   S. 486–487, nr 79, i s. 490–491, nr 169 „Schönau”: wieś 42 osoby, dobra z folwarkami 317, razem 36 domów; w 1867 roku 41 i 336 osób. Wieś stoi na obrazie 500. — Odczyt ze skanu · XII 2026
+
+77. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
