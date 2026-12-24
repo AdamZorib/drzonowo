@@ -196,7 +196,7 @@ Dom numer 2 przy głównej ulicy. Fot. Torrosbak, 15 września 2025, Wikimedia C
 
 ### Dwadzieścia trzy pożary
 
-Sierpień 1969 roku był bardzo suchy. Parowozy na linii Drzonowo–Gwda Wielka sypały iskrami. 1 sierpnia od tych iskier wybuchło 18 pożarów, a następnego dnia 23. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69985) To znaczy, że paliło się mniej więcej co godzinę.
+Sierpień 1969 roku był bardzo suchy. Parowozy na linii Drzonowo–[Gwda Wielka](https://adamzorib.github.io/gwda-wielka/) sypały iskrami. 1 sierpnia od tych iskier wybuchło 18 pożarów, a następnego dnia 23. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69985) To znaczy, że paliło się mniej więcej co godzinę.
 
 ### Zapisani bez pytania
 
@@ -399,7 +399,7 @@ Na tutejszym cmentarzu Römer zobaczył groby porośnięte rojnikiem. [39](https
 
 Wieś nad długim jeziorem, na północ od Drzonowa. [50](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120) [44](https://maps.mapywig.org/)
 
-**Kroniki okolicy** [Biernatka](https://adamzorib.github.io/biernatka/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Łoża](https://adamzorib.github.io/loza/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Sokole](https://adamzorib.github.io/sokole/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Kijno](https://adamzorib.github.io/kijno/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/)
+**Kroniki okolicy** [Brzezie](https://adamzorib.github.io/brzezie/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Gwda Wielka](https://adamzorib.github.io/gwda-wielka/) · [Gwda Mała](https://adamzorib.github.io/gwda-mala/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Drzonowie z mapy
 
