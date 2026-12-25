@@ -94,6 +94,12 @@ Mieszkańcy osady Wehnershof należeli do tej samej parafii. W 1818 roku kilku
 
 Franz Steindorf, 23 lata. Mówił, że urodził się gdzie indziej, ale lista poborowa wskazała Schönau. [18](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158)
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Schönau”, najpewniej szkoła wiejska w Drzonowie. [103](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) To najstarszy ślad szkoły we wsi, jaki mamy. Zamówiła ją też szkoła w Międzyborzu, który należał do tej samej parafii.
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [103](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ### Na koszt następcy tronu
 
 Friedrich von Greiffenberg urodził się w Drzonowie i uczył w gimnazjum w Chojnicach. W 1838 roku miał szesnaście lat. Szkoła ogłosiła, że od kilku lat w całości utrzymuje go następca tronu, późniejszy król Fryderyk Wilhelm IV. [99](https://archive.org/details/kpbc.umk.pl.534_konitz_programmwomit_1838_001_211290/page/n54) [100](https://archive.org/details/kpbc.umk.pl.534_konitz_programmwomit_1838_001_211290/page/n47) Dlaczego właśnie jego, nie wyjaśniła.
@@ -335,6 +341,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1800** — Drewniany kościół z osobną dzwonnicą. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
 
 **1818** — Wehnershof buduje własny kościół. [10](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up)
+
+**1823** — Szkoła w Drzonowie zamawia kronikę wydaną w Królewcu. [103](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37)
 
 **28 II 1843** — Ucieka ułan Franz Steindorf. [18](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158)
 
@@ -882,6 +890,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 102. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n46) · DE  
    S. 45: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+103. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) · DE  
+   S. XXXI: „Die Dorfschule zu Schönau”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
