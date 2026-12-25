@@ -18,7 +18,7 @@ Muzeum w Królewcu dziękuje pastorowi Astickerowi. Ostatnie słowa: „znalezi
 
 ### Dzień świętej Łucji, 1378 rok
 
-13 grudnia 1378 roku na zamku w Człuchowie wielki mistrz Winrich von Kniprode wydał [przywilej](https://adamzorib.github.io/czarne/slownik.html#przywilej). Dał 60 [włók](https://adamzorib.github.io/czarne/slownik.html#wloka) Hermanowi Zcenge i dzieciom jego krewnego Kunekego, który najpewniej już nie żył. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+13 grudnia 1378 roku na zamku w [Człuchowie](https://adamzorib.github.io/czluchow/) wielki mistrz Winrich von Kniprode wydał [przywilej](https://adamzorib.github.io/czarne/slownik.html#przywilej). Dał 60 [włók](https://adamzorib.github.io/czarne/slownik.html#wloka) Hermanowi Zcenge i dzieciom jego krewnego Kunekego, który najpewniej już nie żył. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Rodzina miała wystawiać na wojnę dwóch lekkozbrojnych. Miała też pomagać przy zamkach. Wielki mistrz przyznał, że ziemia jest tu słaba, i obniżył daninę. Od każdej obsadzonej włóki wystarczył jeden korzec owsa. Na znak, kto tu rządzi, trzeba było co roku na świętego Marcina oddać dwa funty wosku i dwa feniki. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
