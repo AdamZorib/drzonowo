@@ -156,6 +156,12 @@ W 1874 roku Schönau zostało siedzibą [okręgu urzędowego](https://adamzori
 
 Dziś pod wezwaniem Krzyża Świętego. Fot. Torrosbak, 15 września 2025, Wikimedia Commons, CC BY-SA 4.0. [70](https://commons.wikimedia.org/wiki/File:Drzonowo_11.jpg)
 
+### Dwa protokoły w Dyminku
+
+Dyminek, po niemiecku Demmin, należał do parafii w Drzonowie. We wrześniu 1892 roku przełożony gminy Karl Koch urządził u siebie w domu wybory następcy. Sam prowadził głosowanie i sam pisał protokół. Gospodarz Fischer dostał osiem głosów, syn Kocha pięć, gospodarz Hant jeden. Jedną kartkę uznano za nieważną. Koch dołożył jeszcze kartkę z nazwiskiem syna, którą sam napisał. Potem zapytał Fischera, czy przyjmuje wybór. Fischer się zgodził. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_231_246303/page/n4)
+
+Potem Koch napisał drugi protokół. Według niego Fischer miał cztery głosy, a jego syn sześć. Hant i Warmbier, którzy pilnowali wyborów, podpisali go, bo myśleli, że to zwykły odpis. Papiery poszły do landrata, czyli do starosty. Ku zdziwieniu całej wsi to syn Kocha został przełożonym. Gmina się poskarżyła i oszustwo wyszło na jaw. We wrześniu 1893 roku sąd w Chojnicach skazał Karla Kocha na trzy miesiące i czternaście dni więzienia. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_231_246303/page/n4)
+
 ### Bracia Hartwigowie
 
 Hartwigowie mieli dobra co najmniej od 1839 roku. [17](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=722) Pod koniec wieku zaczęły się kłopoty. 20 kwietnia 1896 roku sąd w Białym Borze odebrał Paulowi Hartwigowi prawo do zarządzania majątkiem. Powód: rozrzutność. W czerwcu opiekunem został jego brat Max. Drugi brat, Eduard, miał pilnować opiekuna. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_146_257709)
@@ -363,6 +369,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **28 X 1883** — Poświęcenie murowanego kościoła. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
 
 **21 IV 1887** — Poczta na przystanku. [29](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=298)
+
+**IX 1892** — W Dyminku przełożony Koch fałszuje wybory na korzyść syna. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_231_246303/page/n4)
 
 **21 VIII 1893** — Telegraf. [30](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=473)
 
@@ -904,6 +912,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 104. [Thorner Zeitung, 27 XI 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1) · DE  
    Wiadomość z Człuchowa z 25 listopada: na stacji Schönau pociąg towarowy wjechał w pociąg z robotnikami. Gazeta pisze „Schönau in Pommern”, ale wieś leżała w Prusach Zachodnich, tuż przy granicy Pomorza. Stację wskazuje sąsiednia Küdde na tej samej linii. — Odczyt ze skanu · XII 2026
+
+105. [„Der Gesellige”, Grudziądz, nr 231, 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_231_246303/page/n4) · DE  
+   Wiadomość z Chojnic z 28 września: proces dawnego przełożonego gminy z Demmin, czyli Dyminka — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
