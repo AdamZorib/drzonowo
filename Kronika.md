@@ -360,9 +360,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **21 VIII 1893** — Telegraf. [30](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=473)
 
-**19 VI 1896** — Leśniczy szuka panny do dzieci. Listy na pocztę w Schönau. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_142_257705/page/n6)
-
 **20 IV 1896** — Sąd odbiera Paulowi Hartwigowi zarząd majątkiem. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_146_257709)
+
+**19 VI 1896** — Leśniczy szuka panny do dzieci. Listy na pocztę w Schönau. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_142_257705/page/n6)
 
 **3 XI 1898** — Awantura na wyborach w Chojnicach. [38](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
 
