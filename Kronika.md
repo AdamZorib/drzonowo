@@ -82,7 +82,7 @@ Nagłówek tabeli i wiersz wsi. Kościół luterański, macierzysty dla Dyminka
 
 ### Mimo sprzeciwu pastora
 
-Mieszkańcy osady Wehnershof należeli do tej samej parafii. W 1818 roku kilku gospodarzy zbudowało sobie własny kościół, mały i drewniany. Kronikarz zapisał, że zrobili to „mimo protestu pastora ze Schönau”. [10](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up) Dziś to [Międzybórz](https://adamzorib.github.io/miedzyborz/).
+Mieszkańcy osady Wehnershof należeli do tej samej parafii. W 1818 roku kilku gospodarzy zbudowało sobie własny kościół, mały i drewniany. Kronikarz zapisał, że zrobili to „mimo protestu pastora ze Schönau”. [10](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up) Tym pastorem był pewnie Otto Grützmacher, powołany około 1812 roku. [90](https://archive.org/details/familiengeschichtliche-blatter-jg-18) Dziś to [Międzybórz](https://adamzorib.github.io/miedzyborz/).
 
 ### Ułan o dwóch miejscach urodzenia
 
@@ -124,6 +124,14 @@ Dworzec stoi półtora kilometra od wsi. Fot. Tomasz Sienicki, 27 września 2016
 
 Lista siedmiu miejscowości, do których odtąd chodziła poczta ze Schönau. [29](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=298)
 
+Na poczcie można było odbierać listy bez podawania nazwiska. W czerwcu 1896 roku rodzina królewskiego leśniczego szukała przez gazetę panny do czworga dzieci. Miała być wykształcona, muzykalna i nie żądać wiele. Miała pilnować lekcji, uczyć muzyki i robótek. Obiecywano jej „lekką i przyjemną” pracę oraz przyjęcie do rodziny. Listy, najlepiej z fotografią, należało słać na pocztę w Schönau pod hasłem „L. T. 99”. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_142_257705/page/n6) W której leśniczówce mieszkała ta rodzina, nie wiemy.
+
+![Panna z fotografią](assets/ogloszenie-1896.webp)
+
+Ogłoszenie leśniczego z odpowiedzią na pocztę w Schönau, czerwiec 1896 roku. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_142_257705/page/n6)
+
+W 1901 roku pocztę przejął Buchholz, który był już agentem kolejowym. Poprzednik, Becker, odszedł z własnej woli. [88](https://www.digitale-sammlungen.de/de/view/bsb12048224?page=52)
+
 ### Siedziba okręgu
 
 W 1874 roku Schönau zostało siedzibą [okręgu urzędowego](https://adamzorib.github.io/czarne/slownik.html#okreg). Należało do niego dziesięć gmin i dworów z okolicy. Naczelnikiem został Hartwig, właściciel dóbr. [24](http://www.territorial.de/pommern/schlocha/schoenau.htm) Hartwig był też patronem szkoły. W 1887 roku Volkmar Freiberg, lat dwadzieścia pięć, uczył w niej sam sto dzieci. [77](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up)
@@ -146,6 +154,14 @@ Trzy lata później na przymusową sprzedaż trafił folwark Carla Hartwiga, Kar
 
 Dobra Schönau szukają człowieka „nieżonatego, prostego i energicznego”. Pensja: 240 marek. [31](https://www.digitale-sammlungen.de/de/view/bsb11517669?page=423)
 
+### Czterdzieści osiem lat
+
+We dworze Hartwigów był nadzorca robotników, Hasemann. Pod koniec 1902 roku izba rolnicza dała mu srebrny medal za 48 lat służby bez zarzutu w jednym dworze. O nagrodę wystąpił sam Hartwig. [87](https://archive.org/details/pbc.gda.pl.X_533_2_1902_nr302/page/n8) Hasemann zaczynał więc około 1854 roku.
+
+![Medal dla Hasemanna](assets/medal-1902.webp)
+
+Lista nagrodzonych w gazecie z Gdańska, 27 grudnia 1902 roku. [87](https://archive.org/details/pbc.gda.pl.X_533_2_1902_nr302/page/n8)
+
 ### Dwieście trzydzieści dwie świnie
 
 W 1903 roku książka adresowa policzyła zwierzęta w okolicznych majątkach. Schönwalde miało wtedy innego właściciela, doktora Ericha Weissa. Trzymał 21 koni, 76 sztuk bydła i 232 świnie. Karlshof miał osobno 92 owce. W samym Schönau działała gorzelnia na parę. [39](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up)
@@ -164,6 +180,16 @@ W 1898 roku pan Schüler z pobliskiego Fernheide ogłaszał się w gazecie. 
 
 Na torfowisku ludzie pływali rowami w łódkach, które przypominały mu niecki do ciasta. Na cmentarzu w Fernheide ludzie najchętniej sadzili na grobach rojnik. [41](https://archive.org/details/schriften484919071908phys) Szukał roślin, a przy okazji zostawił nam jeden z najżywszych opisów okolicy.
 
+### Dziewięć budynków
+
+W lipcu 1918 roku zapalił się dom robotników dworskich. Spłonął razem z chlewem. Iskry poleciały dalej. Zajęły się stodoła, stajnia, chlewnia, szopa na narzędzia, składy torfu i drewna, piwnica z ziemniakami, mieszkanie gorzelnika i dom rodzin robotniczych. Przepadły zapasy siana, słomy i torfu. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_168_170472/page/n1)
+
+![Pożar majątku](assets/pozar-1918.webp)
+
+Wiadomość w gazecie z Torunia, lipiec 1918 roku. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_168_170472/page/n1)
+
+Trwał czwarty rok wojny. Podczas gaszenia zawaliła się ściana i ciężko zraniła inwalidę wojskowego. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_168_170472/page/n1) Jak się nazywał i czy przeżył, gazeta nie napisała.
+
 ## 1918–1945 · Czterdzieści nowych gospodarstw
 
 ### Trzy klasy, dwóch nauczycieli
@@ -181,6 +207,14 @@ W 1934 roku na wschód od wsi zbudowano odcinek Wału Pomorskiego, czyli niemi
 ### Noc z 25 na 26 lutego 1945 roku
 
 Około północy przed wieś dotarły czołgi radzieckiej 18. Brygady Pancernej Gwardii. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) O świcie Drzonowo było zdobyte. Zaatakowały je dwa oddziały jednocześnie. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3325) Marszałek Rokossowski, który dowodził całym frontem, wspominał potem też walkę o stację. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69605) Jego żołnierze, pisał, „rozgromili duże zgrupowanie wroga, zagarnęli łupy i wzięli wielu jeńców”. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69605) Co przeżyli mieszkańcy, nie wiemy. Relacji z tamtej nocy nie znaleźliśmy.
+
+Na powojennej liście zaginionych jest rolnik Friedrich Ruchotzke z Schönau, 42 lata, najpewniej stąd. Wymieniono go wśród ludzi z Volkssturmu, czyli z oddziałów, do których pod koniec wojny brano cywilów. Ostatni raz wiedziano o nim w styczniu 1945 roku, w samej wsi. [83](https://archive.org/details/vc-vermiss/page/n4)
+
+### Dziecko z plebanii
+
+11 czerwca 1943 roku urodził się w Schönau Helmut Domke, [86](https://de.wikipedia.org/wiki/Helmut_Domke_(Politiker)) syn pastora. [85](https://archive.org/details/oapen-20.500.12657-47748) Nie miał jeszcze dwóch lat, gdy rodzina musiała uciekać. Zrobił maturę w Bad Wilsnack w Brandenburgii i został fizykiem. Od 1966 do 1990 roku pracował w obserwatorium astrofizycznym w Poczdamie. [86](https://de.wikipedia.org/wiki/Helmut_Domke_(Politiker))
+
+W 1990 roku, w ostatnich miesiącach NRD, był sekretarzem stanu w ministerstwie spraw zagranicznych, czyli kimś w rodzaju wiceministra. [86](https://de.wikipedia.org/wiki/Helmut_Domke_(Politiker)) Potem przez cztery lata zajmował się w Brandenburgii wyjazdem radzieckich wojsk. Na starość kierował fundacją, która zbliża Niemców z ludźmi na Wschodzie. [85](https://archive.org/details/oapen-20.500.12657-47748) Zmarł w 2021 roku. [86](https://de.wikipedia.org/wiki/Helmut_Domke_(Politiker))
 
 ## Od 1945 · Iskry, wiecha i pisarze w szkole
 
@@ -212,7 +246,9 @@ W nocy z 24 na 25 sierpnia 1967 roku ktoś włamał się do sklepów w Drzon
 
 ### Listonosz z nagrodą
 
-W 1967 roku gazeta nagrodziła listonosza Henryka Mielczarka z Drzonowa. Dostał 300 złotych w konkursie na zbieranie prenumerat. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66637) Poczta działa we wsi do dziś.
+Drzonowo miało listonosza rekordzistę. Edward Mielczarek roznosił codziennie sto egzemplarzy „Głosu Koszalińskiego”. W czerwcu 1966 roku był najlepszy w konkursie na zbieranie prenumerat i dostał talon na zakupy za 500 złotych. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66243) W grudniu wygrał cały konkurs. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66379) Nagrodę wręczył mu sam redaktor naczelny. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66390) W 1967 roku dostał 300 złotych. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66637) W 1968 roku był drugi, z 49 nowymi czytelnikami. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68859)
+
+W 1967 roku gazeta nazwała go Henrykiem. Pewnie się pomyliła, ale mogło też być dwóch Mielczarków. Poczta działa we wsi do dziś.
 
 ![Poczta w Drzonowie](assets/poczta2025.webp)
 
@@ -234,6 +270,14 @@ W 1982 roku dzieci uczyły się w trzech różnych budynkach. Najmłodsze dow
 
 W 1989 roku do szkoły przyjechali pisarze i malarze z grupy GAL. Spotkali się z dziećmi za darmo. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/4009)
 
+### „Człowiek tylko odkręci kurek”
+
+„Miało być tak: człowiek tylko odkręci kurek”, zatytułował swój reportaż dziennikarz „Głosu Pomorza”. Był czerwiec 1985 roku i Drzonowo po raz kolejny nie miało wody. Rury miały leżeć 1,6 metra pod ziemią. Wykonawca położył je na 1,2 metra, miejscami jeszcze płycej. W samym kwietniu i maju naprawiano je 21 razy. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3427)
+
+W końcu wzięto się do roboty. Po drodze zepsuła się koparka. 11 czerwca woda wróciła, a dyrektor zakładu napisał do gazety: „serdecznie przepraszam wszystkich mieszkańców Drzonowa”. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3427)
+
+Z lekarzem też było trudno. W 1986 roku punkt felczerski w Drzonowie od kilku miesięcy nie działał. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3470) Trzy lata później gabinety lekarza i dentysty stały puste, bo nikt nie chciał dojeżdżać. „Ludzie jeżdżą więc do nich”, pisała gazeta. W całej gminie było wtedy „półtora lekarza”: jeden na cały etat i jeden na pół. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3979)
+
 ### Trzy tysiące siedemset metrów w dół
 
 W 1977 roku wywiercono koło Drzonowa otwór badawczy. Miał 3716 metrów głębokości i sięgnął skał sprzed około trzystu milionów lat. [68](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0161objasnienia.pdf)
@@ -250,7 +294,7 @@ Skąd wzięła się w Drzonowie? Czy ocalała ze starego kościoła, czy przywi
 
 ### Dziś
 
-W Drzonowie mieszka około 190 osób. Zostały kościół, dawny dwór, resztki parku i spichlerz wpisany do rejestru zabytków. [54](https://pl.wikipedia.org/wiki/Drzonowo_(powiat_szczecinecki)) Nad jeziorem jest pomost z ławkami. [73](https://commons.wikimedia.org/wiki/File:Drzonowo_2.jpg)
+W 2021 roku Drzonowo miało 367 mieszkańców, pewnie razem z okolicznymi osadami. [79](https://www.polskawliczbach.pl/wies_Drzonowo_bialy_bor_zachodniopomorskie) Zostały kościół, dawny dwór, resztki parku i spichlerz wpisany do rejestru zabytków. [54](https://pl.wikipedia.org/wiki/Drzonowo_(powiat_szczecinecki)) Nad jeziorem jest pomost z ławkami. [73](https://commons.wikimedia.org/wiki/File:Drzonowo_2.jpg)
 
 ![Spichlerz dworski](assets/spichlerz.webp)
 
@@ -300,13 +344,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **21 VIII 1893** — Telegraf. [30](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=473)
 
+**19 VI 1896** — Leśniczy szuka panny do dzieci. Listy na pocztę w Schönau. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_142_257705/page/n6)
+
 **20 IV 1896** — Sąd odbiera Paulowi Hartwigowi zarząd majątkiem. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_146_257709)
 
 **3 XI 1898** — Awantura na wyborach w Chojnicach. [38](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
 
+**XII 1902** — Srebrny medal dla Hasemanna za 48 lat służby. [87](https://archive.org/details/pbc.gda.pl.X_533_2_1902_nr302/page/n8)
+
 **8 VII 1907** — Fritz Römer opisuje rośliny koło wsi. [41](https://archive.org/details/schriften484919071908phys)
 
+**VII 1918** — W majątku płonie dziewięć budynków. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_168_170472/page/n1)
+
 **1932** — Podział majątku na 40 gospodarstw. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg)
+
+**11 VI 1943** — Rodzi się Helmut Domke, później fizyk i polityk. [86](https://de.wikipedia.org/wiki/Helmut_Domke_(Politiker))
 
 **26 II 1945** — O świcie wieś zajmuje Armia Czerwona. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3325)
 
@@ -320,6 +372,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **30 V 1965** — Wyborcy czekają od piątej rano. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65851)
 
+**XII 1966** — Listonosz Mielczarek wygrywa konkurs gazety. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66379)
+
 **24/25 VIII 1967** — Ginie nocny strażnik Bronisław Sulima. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70948) [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71009)
 
 **2 VIII 1969** — 23 pożary od iskier z parowozów. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69985)
@@ -331,6 +385,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1977** — Otwór badawczy o głębokości 3716 metrów. [68](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0161objasnienia.pdf)
 
 **XI 1982** — Wiecha na nowej części szkoły. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3698)
+
+**VI 1985** — Po dziesiątkach awarii wraca woda. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3427)
 
 **1989** — Powstaje parafia Krzyża Świętego. [11](http://poewangelicku.pl/przewodnik/dziedzictwo/drzonowo.html)
 
@@ -358,7 +414,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1939 | 495 | 114 gospodarstw domowych. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) [78](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 2002 | 372 | Spis powszechny, najpewniej razem z okolicznymi osadami. [79](https://www.polskawliczbach.pl/wies_Drzonowo_bialy_bor_zachodniopomorskie) |
 | 2021 | 367 | Spis powszechny, najpewniej razem z okolicznymi osadami. [79](https://www.polskawliczbach.pl/wies_Drzonowo_bialy_bor_zachodniopomorskie) |
-| dziś | ok. 190 | Za Wikipedią. [54](https://pl.wikipedia.org/wiki/Drzonowo_(powiat_szczecinecki)) |
 
 ### Imiona i nazwiska
 
@@ -392,9 +447,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Carl Hartwig** — właściciel folwarku Karlshof
 
+**Hasemann** — nadzorca robotników, służył we dworze 48 lat
+
 **Buttke** — nauczyciel z Dyminka
 
 **Lettau** — powiatowy inspektor szkolny
+
+**Helmut Domke** — fizyk i polityk, urodzony tu w 1943 roku
+
+**Edward Mielczarek** — listonosz, zwycięzca konkursu z 1966 roku
 
 **Fritz Römer** — botanik z Połczyna
 
@@ -753,6 +814,51 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 82. [Lista stanowisk archeologicznych na terenie gminy Biały Bór, Wojewódzki Urząd Ochrony Zabytków, delegatura w Koszalinie](https://bip.bialybor.com.pl/dokumenty/3219) · PL  
    Same numery stanowisk, bez opisu i datowania. — Sprawdzono ze źródłem · XII 2026
+
+83. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n4) · DE  
+   Volkssturm powiatu Schlochau: Friedrich Ruchotzke, ur. 4 III 1902, Schönau, I 1945. — Odczyt ze skanu · XII 2026
+
+84. [Die Presse (Toruń), nr 168, dodatek drugi, VII 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_168_170472/page/n1) · DE  
+   Neustettin, 18 lipca: w majątku Schönau, Kreis Schlochau, spłonęło dziewięć budynków. — Odczyt ze skanu · XII 2026
+
+85. [P. Bahl, Belastung und Bereicherung. Vertriebenenintegration in Brandenburg ab 1945, 2020](https://archive.org/details/oapen-20.500.12657-47748) · DE  
+   S. 504–505, przypis 2177: „Dr. Helmut Domke (geb. 1943 Schönau, Kr. Schlochau, Pfarrersohn), Physiker […] 1990 DDR-Staatssekretär”. — Tekst rozpoznany maszynowo · XII 2026
+
+86. [Wikipedia (niem.): Helmut Domke (Politiker)](https://de.wikipedia.org/wiki/Helmut_Domke_(Politiker)) · DE  
+   Urodzony 11 czerwca 1943 roku w Schönau, dziś Drzonowo; fizyk, w 1990 roku sekretarz stanu w MSZ NRD; zmarł 16 maja 2021 roku. — Opracowanie wtórne · odczyt XII 2026
+
+87. [Danziger Neueste Nachrichten, nr 302, 27 XII 1902, dodatek](https://archive.org/details/pbc.gda.pl.X_533_2_1902_nr302/page/n8) · DE  
+   Medale Izby Rolniczej za długą służbę: u Hartwiga w Schönau srebrny medal dla Hofmeistra Hasemanna (48 lat). — Odczyt ze skanu · XII 2026
+
+88. [Amts-Blatt der Königlichen Regierung zu Köslin, 1901](https://www.digitale-sammlungen.de/de/view/bsb12048224?page=52) · DE  
+   7 II 1901: agentem pocztowym w Schönau został agent kolejowy Buchholz, dotychczasowy agent Becker odszedł z własnej woli. — Tekst rozpoznany maszynowo · XII 2026
+
+89. [Der Gesellige (Grudziądz), nr 142, 19 VI 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_142_257705/page/n6) · DE  
+   Ogłoszenie: rodzina królewskiego leśniczego szuka wykształconej, muzykalnej panny do czworga dzieci. Listy pod hasłem „L. T. 99” na pocztę w Schönau. — Odczyt ze skanu · XII 2026
+
+90. [Familiengeschichtliche Blätter 18, 1920, z. 2, szp. 59](https://archive.org/details/familiengeschichtliche-blatter-jg-18) · DE  
+   „Um 1812 wird Otto Grützmacher als Pfarrer von Schönau (Kr. Schlochau) durch Friedrich v. Gotzkowski berufen.” — Tekst rozpoznany maszynowo · XII 2026
+
+91. [Głos Pomorza, nr 143, VI 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3427) · PL  
+   Rubryka „Śladem publikacji”: odpowiedź dyrektora na reportaż Waldemara Ćwięki z 1 VI 1985 o wodociągu w Drzonowie. — Tekst rozpoznany maszynowo · XII 2026
+
+92. [Głos Koszaliński, nr 142, VI 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66243) · PL  
+   „Zwycięzcą – E. Mielczarek z Drzonowa”: pierwszy etap konkursu doręczycieli, talon na 500 zł. — Tekst rozpoznany maszynowo · XII 2026
+
+93. [Głos Koszaliński, nr 296, 12 XII 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66379) · PL  
+   Edward Mielczarek z Drzonowa zwycięzcą całorocznego konkursu. — Tekst rozpoznany maszynowo · XII 2026
+
+94. [Głos Koszaliński, nr 300, XII 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66390) · PL  
+   Podpis zdjęcia: redaktor naczelny Zdzisław Piś wręcza nagrodę Edwardowi Mielczarkowi z Drzonowa. — Tekst rozpoznany maszynowo · XII 2026
+
+95. [Głos Koszaliński, nr 143, VI 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68859) · PL  
+   Drugie miejsce: Edward Mielczarek z urzędu pocztowego w Drzonowie, 49 nowych prenumeratorów. — Tekst rozpoznany maszynowo · XII 2026
+
+96. [Głos Pomorza, nr 274, XI 1986](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3470) · PL  
+   Punkt felczerski w Drzonowie nieczynny od kilku miesięcy; „biała niedziela” w PGR Przybrda. — Tekst rozpoznany maszynowo · XII 2026
+
+97. [Głos Pomorza, nr 100, 28 IV 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3979) · PL  
+   Gabinety w Przybrdzie i Drzonowie stoją puste, lekarze nie chcą dojeżdżać. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
