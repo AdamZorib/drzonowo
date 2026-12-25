@@ -188,6 +188,12 @@ W 1898 roku pan Schüler z pobliskiego Fernheide ogłaszał się w gazecie. 
 
 3 listopada 1898 roku w Chojnicach wybierano posła. Głosowało się wtedy jawnie. Nauczyciel Buttke z Dyminka oddał głos przeciw landratowi. Według skargi, która trafiła do sejmu, podbiegł do niego powiatowy inspektor szkolny Lettau, chwycił go za pierś i zapytał tak głośno, że słyszeli wszyscy dookoła: „Jak pan mógł głosować na Hilgendorffa?!”. Jednym ze świadków był Hartwig ze Schönwalde. [38](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22) Skargę pisała przegrana strona, więc drugiej wersji nie znamy.
 
+### Czwartek, szósta wieczorem
+
+W czwartek 22 listopada 1906 roku, około szóstej wieczorem, na stacji Schönau pociąg towarowy wjechał w pociąg z robotnikami. Dwóch robotników zginęło na miejscu. Kilku było ciężko rannych. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1)
+
+Pociąg osobowy do Szczecinka musiał czekać pół godziny na sąsiedniej stacji, dziś w [Gwdzie Małej](https://adamzorib.github.io/gwda-mala/#dworzec). Tor trzeba było zwolnić dla pociągu ratunkowego, wezwanego ze Szczecinka. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1) Kim byli zabici i kto zawinił, gazeta nie napisała.
+
 ### Botanik patrzy przez okno
 
 8 lipca 1907 roku botanik Fritz Römer jechał porannym pociągiem z Białego Boru do Schönau. Już z okna wagonu spisywał wierzby i dziewannę. Lipiec był bardzo mokry. Koło dworca zobaczył wielkie wrzosowiska, a we wsi dwa jeziorka połączone rowem. [41](https://archive.org/details/schriften484919071908phys)
@@ -367,6 +373,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **3 XI 1898** — Awantura na wyborach w Chojnicach. [38](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
 
 **XII 1902** — Srebrny medal dla Hasemanna za 48 lat służby. [87](https://archive.org/details/pbc.gda.pl.X_533_2_1902_nr302/page/n8)
+
+**22 XI 1906** — Na stacji pociąg towarowy wjeżdża w pociąg z robotnikami. Dwóch zabitych. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1)
 
 **8 VII 1907** — Fritz Römer opisuje rośliny koło wsi. [41](https://archive.org/details/schriften484919071908phys)
 
@@ -893,6 +901,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 103. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) · DE  
    S. XXXI: „Die Dorfschule zu Schönau”. — Odczyt ze skanu · XII 2026
+
+104. [Thorner Zeitung, 27 XI 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1) · DE  
+   Wiadomość z Człuchowa z 25 listopada: na stacji Schönau pociąg towarowy wjechał w pociąg z robotnikami. Gazeta pisze „Schönau in Pommern”, ale wieś leżała w Prusach Zachodnich, tuż przy granicy Pomorza. Stację wskazuje sąsiednia Küdde na tej samej linii. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
