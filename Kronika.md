@@ -70,6 +70,8 @@ Przed 1652 rokiem było tu już sześciu ewangelickich pastorów. Nazwisko znamy
 
 Grützmacher służył w Schönau do 1790 roku. Zaczynał za polskiego króla Augusta III, a kończył jako poddany króla pruskiego. [11](http://poewangelicku.pl/przewodnik/dziedzictwo/drzonowo.html)
 
+W 1815 roku urodził się w Drzonowie inny Grützmacher, Otto Casimir Theodor, syn ówczesnego pastora. Zdał maturę w Szczecinku i studiował teologię w Królewcu. Własnej parafii nie doczekał. Umarł na gruźlicę 28 listopada 1842 roku w [Sąpolnie](https://adamzorib.github.io/sapolno/). [98](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n22)
+
 ## 1772–1871 · Spór o kościół i ułan, który zniknął
 
 ### Trzydzieści dymów
@@ -91,6 +93,10 @@ Mieszkańcy osady Wehnershof należeli do tej samej parafii. W 1818 roku kilku
 ![List gończy za ułanem](assets/dezerter1843.webp)
 
 Franz Steindorf, 23 lata. Mówił, że urodził się gdzie indziej, ale lista poborowa wskazała Schönau. [18](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158)
+
+### Na koszt następcy tronu
+
+Friedrich von Greiffenberg urodził się w Drzonowie i uczył w gimnazjum w Chojnicach. W 1838 roku miał szesnaście lat. Szkoła ogłosiła, że od kilku lat w całości utrzymuje go następca tronu, późniejszy król Fryderyk Wilhelm IV. [99](https://archive.org/details/kpbc.umk.pl.534_konitz_programmwomit_1838_001_211290/page/n54) [100](https://archive.org/details/kpbc.umk.pl.534_konitz_programmwomit_1838_001_211290/page/n47) Dlaczego właśnie jego, nie wyjaśniła.
 
 ### Nowy folwark, nowa nazwa
 
@@ -153,6 +159,8 @@ Trzy lata później na przymusową sprzedaż trafił folwark Carla Hartwiga, Kar
 ![Praca dla inspektora](assets/inspektor1893.webp)
 
 Dobra Schönau szukają człowieka „nieżonatego, prostego i energicznego”. Pensja: 240 marek. [31](https://www.digitale-sammlungen.de/de/view/bsb11517669?page=423)
+
+Dwaj inni Hartwigowie, Otto i Franz, zostali urzędnikami. Urodzili się w 1848 i 1855 roku w folwarku Schönwalde, a maturę zdali w Szczecinku. W 1907 roku Otto był dyrektorem sądu w Gdańsku, a Franz radcą w Trewirze. [101](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n41) [102](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n46)
 
 ### Czterdzieści osiem lat
 
@@ -859,6 +867,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 97. [Głos Pomorza, nr 100, 28 IV 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3979) · PL  
    Gabinety w Przybrdzie i Drzonowie stoją puste, lekarze nie chcą dojeżdżać. — Tekst rozpoznany maszynowo · XII 2026
+
+98. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n22) · DE  
+   S. 21: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+99. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1838](https://archive.org/details/kpbc.umk.pl.534_konitz_programmwomit_1838_001_211290/page/n54) · DE  
+   S. 53: spis uczniów gimnazjum z 3 sierpnia 1838. — Odczyt ze skanu · XII 2026
+
+100. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1838](https://archive.org/details/kpbc.umk.pl.534_konitz_programmwomit_1838_001_211290/page/n47) · DE  
+   S. 46: następca tronu utrzymuje ucznia Friedricha v. Greiffenberga. — Odczyt ze skanu · XII 2026
+
+101. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n41) · DE  
+   S. 40: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+102. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n46) · DE  
+   S. 45: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
