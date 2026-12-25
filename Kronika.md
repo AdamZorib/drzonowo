@@ -16,6 +16,8 @@ Czy to włócznia zabiła łosia? Nikt tego nie zapisał. Nie wiemy też, które
 
 Muzeum w Królewcu dziękuje pastorowi Astickerowi. Ostatnie słowa: „znalezione na torfowisku obok czaszki łosia”. [1](https://www.digitale-sammlungen.de/de/view/bsb11355726?page=656)
 
+Dziś na liście stanowisk archeologicznych jest w Drzonowie jedenaście miejsc. [82](https://bip.bialybor.com.pl/dokumenty/3219) Z jakich są czasów, lista nie mówi.
+
 ### Dzień świętej Łucji, 1378 rok
 
 13 grudnia 1378 roku na zamku w [Człuchowie](https://adamzorib.github.io/czluchow/) wielki mistrz Winrich von Kniprode wydał [przywilej](https://adamzorib.github.io/czarne/slownik.html#przywilej). Dał 60 [włók](https://adamzorib.github.io/czarne/slownik.html#wloka) Hermanowi Zcenge i dzieciom jego krewnego Kunekego, który najpewniej już nie żył. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
@@ -178,7 +180,7 @@ W 1934 roku na wschód od wsi zbudowano odcinek Wału Pomorskiego, czyli niemi
 
 ### Noc z 25 na 26 lutego 1945 roku
 
-Około północy przed wieś dotarły czołgi radzieckiej 18. Brygady Pancernej Gwardii. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) O świcie Drzonowo było zdobyte. Zaatakowały je dwa oddziały jednocześnie. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3325) Marszałek Rokossowski, który dowodził całym frontem, wspominał potem też walkę o stację. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69605) Co przeżyli mieszkańcy, nie wiemy. Relacji z tamtej nocy nie znaleźliśmy.
+Około północy przed wieś dotarły czołgi radzieckiej 18. Brygady Pancernej Gwardii. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) O świcie Drzonowo było zdobyte. Zaatakowały je dwa oddziały jednocześnie. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3325) Marszałek Rokossowski, który dowodził całym frontem, wspominał potem też walkę o stację. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69605) Jego żołnierze, pisał, „rozgromili duże zgrupowanie wroga, zagarnęli łupy i wzięli wielu jeńców”. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69605) Co przeżyli mieszkańcy, nie wiemy. Relacji z tamtej nocy nie znaleźliśmy.
 
 ## Od 1945 · Iskry, wiecha i pisarze w szkole
 
@@ -239,6 +241,12 @@ W 1977 roku wywiercono koło Drzonowa otwór badawczy. Miał 3716 metrów gł�
 ### Kościół za kaplicę
 
 Według kroniki kościelnej dawny ewangelicki kościół należał po wojnie do prawosławnych. Katolicy dostali go w zamian za kaplicę na cmentarzu. Po remoncie poświęcono go 14 września 1974 roku. [11](http://poewangelicku.pl/przewodnik/dziedzictwo/drzonowo.html) Dokumentu z tamtych lat nie widzieliśmy.
+
+### Starsza niż wieś?
+
+W kościele w Drzonowie jest na ołtarzu figura Chrystusa na krzyżu. W wykazie zabytków nazwano ją późnoromańską. Do rejestru wpisano ją 10 marca 1998 roku. [81](https://bip.bialybor.com.pl/dokumenty/3211) Późnoromańskie są zwykle rzeźby z XIII wieku. Jeśli to prawda, figura jest starsza niż pierwszy dokument wsi i o kilkaset lat starsza niż dzisiejszy kościół.
+
+Skąd wzięła się w Drzonowie? Czy ocalała ze starego kościoła, czy przywieziono ją po wojnie? Tego nie wiemy. Wykaz nie mówi nawet, z czego ją zrobiono.
 
 ### Dziś
 
@@ -739,6 +747,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 80. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+81. [Rejestr zabytków ruchomych i nieruchomych oraz archeologii w gminie Biały Bór](https://bip.bialybor.com.pl/dokumenty/3211) · PL  
+   Wykaz w biuletynie urzędu w Białym Borze, z numerami i datami wpisów. — Sprawdzono ze źródłem · XII 2026
+
+82. [Lista stanowisk archeologicznych na terenie gminy Biały Bór, Wojewódzki Urząd Ochrony Zabytków, delegatura w Koszalinie](https://bip.bialybor.com.pl/dokumenty/3219) · PL  
+   Same numery stanowisk, bez opisu i datowania. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
