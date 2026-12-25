@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1466 · Kościana włócznia i sześćdziesiąt włók
 
-Drzonowo leży przy drodze ze Szczecinka do Białego Boru, nad jeziorem. Do 1945 roku nazywało się Schönau. Należało do powiatu człuchowskiego, dziś jest w powiecie szczecineckim. [46](https://maps.mapywig.org/) [51](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [53](https://pl.wikipedia.org/wiki/Drzonowo_(gromada))
+Drzonowo leży przy drodze ze Szczecinka do [Białego Boru](https://adamzorib.github.io/bialy-bor/), nad jeziorem. Do 1945 roku nazywało się Schönau. Należało do powiatu człuchowskiego, dziś jest w powiecie szczecineckim. [46](https://maps.mapywig.org/) [51](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [53](https://pl.wikipedia.org/wiki/Drzonowo_(gromada))
 
 ### Włócznia obok łosia
 
@@ -446,7 +446,7 @@ Na tutejszym cmentarzu Römer zobaczył groby obsadzone rojnikiem. [41](https://
 
 Wieś nad długim jeziorem, na północ od Drzonowa. [52](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120) [46](https://maps.mapywig.org/)
 
-**Kroniki okolicy** [Brzezie](https://adamzorib.github.io/brzezie/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Gwda Wielka](https://adamzorib.github.io/gwda-wielka/) · [Gwda Mała](https://adamzorib.github.io/gwda-mala/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Koczała](https://adamzorib.github.io/koczala/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Brzezie](https://adamzorib.github.io/brzezie/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Gwda Wielka](https://adamzorib.github.io/gwda-wielka/) · [Biały Bór](https://adamzorib.github.io/bialy-bor/) · [Gwda Mała](https://adamzorib.github.io/gwda-mala/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Koczała](https://adamzorib.github.io/koczala/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Drzonowie z mapy
 
