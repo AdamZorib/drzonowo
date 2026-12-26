@@ -242,7 +242,7 @@ W lutym 1910 roku gazeta napisała, że baron von Scheinvogel sprzedał Schön
 
 Po polsku: zmiana właściciela. Wiadomość o sprzedaży Schönau, czyli Drzonowa, z 23 lutego. [113](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_049_165074/page/n1)
 
-Rok później gazeta pisała co innego. Na początku 1911 roku Schönau sprzedał znowu von Scheinvogel, a nie Isaaksohn. Cena była niższa, 530 000 marek. Kupił je Markus Cohn ze Schönebergu pod Berlinem. Gazeta nazwała go rentierem. Tak mówiono o ludziach, którzy żyli z oszczędności albo z majątku. Dobra miały około 4200 mórg, czyli mniej więcej tysiąc hektarów. [111](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_029_166047/page/n1) Możliwe, że pierwsza sprzedaż nie doszła do skutku. Kto miał dobra między Hartwigami a von Scheinvogelem i jak długo miał je Cohn, nie wiemy.
+Rok później gazeta pisała co innego. Na początku 1911 roku Schönau sprzedał znowu von Scheinvogel, a nie Isaaksohn. Cena była niższa, 530 000 marek. Kupił je Markus Cohn ze Schönebergu pod Berlinem. Gazeta nazwała go rentierem. Tak mówiono o ludziach, którzy żyli z oszczędności albo z majątku. Dobra miały około 4200 mórg, czyli mniej więcej tysiąc hektarów. [111](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_029_166047/page/n1) Możliwe, że pierwsza sprzedaż nie doszła do skutku. Kto miał dobra między Hartwigami a von Scheinvogelem, nie wiemy.
 
 ![„Rittergut Schoenau”](assets/u_majatek1911.webp)
 
@@ -279,6 +279,10 @@ Wiosną 1915 roku, w czasie wojny, toruńska gazeta napisała o procesie robo
 ![„Der Saisonarbeiter Johann Wenderlich”](assets/u_karlshof1915.webp)
 
 Po polsku: robotnik sezonowy Johann Wenderlich. Wiadomość zaczyna się na końcu pierwszego wiersza. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_115_168997/page/n5)
+
+### Pod młotek
+
+W czerwcu 1916 roku gazeta z Torunia wydrukowała listę przymusowych licytacji. Jest na niej M. Cohn ze Schönau, najpewniej ten, który kupił dobra w 1911 roku. 23 czerwca o dziesiątej rano sąd w Białym Borze miał sprzedać 680 hektarów jego ziemi. [130](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_142_169778/page/n7) W 1911 roku kupił ponad tysiąc hektarów. W 1913 roku majątek dzielono na działki, a około 350 hektarów wziął Stübs. Może te 680 hektarów to ziemia, której wtedy nie sprzedano. Czy do licytacji doszło i kto kupił, nie wiemy. W 1928 roku Stübs miał tu już więcej ziemi niż w 1913.
 
 ### Dziewięć budynków
 
@@ -505,6 +509,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1914–1919** — Listy strat z wojny. Przy 8 nazwiskach słowo „nie żyje”. [108](https://doi.org/10.5281/zenodo.18330751)
 
 **1915** — Robotnik z Karlshofu dostaje dwa tygodnie więzienia, bo odszedł bez zgody urzędu. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_115_168997/page/n5)
+
+**23 VI 1916** — Wyznaczona licytacja 680 hektarów w Schönau. [130](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_142_169778/page/n7)
 
 **VII 1918** — W majątku płonie dziewięć budynków. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_168_170472/page/n1)
 
@@ -1115,6 +1121,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 129. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 8 VII 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C2PZYG573N7D7XJ3N34AP7ZX2PGOCGJD?issuepage=28) · DE  
    S. 28, rejestr spółdzielni sądu w Białym Borze, 14 VI 1937: nowy statut gorzelni z 31 III 1937. — Odczyt ze skanu · XII 2026
+
+130. [„Die Presse”, Toruń, nr 142, VI 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_142_169778/page/n7) · DE  
+   Lista przymusowych licytacji na wschodzie Prus: M. Cohn, Schönau, sąd w Białym Borze, 23 czerwca o 10, 680,57 ha. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
