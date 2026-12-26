@@ -364,6 +364,10 @@ Dwa lata później, o szóstej rano, zapaliło się w samej wsi. Spłonęły d
 
 W marcu 1971 roku gazeta opisała rolników ze Stępienia. Włączono ich do spółki wodnej z siedzibą w Drzonowie, ale nikt z nimi wcześniej nie rozmawiał. Pisali do gazety, radia i ministerstwa. Po wyjaśnieniach zgodzili się płacić składki. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70786)
 
+### Pociąg o 4.36
+
+W grudniu 1971 roku na trasie ze Szczecinka do Słupska trwały roboty i poranny pociąg często się spóźniał. Jeździli nim ludzie do pracy i uczniowie do szkół. Gazeta zapowiedziała, że od poniedziałku 20 grudnia będzie wyjeżdżał ze Szczecinka dwadzieścia minut wcześniej. Z Drzonowa miał odjeżdżać o 4.36. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71470) Stacja leży półtora kilometra od wsi. [74](https://commons.wikimedia.org/wiki/File:Drzonowo_Stacja_2_20160927_ubt.jpg) O tym samym pociągu piszą kroniki [Gwdy Małej](https://adamzorib.github.io/gwda-mala/#iskry) i [Białego Boru](https://adamzorib.github.io/bialy-bor/#pociag1971).
+
 ### Kościół za kaplicę
 
 Według kroniki kościelnej dawny ewangelicki kościół należał po wojnie do prawosławnych. Katolicy dostali go w zamian za kaplicę na cmentarzu. Po remoncie poświęcono go 14 września 1974 roku. [11](http://poewangelicku.pl/przewodnik/dziedzictwo/drzonowo.html) Dokumentu z tamtych lat nie widzieliśmy.
@@ -386,6 +390,10 @@ W końcu wzięto się do roboty. Po drodze zepsuła się koparka. 11 czerwca wo
 
 Z lekarzem też było trudno. W 1986 roku punkt felczerski w Drzonowie od kilku miesięcy nie działał. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3470) Trzy lata później gabinety lekarza i dentysty stały puste, bo nikt nie chciał dojeżdżać. „Ludzie jeżdżą więc do nich”, pisała gazeta. W całej gminie było wtedy „półtora lekarza”: jeden na cały etat i jeden na pół. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3979)
 
+### Nowy dach
+
+W styczniu 1986 roku gazeta opisała świetlice i sale wiejskie w gminie Biały Bór. Trzy lata wcześniej sprawdzono trzynaście takich miejsc i wynik „nie był budujący”. Potem zaczęły się remonty. W Drzonowie wymieniono dach, odnowiono budynek z zewnątrz i zrobiono potrzebne prace elektryczne. Czy była to świetlica, czy sala wiejska, gazeta nie napisała jasno. Pieniądze na takie remonty dawał Fundusz Rozwoju Kultury, utworzony w 1982 roku. Gazeta chwaliła, że zrobiono wiele, „ale nie wszystko”. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3531)
+
 ### Starsza niż wieś?
 
 W kościele w Drzonowie jest na ołtarzu figura Chrystusa na krzyżu. W wykazie zabytków nazwano ją późnoromańską. Do rejestru wpisano ją 10 marca 1998 roku. [81](https://bip.bialybor.com.pl/dokumenty/3211) Późnoromańskie są zwykle rzeźby z XIII wieku. Jeśli to prawda, figura jest starsza niż pierwszy dokument wsi i o kilkaset lat starsza niż dzisiejszy kościół.
@@ -394,7 +402,7 @@ Skąd wzięła się w Drzonowie? Czy ocalała ze starego kościoła, czy przywi
 
 ### Dziś
 
-W 2021 roku Drzonowo miało 367 mieszkańców, pewnie razem z okolicznymi osadami. [79](https://www.polskawliczbach.pl/wies_Drzonowo_bialy_bor_zachodniopomorskie) Zostały kościół, dawny dwór, resztki parku i spichlerz wpisany do rejestru zabytków. [54](https://pl.wikipedia.org/wiki/Drzonowo_(powiat_szczecinecki)) Nad jeziorem jest pomost z ławkami. [73](https://commons.wikimedia.org/wiki/File:Drzonowo_2.jpg)
+W 2021 roku Drzonowo miało 367 mieszkańców, pewnie razem z okolicznymi osadami. [79](https://www.polskawliczbach.pl/wies_Drzonowo_bialy_bor_zachodniopomorskie) Zostały kościół, dawny dwór, resztki parku i spichlerz wpisany do rejestru zabytków. [54](https://pl.wikipedia.org/wiki/Drzonowo_(powiat_szczecinecki)) Nad jeziorem jest pomost z ławkami. [73](https://commons.wikimedia.org/wiki/File:Drzonowo_2.jpg) Działa też szkoła podstawowa. Jej patronem jest Julian Tuwim, a uczą się w niej również dzieci z okolicznych wsi. [125](https://szkoladrzonowo.eu/O_NAS.html)
 
 ![Spichlerz dworski](assets/spichlerz.webp)
 
@@ -512,6 +520,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VIII 1971** — Płoną dwie stodoły i dwie obory. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71142)
 
+**19 XII 1971** — Gazeta zapowiada, że poranny pociąg pojedzie wcześniej. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71470)
+
 **14 IX 1974** — Poświęcenie kościoła po remoncie. [11](http://poewangelicku.pl/przewodnik/dziedzictwo/drzonowo.html)
 
 **1977** — Otwór badawczy o głębokości 3716 metrów. [68](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0161objasnienia.pdf)
@@ -519,6 +529,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XI 1982** — Wiecha na nowej części szkoły. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3698)
 
 **VI 1985** — Po dziesiątkach awarii wraca woda. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3427)
+
+**I 1986** — Gazeta pisze o nowym dachu na świetlicy albo sali wiejskiej. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3531)
 
 **1989** — Powstaje parafia Krzyża Świętego. [11](http://poewangelicku.pl/przewodnik/dziedzictwo/drzonowo.html)
 
@@ -1066,6 +1078,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 122. [Berliner Tageblatt, 13 V 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HXOH5CQUYPSJPPRQIHTPGFECGP5UCSKQ?issuepage=52) · DE  
    S. 52: Stübs sprzedaje majątek bankowi osadniczemu — Odczyt ze skanu · XII 2026
+
+123. [Głos Koszaliński / Głos Słupski, 19 XII 1971, nr 353 (6109)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71470) · PL  
+   S. 5: zmiana rozkładu porannego pociągu Szczecinek–Słupsk. — Tekst rozpoznany maszynowo · XII 2026
+
+124. [Głos Pomorza, 14 I 1986, nr 11 (10440)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3531) · PL  
+   S. 5: remonty świetlic i sal wiejskich w gminie Biały Bór. — Tekst rozpoznany maszynowo · XII 2026
+
+125. [Szkoła Podstawowa im. Juliana Tuwima w Drzonowie: „O nas”](https://szkoladrzonowo.eu/O_NAS.html) · PL  
+   Szkoła zbiorcza dla dzieci z okolicznych wsi. O początku roku szkolnego 2026/27 na stronie „Aktualności”. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
