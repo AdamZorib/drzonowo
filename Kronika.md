@@ -224,9 +224,9 @@ Członkowie rozwiązali kasę 11 listopada 1906 roku. Schönau to Drzonowo. [12
 
 W czwartek 22 listopada 1906 roku, około szóstej wieczorem, na stacji Schönau pociąg towarowy wjechał w pociąg z robotnikami. Dwóch robotników zginęło na miejscu. Kilku było ciężko rannych. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1)
 
-Pociąg osobowy do Szczecinka musiał czekać pół godziny na sąsiedniej stacji, dziś w [Gwdzie Małej](https://adamzorib.github.io/gwda-mala/#dworzec). Tor trzeba było zwolnić dla pociągu ratunkowego, wezwanego ze Szczecinka. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1) Kim byli zabici i kto zawinił, ta wiadomość nie mówi.
+Pociąg osobowy do Szczecinka musiał czekać pół godziny na sąsiedniej stacji, dziś w [Gwdzie Małej](https://adamzorib.github.io/gwda-mala/#wypadek1906). Tor trzeba było zwolnić dla pociągu ratunkowego, wezwanego ze Szczecinka. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1) Kim byli zabici i kto zawinił, ta wiadomość nie mówi.
 
-Dwa dni później ta sama gazeta opisała wypadek na tej stacji jeszcze raz, ale inaczej. To najpewniej ten sam wypadek. Według tej wiadomości zginął jeden człowiek, robotnik Fritz Pantel z [Gwdy Małej](https://adamzorib.github.io/gwda-mala/#dworzec). Dwaj inni, mniej więcej siedemnastoletni, byli ciężko ranni. Pociąg z robotnikami cofano. Zwrotnica była źle ustawiona, więc wjechał na boczny tor i uderzył w dwa stojące tam wagony. [109](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592499/page/n0) Kto źle ustawił zwrotnicę i ilu ludzi naprawdę zginęło, nie wiemy.
+Dwa dni później ta sama gazeta opisała wypadek na tej stacji jeszcze raz, ale inaczej. To najpewniej ten sam wypadek. Według tej wiadomości zginął jeden człowiek, robotnik Fritz Pantel z [Gwdy Małej](https://adamzorib.github.io/gwda-mala/#wypadek1906). Dwaj inni, mniej więcej siedemnastoletni, byli ciężko ranni. Pociąg z robotnikami cofano. Zwrotnica była źle ustawiona, więc wjechał na boczny tor i uderzył w dwa stojące tam wagony. [109](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592499/page/n0) Kto źle ustawił zwrotnicę i ilu ludzi naprawdę zginęło, nie wiemy.
 
 ![„Ein Eisenbahnunglück”](assets/u_pantel1906.webp)
 
