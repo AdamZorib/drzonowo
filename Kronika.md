@@ -562,14 +562,14 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | ok. 1818 | 158 | Według słownika z 1823 roku. Co dokładnie policzono, nie podano. [16](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=272) |
 | 1847 | 239 | 30 domów. [20](https://www.digitale-sammlungen.de/de/view/bsb11416183?page=944) |
-| przed 1867 | 340 | Wieś z dworem 220, Schönwalde 85, Karlshof 35. Druk z 1868 roku. [22](https://archive.org/details/bub_gb_cQMrAQAAMAAJ) |
+| 1864 | 340 | Wieś z dworem 220, Schönwalde 85, Karlshof 35. Druk z 1868 roku. [22](https://archive.org/details/bub_gb_cQMrAQAAMAAJ) |
 | 1867 | 377 | We wsi 41, na ziemi dworskiej 336. [76](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) |
 | 1871 | 359 | 36 domów. We wsi 42, na ziemi dworskiej 317: we dworze 188, w Schönwalde 69, w Karlshof 26, w Dohnrey 34. 354 ewangelików, 5 katolików. [76](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) |
 | 1885 | 296 | 41 we wsi i 255 na ziemi dworskiej. [27](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) |
 | 1895 | 365 | 48 we wsi i 317 na ziemi dworskiej. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) |
 | 1905 | 376 | 46 we wsi i 330 na ziemi dworskiej. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866) |
 | 1910 | 353 | 42 we wsi i 311 na ziemi dworskiej. [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
-| 1925 | 425 | Cała gmina. [11](http://poewangelicku.pl/przewodnik/dziedzictwo/drzonowo.html) |
+| 1925 | 425 | Cała gmina. Inny wykaz podaje 432. [11](http://poewangelicku.pl/przewodnik/dziedzictwo/drzonowo.html) [78](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1933 | 394 | Spis powszechny. Cała gmina. [78](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 495 | 114 gospodarstw domowych. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) [78](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 2002 | 372 | Spis powszechny, najpewniej razem z okolicznymi osadami. [79](https://www.polskawliczbach.pl/wies_Drzonowo_bialy_bor_zachodniopomorskie) |
