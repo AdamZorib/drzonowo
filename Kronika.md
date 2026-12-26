@@ -210,6 +210,14 @@ Na torfowisku ludzie pływali rowami w łódkach, które przypominały mu nieck
 
 W maju 1914 roku gazeta napisała, że w Karlshofie wykryto czarną ospę. Chorowała jedna osoba spośród robotników z Galicji, czyli z ziem dawnej Polski pod władzą Austrii. Przyjechali tam do letniej pracy. [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_112_168661/page/n4) Wiadomość nadano z Białego Boru, więc chodzi najpewniej o tutejszy folwark. Co było dalej, nie wiemy.
 
+### Dwa tygodnie za odejście
+
+Wiosną 1915 roku, w czasie wojny, toruńska gazeta napisała o procesie robotnika sezonowego. Johann Wenderlich pracował w Karlshofie w powiecie człuchowskim. Odszedł stamtąd bez zgody urzędu i poszedł do miejsca, które gazeta nazywa Koczwally. Na rozprawę przyprowadzono go z więzienia, bo niedawno dostał już inną karę. Sąd dołożył mu dwa tygodnie. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_115_168997/page/n5) Może chodzi o tutejszy folwark, ale gazeta nie podała sąsiedniej wsi. Dlaczego odszedł, gazeta nie napisała.
+
+![„Der Saisonarbeiter Johann Wenderlich”](assets/u_karlshof1915.webp)
+
+Po polsku: robotnik sezonowy Johann Wenderlich. Wiadomość zaczyna się na końcu pierwszego wiersza. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_115_168997/page/n5)
+
 ### Dziewięć budynków
 
 W lipcu 1918 roku zapalił się dom robotników dworskich. Spłonął razem z chlewem. Iskry poleciały dalej. Zajęły się stodoła, stajnia, chlewnia, szopa na narzędzia, składy torfu i drewna, piwnica z ziemniakami, mieszkanie gorzelnika i dom rodzin robotniczych. Przepadły zapasy siana, słomy i torfu. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_168_170472/page/n1)
@@ -391,6 +399,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **8 VII 1907** — Fritz Römer opisuje rośliny koło wsi. [41](https://archive.org/details/schriften484919071908phys)
 
 **V 1914** — Jeden przypadek ospy wśród robotników z Galicji w Karlshofie. [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_112_168661/page/n4)
+
+**1915** — Robotnik z Karlshofu dostaje dwa tygodnie więzienia, bo odszedł bez zgody urzędu. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_115_168997/page/n5)
 
 **VII 1918** — W majątku płonie dziewięć budynków. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_168_170472/page/n1)
 
@@ -924,6 +934,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 106. [„Die Presse”, Toruń, nr 112, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_112_168661/page/n4) · DE  
    Wiadomość z Białego Boru z 11 maja: ospa w Karlshofie — Odczyt ze skanu · XII 2026
+
+107. [„Die Presse”, Toruń, nr 115, 1915](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_115_168997/page/n5) · DE  
+   Sprawozdanie z sądu: robotnik, który odszedł z Karlshofu — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
