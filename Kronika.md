@@ -212,6 +212,16 @@ Po polsku: wypadek na kolei. Początek drugiej wiadomości, „Bahnhof Schönau�
 
 Na torfowisku ludzie pływali rowami w łódkach, które przypominały mu niecki do ciasta. Na cmentarzu w Fernheide ludzie najchętniej sadzili na grobach rojnik. [41](https://archive.org/details/schriften484919071908phys) Szukał roślin, a przy okazji zostawił nam jeden z najżywszych opisów okolicy.
 
+### Nowy właściciel dóbr
+
+Na początku 1911 roku majątek Schönau zmienił właściciela. Pan von Scheinvogel sprzedał go za 530 000 marek. Kupił go Markus Cohn ze Schönebergu pod Berlinem. Gazeta nazwała go rentierem. Tak mówiono o ludziach, którzy żyli z oszczędności albo z majątku. Dobra miały około 4200 mórg, czyli mniej więcej tysiąc hektarów. [111](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_029_166047/page/n1) Kiedy przestali je mieć Hartwigowie i jak długo miał je Cohn, nie wiemy.
+
+![„Rittergut Schoenau”](assets/u_majatek1911.webp)
+
+Po polsku: dobra rycerskie Schönau. Wiadomość o sprzedaży za 530 000 marek. [111](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_029_166047/page/n1)
+
+W sierpniu tego samego roku władze prowincji dały powiatowi 11 182 marki. Była to pierwsza rata na szosę ze Schönau do Schönwalde. [110](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_200_166298/page/n1) Chodzi najpewniej o folwark o tej nazwie.
+
 ### Jeden przypadek ospy
 
 W maju 1914 roku gazeta napisała, że w Karlshofie wykryto czarną ospę. Chorowała jedna osoba spośród robotników z Galicji, czyli z ziem dawnej Polski pod władzą Austrii. Przyjechali tam do letniej pracy. [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_112_168661/page/n4) Wiadomość nadano z Białego Boru, więc chodzi najpewniej o tutejszy folwark. Co było dalej, nie wiemy.
@@ -411,6 +421,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **22 XI 1906** — Wypadek pociągu z robotnikami na stacji. Gazeta pisze raz o dwóch zabitych, raz o jednym. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1) [109](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592499/page/n0)
 
 **8 VII 1907** — Fritz Römer opisuje rośliny koło wsi. [41](https://archive.org/details/schriften484919071908phys)
+
+**pocz. 1911** — Markus Cohn kupuje majątek Schönau. [111](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_029_166047/page/n1)
 
 **V 1914** — Jeden przypadek ospy wśród robotników z Galicji w Karlshofie. [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_112_168661/page/n4)
 
@@ -959,6 +971,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 109. [„Thorner Zeitung”, Toruń, nr 279, 29 XI 1906, drugi arkusz](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592499/page/n0) · DE  
    Wiadomość ze Szczecinka z 26 listopada: pociąg z robotnikami na stacji Schönau wjeżdża przez źle ustawioną zwrotnicę na boczny tor, ginie Fritz Pantel z Klein Küdde — Odczyt ze skanu · XII 2026
+
+110. [„Die Presse”, Toruń, nr 200, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_200_166298/page/n1) · DE  
+   Posiedzenie wydziału prowincji: pieniądze na szosę z Drzonowa — Odczyt ze skanu · XII 2026
+
+111. [„Die Presse”, Toruń, nr 29, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_029_166047/page/n1) · DE  
+   Wiadomość z Białego Boru z 1 lutego: sprzedaż majątku — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
