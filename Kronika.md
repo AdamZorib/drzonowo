@@ -198,7 +198,13 @@ W 1898 roku pan Schüler z pobliskiego Fernheide ogłaszał się w gazecie. 
 
 W czwartek 22 listopada 1906 roku, około szóstej wieczorem, na stacji Schönau pociąg towarowy wjechał w pociąg z robotnikami. Dwóch robotników zginęło na miejscu. Kilku było ciężko rannych. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1)
 
-Pociąg osobowy do Szczecinka musiał czekać pół godziny na sąsiedniej stacji, dziś w [Gwdzie Małej](https://adamzorib.github.io/gwda-mala/#dworzec). Tor trzeba było zwolnić dla pociągu ratunkowego, wezwanego ze Szczecinka. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1) Kim byli zabici i kto zawinił, gazeta nie napisała.
+Pociąg osobowy do Szczecinka musiał czekać pół godziny na sąsiedniej stacji, dziś w [Gwdzie Małej](https://adamzorib.github.io/gwda-mala/#dworzec). Tor trzeba było zwolnić dla pociągu ratunkowego, wezwanego ze Szczecinka. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1) Kim byli zabici i kto zawinił, ta wiadomość nie mówi.
+
+Dwa dni później ta sama gazeta opisała wypadek na tej stacji jeszcze raz, ale inaczej. To najpewniej ten sam wypadek. Według tej wiadomości zginął jeden człowiek, robotnik Fritz Pantel z [Gwdy Małej](https://adamzorib.github.io/gwda-mala/#dworzec). Dwaj inni, mniej więcej siedemnastoletni, byli ciężko ranni. Pociąg z robotnikami cofano. Zwrotnica była źle ustawiona, więc wjechał na boczny tor i uderzył w dwa stojące tam wagony. [109](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592499/page/n0) Kto źle ustawił zwrotnicę i ilu ludzi naprawdę zginęło, nie wiemy.
+
+![„Ein Eisenbahnunglück”](assets/u_pantel1906.webp)
+
+Po polsku: wypadek na kolei. Początek drugiej wiadomości, „Bahnhof Schönau” to stacja Drzonowo. [109](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592499/page/n0)
 
 ### Botanik patrzy przez okno
 
@@ -402,7 +408,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XII 1902** — Srebrny medal dla Hasemanna za 48 lat służby. [87](https://archive.org/details/pbc.gda.pl.X_533_2_1902_nr302/page/n8)
 
-**22 XI 1906** — Na stacji pociąg towarowy wjeżdża w pociąg z robotnikami. Dwóch zabitych. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1)
+**22 XI 1906** — Wypadek pociągu z robotnikami na stacji. Gazeta pisze raz o dwóch zabitych, raz o jednym. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1) [109](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592499/page/n0)
 
 **8 VII 1907** — Fritz Römer opisuje rośliny koło wsi. [41](https://archive.org/details/schriften484919071908phys)
 
@@ -950,6 +956,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 108. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 43 wpisy z miejscem Schönau, Kreis Schlochau, 34 różne nazwiska z imieniem, 8 ze słowem „tot”. Także z przekręconą nazwą, na przykład Schönan. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+109. [„Thorner Zeitung”, Toruń, nr 279, 29 XI 1906, drugi arkusz](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592499/page/n0) · DE  
+   Wiadomość ze Szczecinka z 26 listopada: pociąg z robotnikami na stacji Schönau wjeżdża przez źle ustawioną zwrotnicę na boczny tor, ginie Fritz Pantel z Klein Küdde — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
