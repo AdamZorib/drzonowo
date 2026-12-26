@@ -206,6 +206,10 @@ Pociąg osobowy do Szczecinka musiał czekać pół godziny na sąsiedniej stacj
 
 Na torfowisku ludzie pływali rowami w łódkach, które przypominały mu niecki do ciasta. Na cmentarzu w Fernheide ludzie najchętniej sadzili na grobach rojnik. [41](https://archive.org/details/schriften484919071908phys) Szukał roślin, a przy okazji zostawił nam jeden z najżywszych opisów okolicy.
 
+### Jeden przypadek ospy
+
+W maju 1914 roku gazeta napisała, że w Karlshofie wykryto czarną ospę. Chorowała jedna osoba spośród robotników z Galicji, czyli z ziem dawnej Polski pod władzą Austrii. Przyjechali tam do letniej pracy. [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_112_168661/page/n4) Wiadomość nadano z Białego Boru, więc chodzi najpewniej o tutejszy folwark. Co było dalej, nie wiemy.
+
 ### Dziewięć budynków
 
 W lipcu 1918 roku zapalił się dom robotników dworskich. Spłonął razem z chlewem. Iskry poleciały dalej. Zajęły się stodoła, stajnia, chlewnia, szopa na narzędzia, składy torfu i drewna, piwnica z ziemniakami, mieszkanie gorzelnika i dom rodzin robotniczych. Przepadły zapasy siana, słomy i torfu. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_168_170472/page/n1)
@@ -385,6 +389,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **22 XI 1906** — Na stacji pociąg towarowy wjeżdża w pociąg z robotnikami. Dwóch zabitych. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1)
 
 **8 VII 1907** — Fritz Römer opisuje rośliny koło wsi. [41](https://archive.org/details/schriften484919071908phys)
+
+**V 1914** — Jeden przypadek ospy wśród robotników z Galicji w Karlshofie. [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_112_168661/page/n4)
 
 **VII 1918** — W majątku płonie dziewięć budynków. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_168_170472/page/n1)
 
@@ -734,7 +740,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 77, nr 376: Schönau, szkoła ewangelicka, 3 klasy, 85 dzieci, 2 nauczycieli. — Odczyt ze skanu · XII 2026
 
 45. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV, pomiar 1796–1802](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
-   Mapa 1:150 000 ze zbioru Davida Rumseya: Schönau, Demmin, Dohnrey, Entenkrug i granica z Pomorzem. — Odczyt ze skanu · XII 2026
+   Mapa 1:150 000 ze zbioru Davida Rumseya: Schönau, Demmin, Dohnrey, Entenkrug i granica z Pomorzem. — Odczyt ze skanu · XII 2026
 
 46. [Mapy 1:25 000: Kasimirshof 1928, Baldenburg 1936, Neustettin 1936, Demmin 1935 (arkusze 2166, 2167, 2266, 2267)](https://maps.mapywig.org/) · MAPA  
    Wieś z dworem, jeziorem i dworcem oraz Schönwalde, Karlshof i Dohnrey na styku czterech arkuszy. — Odczyt ze skanu · XII 2026
@@ -915,6 +921,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 105. [„Der Gesellige”, Grudziądz, nr 231, 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_231_246303/page/n4) · DE  
    Wiadomość z Chojnic z 28 września: proces dawnego przełożonego gminy z Demmin, czyli Dyminka — Odczyt ze skanu · XII 2026
+
+106. [„Die Presse”, Toruń, nr 112, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_112_168661/page/n4) · DE  
+   Wiadomość z Białego Boru z 11 maja: ospa w Karlshofie — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
