@@ -210,6 +210,14 @@ Na torfowisku ludzie pływali rowami w łódkach, które przypominały mu nieck
 
 W maju 1914 roku gazeta napisała, że w Karlshofie wykryto czarną ospę. Chorowała jedna osoba spośród robotników z Galicji, czyli z ziem dawnej Polski pod władzą Austrii. Przyjechali tam do letniej pracy. [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_112_168661/page/n4) Wiadomość nadano z Białego Boru, więc chodzi najpewniej o tutejszy folwark. Co było dalej, nie wiemy.
 
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 43 wpisy z miejscem Schönau w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Schönan. To 34 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 8 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [108](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1914 roku: Karl Kath. Z 1915 roku: Hermann Koglin, Hans Pietsch, Helmut Papenfuß, Karl Zell. Z 1916 roku: Paul Kuchenbecker, Paul Kunde, Max Schulz. [108](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+
+Hans Pietsch z 211. rezerwowego pułku piechoty był w styczniu 1915 roku na liście zaginionych. W październiku podano, że nie żyje. [108](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
 ### Dwa tygodnie za odejście
 
 Wiosną 1915 roku, w czasie wojny, toruńska gazeta napisała o procesie robotnika sezonowego. Johann Wenderlich pracował w Karlshofie w powiecie człuchowskim. Odszedł stamtąd bez zgody urzędu i poszedł do miejsca, które gazeta nazywa Koczwally. Na rozprawę przyprowadzono go z więzienia, bo niedawno dostał już inną karę. Sąd dołożył mu dwa tygodnie. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_115_168997/page/n5) Może chodzi o tutejszy folwark, ale gazeta nie podała sąsiedniej wsi. Dlaczego odszedł, gazeta nie napisała.
@@ -399,6 +407,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **8 VII 1907** — Fritz Römer opisuje rośliny koło wsi. [41](https://archive.org/details/schriften484919071908phys)
 
 **V 1914** — Jeden przypadek ospy wśród robotników z Galicji w Karlshofie. [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_112_168661/page/n4)
+
+**1914–1919** — Listy strat z wojny. Przy 8 nazwiskach słowo „nie żyje”. [108](https://doi.org/10.5281/zenodo.18330751)
 
 **1915** — Robotnik z Karlshofu dostaje dwa tygodnie więzienia, bo odszedł bez zgody urzędu. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_115_168997/page/n5)
 
@@ -937,6 +947,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 107. [„Die Presse”, Toruń, nr 115, 1915](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_115_168997/page/n5) · DE  
    Sprawozdanie z sądu: robotnik, który odszedł z Karlshofu — Odczyt ze skanu · XII 2026
+
+108. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks niemieckich list strat: 43 wpisy z miejscem Schönau, Kreis Schlochau, 34 różne nazwiska z imieniem, 8 ze słowem „tot”. Także z przekręconą nazwą, na przykład Schönan. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
