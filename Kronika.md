@@ -222,6 +222,8 @@ Po polsku: dobra rycerskie Schönau. Wiadomość o sprzedaży za 530 000 mare
 
 W sierpniu tego samego roku władze prowincji dały powiatowi 11 182 marki. Była to pierwsza rata na szosę ze Schönau do Schönwalde. [110](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_200_166298/page/n1) Chodzi najpewniej o folwark o tej nazwie.
 
+W listopadzie 1913 roku gazeta napisała o kolejnej sprzedaży. Friedrich Hohmann ze Szczecinka kupił za 375 000 marek resztę majątku Schönau. Było to 1400 mórg. [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_269_168515/page/n5) To jedna trzecia tego, co w 1911 roku kupił Cohn. Pozostałą ziemię najpewniej sprzedano już wcześniej. Komu, gazeta nie podała. Nie napisała też, kto sprzedawał resztę.
+
 ### Jeden przypadek ospy
 
 W maju 1914 roku gazeta napisała, że w Karlshofie wykryto czarną ospę. Chorowała jedna osoba spośród robotników z Galicji, czyli z ziem dawnej Polski pod władzą Austrii. Przyjechali tam do letniej pracy. [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_112_168661/page/n4) Wiadomość nadano z Białego Boru, więc chodzi najpewniej o tutejszy folwark. Co było dalej, nie wiemy.
@@ -423,6 +425,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **8 VII 1907** — Fritz Römer opisuje rośliny koło wsi. [41](https://archive.org/details/schriften484919071908phys)
 
 **pocz. 1911** — Markus Cohn kupuje majątek Schönau. [111](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_029_166047/page/n1)
+
+**XI 1913** — Hohmann kupuje resztę majątku Schönau. [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_269_168515/page/n5)
 
 **V 1914** — Jeden przypadek ospy wśród robotników z Galicji w Karlshofie. [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_112_168661/page/n4)
 
@@ -977,6 +981,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 111. [„Die Presse”, Toruń, nr 29, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_029_166047/page/n1) · DE  
    Wiadomość z Białego Boru z 1 lutego: sprzedaż majątku — Odczyt ze skanu · XII 2026
+
+112. [„Die Presse”, Toruń, nr 269, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_269_168515/page/n5) · DE  
+   Wiadomości z powiatu z 13 listopada: Hohmann ze Szczecinka kupuje resztę dóbr Schönau — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
