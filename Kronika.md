@@ -178,6 +178,14 @@ Dobra Schönau szukają człowieka „nieżonatego, prostego i energicznego”.
 
 Dwaj inni Hartwigowie, Otto i Franz, zostali urzędnikami. Urodzili się w 1848 i 1855 roku w folwarku Schönwalde, a maturę zdali w Szczecinku. W 1907 roku Otto był dyrektorem sądu w Gdańsku, a Franz radcą w Trewirze. [101](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n41) [102](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n46)
 
+### Ptaki po czternaście marek
+
+W 1898 roku pan Schüler z pobliskiego Fernheide ogłaszał się w gazecie. Sprzedawał ozdobne ptaki, czternaście marek za parę. [35](https://www.digitale-sammlungen.de/de/view/bsb11855493?page=434)
+
+### „Jak pan mógł?!”
+
+3 listopada 1898 roku w Chojnicach wybierano posła. Głosowało się wtedy jawnie. Nauczyciel Buttke z Dyminka oddał głos przeciw landratowi. Według skargi, która trafiła do sejmu, podbiegł do niego powiatowy inspektor szkolny Lettau, chwycił go za pierś i zapytał tak głośno, że słyszeli wszyscy dookoła: „Jak pan mógł głosować na Hilgendorffa?!”. Jednym ze świadków był Hartwig ze Schönwalde. [38](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22) Skargę pisała przegrana strona, więc drugiej wersji nie znamy.
+
 ### Prośba pastora Pischa
 
 W lipcu 1900 roku pastor Pisch napisał do berlińskiej gazety dla ewangelików. Prosił o pomoc dla człowieka ze swojej parafii. W 1891 roku miał on wypadek. Złamał kręgosłup, nogi miał bezwładne i od tego czasu leżał w łóżku. Renty nie dostawał, a rodzice nie żyli. Mieszkał u szwagra, biednego robotnika. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4FUSSTCUTPXRK4YUS6TL75ZCVZJ4EQDU?issuepage=4)
@@ -192,17 +200,9 @@ We dworze Hartwigów był nadzorca robotników, Hasemann. Pod koniec 1902 roku 
 
 Lista nagrodzonych w gazecie z Gdańska, 27 grudnia 1902 roku. [87](https://archive.org/details/pbc.gda.pl.X_533_2_1902_nr302/page/n8)
 
-### Ptaki po czternaście marek
-
-W 1898 roku pan Schüler z pobliskiego Fernheide ogłaszał się w gazecie. Sprzedawał ozdobne ptaki, czternaście marek za parę. [35](https://www.digitale-sammlungen.de/de/view/bsb11855493?page=434)
-
 ### Dwieście trzydzieści dwie świnie
 
 W 1903 roku książka adresowa policzyła zwierzęta w okolicznych majątkach. Schönwalde miało wtedy innego właściciela, doktora Ericha Weissa. Trzymał 21 koni, 76 sztuk bydła i 232 świnie. Karlshof miał osobno 92 owce. W samym Schönau działała gorzelnia na parę. [39](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up)
-
-### „Jak pan mógł?!”
-
-3 listopada 1898 roku w Chojnicach wybierano posła. Głosowało się wtedy jawnie. Nauczyciel Buttke z Dyminka oddał głos przeciw landratowi. Według skargi, która trafiła do sejmu, podbiegł do niego powiatowy inspektor szkolny Lettau, chwycił go za pierś i zapytał tak głośno, że słyszeli wszyscy dookoła: „Jak pan mógł głosować na Hilgendorffa?!”. Jednym ze świadków był Hartwig ze Schönwalde. [38](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22) Skargę pisała przegrana strona, więc drugiej wersji nie znamy.
 
 ### Trzy minuty za markę
 
@@ -364,12 +364,6 @@ Dwa lata później, o szóstej rano, zapaliło się w samej wsi. Spłonęły d
 
 W marcu 1971 roku gazeta opisała rolników ze Stępienia. Włączono ich do spółki wodnej z siedzibą w Drzonowie, ale nikt z nimi wcześniej nie rozmawiał. Pisali do gazety, radia i ministerstwa. Po wyjaśnieniach zgodzili się płacić składki. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70786)
 
-### Szkoła w trzech budynkach
-
-W 1982 roku dzieci uczyły się w trzech różnych budynkach. Najmłodsze dowożono cztery kilometry do Białej. W każdej izbie stał piec, a ubikacje były na podwórku. W listopadzie na nowej części szkoły zawisła wiecha. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3698) W tym samym czasie dzieci z Bielicy woziła rozklekotana „bonanza”, bo autobus tam nie dojeżdżał. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3742)
-
-W 1989 roku do szkoły przyjechali pisarze i malarze z grupy GAL. Spotkali się z dziećmi za darmo. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/4009)
-
 ### Kościół za kaplicę
 
 Według kroniki kościelnej dawny ewangelicki kościół należał po wojnie do prawosławnych. Katolicy dostali go w zamian za kaplicę na cmentarzu. Po remoncie poświęcono go 14 września 1974 roku. [11](http://poewangelicku.pl/przewodnik/dziedzictwo/drzonowo.html) Dokumentu z tamtych lat nie widzieliśmy.
@@ -377,6 +371,12 @@ Według kroniki kościelnej dawny ewangelicki kościół należał po wojnie do 
 ### Trzy tysiące siedemset metrów w dół
 
 W 1977 roku wywiercono koło Drzonowa otwór badawczy. Miał 3716 metrów głębokości i sięgnął skał sprzed około trzystu milionów lat. [68](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0161objasnienia.pdf)
+
+### Szkoła w trzech budynkach
+
+W 1982 roku dzieci uczyły się w trzech różnych budynkach. Najmłodsze dowożono cztery kilometry do Białej. W każdej izbie stał piec, a ubikacje były na podwórku. W listopadzie na nowej części szkoły zawisła wiecha. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3698) W tym samym czasie dzieci z Bielicy woziła rozklekotana „bonanza”, bo autobus tam nie dojeżdżał. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3742)
+
+W 1989 roku do szkoły przyjechali pisarze i malarze z grupy GAL. Spotkali się z dziećmi za darmo. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/4009)
 
 ### „Człowiek tylko odkręci kurek”
 
