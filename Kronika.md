@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1466 · Kościana włócznia i sześćdziesiąt włók
 
-Drzonowo leży przy drodze ze Szczecinka do [Białego Boru](https://adamzorib.github.io/bialy-bor/), nad jeziorem. Do 1945 roku nazywało się Schönau. Należało do powiatu człuchowskiego, dziś jest w powiecie szczecineckim. [46](https://maps.mapywig.org/) [51](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [53](https://pl.wikipedia.org/wiki/Drzonowo_(gromada))
+Drzonowo leży przy drodze ze Szczecinka do Białego Boru, nad jeziorem. Do 1945 roku nazywało się Schönau. Należało do powiatu człuchowskiego, dziś jest w powiecie szczecineckim. [46](https://maps.mapywig.org/) [51](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [53](https://pl.wikipedia.org/wiki/Drzonowo_(gromada))
 
 ### Włócznia obok łosia
 
@@ -94,6 +94,10 @@ Mieszkańcy osady Wehnershof należeli do tej samej parafii. W 1818 roku kilku
 
 Franz Steindorf, 23 lata. Mówił, że urodził się gdzie indziej, ale lista poborowa wskazała Schönau. [18](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158)
 
+### Drzewa pana von Deminskiego
+
+W 1821 roku dobra w Schönau miał pan von Deminski. 31 sierpnia przyszła tu na piechotę cała szkoła z [Białego Boru](https://adamzorib.github.io/bialy-bor/#powrot1821). Dzieci czekały na swojego pastora, który wracał z podróży. Von Deminski pozwolił im jeść wiśnie ze swoich drzew, a niektórym dał obiad. Czujki wypatrywały powozu. Kiedy się pokazał, pobiegły z powrotem do wsi. Pastora przywitano śpiewem i wiankami z kwiatów. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HHN5LDRXQ2SLVPIPQGNDMXMU4RYQMSYY?issuepage=9)
+
 ### Książka z Królewca
 
 W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Schönau”, najpewniej szkoła wiejska w Drzonowie. [103](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) To najstarszy ślad szkoły we wsi, jaki mamy. Zamówiła ją też szkoła w Międzyborzu, który należał do tej samej parafii.
@@ -174,6 +178,12 @@ Dobra Schönau szukają człowieka „nieżonatego, prostego i energicznego”.
 
 Dwaj inni Hartwigowie, Otto i Franz, zostali urzędnikami. Urodzili się w 1848 i 1855 roku w folwarku Schönwalde, a maturę zdali w Szczecinku. W 1907 roku Otto był dyrektorem sądu w Gdańsku, a Franz radcą w Trewirze. [101](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n41) [102](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n46)
 
+### Prośba pastora Pischa
+
+W lipcu 1900 roku pastor Pisch napisał do berlińskiej gazety dla ewangelików. Prosił o pomoc dla człowieka ze swojej parafii. W 1891 roku miał on wypadek. Złamał kręgosłup, nogi miał bezwładne i od tego czasu leżał w łóżku. Renty nie dostawał, a rodzice nie żyli. Mieszkał u szwagra, biednego robotnika. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4FUSSTCUTPXRK4YUS6TL75ZCVZJ4EQDU?issuepage=4)
+
+Niecałe trzy tygodnie później pastor podziękował czytelnikom. Wydrukowano spis darów, najczęściej po kilka marek. Radość chorego „była wzruszająca”, napisał Pisch. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FUG3RR5ULP4JUYIZOJIG2OGAYZNJ3DIM?issuepage=4)
+
 ### Czterdzieści osiem lat
 
 We dworze Hartwigów był nadzorca robotników, Hasemann. Pod koniec 1902 roku izba rolnicza dała mu srebrny medal za 48 lat służby bez zarzutu w jednym dworze. O nagrodę wystąpił sam Hartwig. [87](https://archive.org/details/pbc.gda.pl.X_533_2_1902_nr302/page/n8) Hasemann zaczynał więc około 1854 roku.
@@ -193,6 +203,10 @@ W 1898 roku pan Schüler z pobliskiego Fernheide ogłaszał się w gazecie. 
 ### „Jak pan mógł?!”
 
 3 listopada 1898 roku w Chojnicach wybierano posła. Głosowało się wtedy jawnie. Nauczyciel Buttke z Dyminka oddał głos przeciw landratowi. Według skargi, która trafiła do sejmu, podbiegł do niego powiatowy inspektor szkolny Lettau, chwycił go za pierś i zapytał tak głośno, że słyszeli wszyscy dookoła: „Jak pan mógł głosować na Hilgendorffa?!”. Jednym ze świadków był Hartwig ze Schönwalde. [38](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22) Skargę pisała przegrana strona, więc drugiej wersji nie znamy.
+
+### Trzy minuty za markę
+
+W marcu 1905 roku berlińska gazeta podała, dokąd można już dzwonić z Berlina. Na krótkiej liście było Schönau w powiecie człuchowskim. Zwykła rozmowa do trzech minut kosztowała markę. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G4BGT3BIZIP62DS6UJ2ANMJRGBXT2F2D?issuepage=5) Kto miał we wsi telefon, gazeta nie napisała.
 
 ### Czwartek, szósta wieczorem
 
@@ -228,7 +242,13 @@ Po polsku: dobra rycerskie Schönau. Wiadomość o sprzedaży za 530 000 mare
 
 W sierpniu tego samego roku władze prowincji dały powiatowi 11 182 marki. Była to pierwsza rata na szosę ze Schönau do Schönwalde. [110](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_200_166298/page/n1) Chodzi najpewniej o folwark o tej nazwie.
 
-W listopadzie 1913 roku gazeta napisała o kolejnej sprzedaży. Friedrich Hohmann ze Szczecinka kupił za 375 000 marek resztę majątku Schönau. Było to 1400 mórg. [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_269_168515/page/n5) To jedna trzecia tego, co w 1911 roku kupił Cohn. Pozostałą ziemię najpewniej sprzedano już wcześniej. Komu, gazeta nie podała. Nie napisała też, kto sprzedawał resztę.
+W listopadzie 1913 roku gazety pisały o kolejnej sprzedaży. Najpierw podały, że resztę majątku Schönau kupił za 375 000 marek Friedrich Hohmann ze Szczecinka. [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_269_168515/page/n5) 25 listopada przyszło sprostowanie. Kupił ją Stübs z Kołobrzegu za 395 000 marek. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZZUXYNCOSM5SW7TRHFWCF4NFXOHAWQY?issuepage=7) Było to 1400 mórg, jedna trzecia tego, co w 1911 roku kupił Cohn. Kto sprzedawał, gazety nie napisały.
+
+Wiadomo, jak dzielono ziemię. We wrześniu 1913 roku ogłoszenie zapraszało chętnych na 15 dzień miesiąca, od ósmej rano, do karczmarza Lietza. Można było kupić działkę dowolnej wielkości, czasem z budynkami. Osobno sprzedawano resztę majątku, około 1250 mórg z jeziorem i gorzelnią. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W74HGFUUL6BKZNMS5TK4RXEYZOVWFRK2?issuepage=10)
+
+![Okazja do kupna](assets/u_dzialki1913.webp)
+
+Ogłoszenie o podziale majątku Schönau. Działki sprzedawano u karczmarza Lietza. 4 września 1913 roku. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W74HGFUUL6BKZNMS5TK4RXEYZOVWFRK2?issuepage=10)
 
 ### Jeden przypadek ospy
 
@@ -241,6 +261,8 @@ W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rann
 Na listach z 1914 roku: Karl Kath. Z 1915 roku: Hermann Koglin, Hans Pietsch, Helmut Papenfuß, Karl Zell. Z 1916 roku: Paul Kuchenbecker, Paul Kunde, Max Schulz. Karl Kath z 1914 roku najpewniej przeżył. W styczniu 1916 roku podano, że wrócił. [108](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Hans Pietsch z 211. rezerwowego pułku piechoty był w styczniu 1915 roku na liście zaginionych. W październiku podano, że nie żyje. [108](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
+Hans Pietsch był najpewniej synem miejscowego pastora. W marcu 1915 roku pastor Pietsch, jego żona Marie oraz Hedwig i Martha ogłosili w gazecie śmierć jedynego syna i brata. Był studentem i poszedł na wojnę na ochotnika. 23 października 1914 roku został ciężko ranny w szturmie na belgijskie Bixschoote i wkrótce umarł. Miał dwadzieścia dwa lata. Rodzina czekała na pewną wiadomość pięć miesięcy. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2HRY5TM3XVLBHMK2QRMTK2PG57IRHN3F?issuepage=4) Numeru pułku w ogłoszeniu nie ma.
 
 ### Dwa tygodnie za odejście
 
@@ -260,11 +282,19 @@ Wiadomość w gazecie z Torunia, lipiec 1918 roku. [84](https://archive.org/d
 
 Trwał czwarty rok wojny. Podczas gaszenia zawaliła się ściana i ciężko zraniła inwalidę wojskowego. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_168_170472/page/n1) Jak się nazywał i czy przeżył, gazeta nie napisała.
 
+Według innej gazety wszystko trwało trzy godziny. Spłonęło ponad 12 000 cetnarów siana, czyli około sześciuset ton. Przepadły też węgiel i cenne maszyny. Kilka rodzin robotników straciło cały dobytek, a nic nie było ubezpieczone. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DOCEPYVSQFVIDC4SUISWTGMM2QK6AKGE?issuepage=4)
+
 ## 1918–1945 · Czterdzieści nowych gospodarstw
 
 ### Trzy klasy, dwóch nauczycieli
 
 W 1927 roku do szkoły w Schönau chodziło 85 dzieci, 40 chłopców i 45 dziewcząt. Uczyło ich dwóch nauczycieli. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up)
+
+### Majątek za gotówkę
+
+W maju 1928 roku berlińska gazeta napisała, że Stübs sprzedał Schönau bankowi osadniczemu z Berlina. Dostał 670 000 marek gotówką. Na ziemi od razu mieli zamieszkać niemieccy rolnicy „wypędzeni z Polski”. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HXOH5CQUYPSJPPRQIHTPGFECGP5UCSKQ?issuepage=52) Tak ujęła to gazeta. Niemcy wyjeżdżali wtedy z Polski z różnych powodów.
+
+Gazeta podaje, że majątek miał 3000 mórg. W 1913 roku Stübs kupił tylko 1400. Skąd ta różnica, nie wiemy.
 
 ### Koniec majątku
 
@@ -398,6 +428,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1818** — Wehnershof buduje własny kościół. [10](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up)
 
+**31 VIII 1821** — Szkoła z Białego Boru czeka we wsi na pastora i je wiśnie. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HHN5LDRXQ2SLVPIPQGNDMXMU4RYQMSYY?issuepage=9)
+
 **1823** — Szkoła w Drzonowie zamawia kronikę wydaną w Królewcu. [103](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37)
 
 **28 II 1843** — Ucieka ułan Franz Steindorf. [18](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158)
@@ -424,7 +456,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **3 XI 1898** — Awantura na wyborach w Chojnicach. [38](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
 
+**VII 1900** — Pastor Pisch prosi czytelników gazety o pomoc dla chorego. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4FUSSTCUTPXRK4YUS6TL75ZCVZJ4EQDU?issuepage=4)
+
 **XII 1902** — Srebrny medal dla Hasemanna za 48 lat służby. [87](https://archive.org/details/pbc.gda.pl.X_533_2_1902_nr302/page/n8)
+
+**III 1905** — Z Berlina można już zadzwonić do Schönau. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G4BGT3BIZIP62DS6UJ2ANMJRGBXT2F2D?issuepage=5)
 
 **22 XI 1906** — Wypadek pociągu z robotnikami na stacji. Gazeta pisze raz o dwóch zabitych, raz o jednym. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1) [109](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592499/page/n0)
 
@@ -434,15 +470,23 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **pocz. 1911** — Markus Cohn kupuje majątek Schönau. [111](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_029_166047/page/n1)
 
-**XI 1913** — Hohmann kupuje resztę majątku Schönau. [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_269_168515/page/n5)
+**15 IX 1913** — Zapowiedziany dzień sprzedaży działek z majątku. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W74HGFUUL6BKZNMS5TK4RXEYZOVWFRK2?issuepage=10)
+
+**XI 1913** — Gazeta pisze, że resztę majątku Schönau kupił Hohmann. To była przedwczesna wiadomość. [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_269_168515/page/n5)
+
+**25 XI 1913** — Gazeta prostuje: resztę majątku kupił Stübs z Kołobrzegu. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZZUXYNCOSM5SW7TRHFWCF4NFXOHAWQY?issuepage=7)
 
 **V 1914** — Jeden przypadek ospy wśród robotników z Galicji w Karlshofie. [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_112_168661/page/n4)
+
+**23 X 1914** — Hans Pietsch, najpewniej syn pastora, ciężko ranny w Belgii. Wkrótce umiera. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2HRY5TM3XVLBHMK2QRMTK2PG57IRHN3F?issuepage=4)
 
 **1914–1919** — Listy strat z wojny. Przy 8 nazwiskach słowo „nie żyje”. [108](https://doi.org/10.5281/zenodo.18330751)
 
 **1915** — Robotnik z Karlshofu dostaje dwa tygodnie więzienia, bo odszedł bez zgody urzędu. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_115_168997/page/n5)
 
 **VII 1918** — W majątku płonie dziewięć budynków. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_168_170472/page/n1)
+
+**V 1928** — Gazeta pisze, że Stübs sprzedał majątek bankowi osadniczemu. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HXOH5CQUYPSJPPRQIHTPGFECGP5UCSKQ?issuepage=52)
 
 **1932** — Podział majątku na 40 gospodarstw. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg)
 
@@ -995,6 +1039,33 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 113. [„Die Presse”, Toruń, nr 49, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_049_165074/page/n1) · DE  
    Wiadomość z Białego Boru z 23 lutego: sprzedaż Schönau, Karlshofu i Dohnrey — Odczyt ze skanu · XII 2026
+
+114. [Berlinische Nachrichten, 18 IX 1821](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HHN5LDRXQ2SLVPIPQGNDMXMU4RYQMSYY?issuepage=9) · DE  
+   S. 9: list magistratu Białego Boru z 1 września: szkoła czeka w Schönau na pastora — Odczyt ze skanu · XII 2026
+
+115. [Der Reichsbote, 8 VII 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4FUSSTCUTPXRK4YUS6TL75ZCVZJ4EQDU?issuepage=4) · DE  
+   S. 4: prośba pastora Pischa o pomoc dla chorego — Odczyt ze skanu · XII 2026
+
+116. [Der Reichsbote, 26 VII 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FUG3RR5ULP4JUYIZOJIG2OGAYZNJ3DIM?issuepage=4) · DE  
+   S. 4: spis darów i podziękowanie pastora Pischa — Odczyt ze skanu · XII 2026
+
+117. [Berliner Neueste Nachrichten, 12 III 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G4BGT3BIZIP62DS6UJ2ANMJRGBXT2F2D?issuepage=5) · DE  
+   S. 5: nowe miejscowości, do których można dzwonić z Berlina — Odczyt ze skanu · XII 2026
+
+118. [Deutsche Tageszeitung, 4 IX 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W74HGFUUL6BKZNMS5TK4RXEYZOVWFRK2?issuepage=10) · DE  
+   S. 10: ogłoszenie o podziale dóbr Schönau — Odczyt ze skanu · XII 2026
+
+119. [Deutsche Tageszeitung, 25 XI 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZZUXYNCOSM5SW7TRHFWCF4NFXOHAWQY?issuepage=7) · DE  
+   S. 7: sprostowanie: Schönau kupił Stübs z Kołobrzegu — Odczyt ze skanu · XII 2026
+
+120. [Der Reichsbote, 23 III 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2HRY5TM3XVLBHMK2QRMTK2PG57IRHN3F?issuepage=4) · DE  
+   S. 4: ogłoszenie rodziny pastora Pietscha o śmierci Hansa — Odczyt ze skanu · XII 2026
+
+121. [Berliner Tageblatt, 20 VII 1918](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DOCEPYVSQFVIDC4SUISWTGMM2QK6AKGE?issuepage=4) · DE  
+   S. 4: telegram o pożarze w majątku Schönau — Odczyt ze skanu · XII 2026
+
+122. [Berliner Tageblatt, 13 V 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HXOH5CQUYPSJPPRQIHTPGFECGP5UCSKQ?issuepage=52) · DE  
+   S. 52: Stübs sprzedaje majątek bankowi osadniczemu — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
