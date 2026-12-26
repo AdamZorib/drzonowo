@@ -214,7 +214,13 @@ Na torfowisku ludzie pływali rowami w łódkach, które przypominały mu nieck
 
 ### Nowy właściciel dóbr
 
-Na początku 1911 roku majątek Schönau zmienił właściciela. Pan von Scheinvogel sprzedał go za 530 000 marek. Kupił go Markus Cohn ze Schönebergu pod Berlinem. Gazeta nazwała go rentierem. Tak mówiono o ludziach, którzy żyli z oszczędności albo z majątku. Dobra miały około 4200 mórg, czyli mniej więcej tysiąc hektarów. [111](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_029_166047/page/n1) Kiedy przestali je mieć Hartwigowie i jak długo miał je Cohn, nie wiemy.
+W lutym 1910 roku gazeta napisała, że baron von Scheinvogel sprzedał Schönau. Majątek miał przejść na Isaaksohna z Berlina za 650 000 marek. Baron miał go dopiero od roku i dał za niego 400 000. Isaaksohn kupił też od von Zitzewitza dwa sąsiednie majątki, Karlshof i Dohnrey. [113](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_049_165074/page/n1)
+
+![„Besitzwechsel”](assets/u_schoenau1910.webp)
+
+Po polsku: zmiana właściciela. Wiadomość o sprzedaży Schönau, czyli Drzonowa, z 23 lutego. [113](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_049_165074/page/n1)
+
+Rok później gazeta pisała co innego. Na początku 1911 roku Schönau sprzedał znowu von Scheinvogel, a nie Isaaksohn. Cena była niższa, 530 000 marek. Kupił je Markus Cohn ze Schönebergu pod Berlinem. Gazeta nazwała go rentierem. Tak mówiono o ludziach, którzy żyli z oszczędności albo z majątku. Dobra miały około 4200 mórg, czyli mniej więcej tysiąc hektarów. [111](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_029_166047/page/n1) Możliwe, że pierwsza sprzedaż nie doszła do skutku. Kto miał dobra między Hartwigami a von Scheinvogelem i jak długo miał je Cohn, nie wiemy.
 
 ![„Rittergut Schoenau”](assets/u_majatek1911.webp)
 
@@ -423,6 +429,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **22 XI 1906** — Wypadek pociągu z robotnikami na stacji. Gazeta pisze raz o dwóch zabitych, raz o jednym. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1) [109](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592499/page/n0)
 
 **8 VII 1907** — Fritz Römer opisuje rośliny koło wsi. [41](https://archive.org/details/schriften484919071908phys)
+
+**II 1910** — Gazeta pisze o sprzedaży majątku Schönau Isaaksohnowi z Berlina. [113](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_049_165074/page/n1)
 
 **pocz. 1911** — Markus Cohn kupuje majątek Schönau. [111](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_029_166047/page/n1)
 
@@ -984,6 +992,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 112. [„Die Presse”, Toruń, nr 269, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_269_168515/page/n5) · DE  
    Wiadomości z powiatu z 13 listopada: Hohmann ze Szczecinka kupuje resztę dóbr Schönau — Odczyt ze skanu · XII 2026
+
+113. [„Die Presse”, Toruń, nr 49, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_049_165074/page/n1) · DE  
+   Wiadomość z Białego Boru z 23 lutego: sprzedaż Schönau, Karlshofu i Dohnrey — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
