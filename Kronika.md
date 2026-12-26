@@ -10,7 +10,7 @@ Drzonowo leży przy drodze ze Szczecinka do Białego Boru, nad jeziorem. Do 1945
 
 W 1877 roku pastor Asticker wysłał do muzeum w Królewcu ostrze włóczni. Miało ponad dwadzieścia centymetrów i było zrobione z kości albo z rogu. Znaleziono je w torfowisku, obok czaszki łosia. [1](https://www.digitale-sammlungen.de/de/view/bsb11355726?page=656) Dziesięć lat później badacz pradziejów zaliczył je do epoki kamienia. [2](https://www.digitale-sammlungen.de/de/view/bsb11470501?page=64)
 
-Czy to włócznia zabiła łosia? Nikt tego nie zapisał. Nie wiemy też, które to było torfowisko. Ale trudno o lepszy początek historii wsi.
+Czy to włócznia zabiła łosia? Nikt tego nie zapisał. Nie wiemy też, które to było torfowisko.
 
 ![Ostrze z torfowiska](assets/wlocznia1877.webp)
 
@@ -18,9 +18,9 @@ Muzeum w Królewcu dziękuje pastorowi Astickerowi. Ostatnie słowa: „znalezi
 
 Dziś na liście stanowisk archeologicznych jest w Drzonowie jedenaście miejsc. [82](https://bip.bialybor.com.pl/dokumenty/3219) Z jakich są czasów, lista nie mówi.
 
-### Dzień świętej Łucji, 1378 rok
+### Przywilej dla rodziny Zcenge
 
-13 grudnia 1378 roku na zamku w [Człuchowie](https://adamzorib.github.io/czluchow/) wielki mistrz Winrich von Kniprode wydał [przywilej](https://adamzorib.github.io/czarne/slownik.html#przywilej). Dał 60 [włók](https://adamzorib.github.io/czarne/slownik.html#wloka) Hermanowi Zcenge i dzieciom jego krewnego Kunekego, który najpewniej już nie żył. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+13 grudnia 1378 roku, w dniu świętej Łucji, na zamku w [Człuchowie](https://adamzorib.github.io/czluchow/) wielki mistrz Winrich von Kniprode wydał [przywilej](https://adamzorib.github.io/czarne/slownik.html#przywilej). Dał 60 [włók](https://adamzorib.github.io/czarne/slownik.html#wloka) Hermanowi Zcenge i dzieciom jego krewnego Kunekego, który najpewniej już nie żył. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Rodzina miała wystawiać na wojnę dwóch lekkozbrojnych. Miała też pomagać przy zamkach. Wielki mistrz przyznał, że ziemia jest tu słaba, i obniżył daninę. Od każdej obsadzonej włóki wystarczył jeden korzec owsa. Na znak, kto tu rządzi, trzeba było co roku na świętego Marcina oddać dwa funty wosku i dwa feniki. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -28,13 +28,15 @@ Rodzina miała wystawiać na wojnę dwóch lekkozbrojnych. Miała też pomagać 
 
 Wydanie Paula Panskego z 1921 roku. W połowie tekstu: „wend der ackir geringe ist do-selbins”, bo rola jest tam licha. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+### Spalona wieś
+
+Niemieckie opracowanie z 1976 roku podaje, że w 1411 roku wieś z kościołem spalili pomorscy rycerze. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) Dokumentu z tamtych czasów nie znaleźliśmy.
+
 ### Kto dziedziczy po Michelu?
 
 W 1438 roku rada miejska w Białogardzie napisała do komtura w Człuchowie. We wsi Schonowe zmarł Michel Parchelyn. Rada poświadczyła, kto jest jego najbliższym krewnym: Claus Kartzeke. Ojciec zmarłego też miał na imię Claus. Był krawcem i pochodził spod Białogardu. Świadkowie przysięgli to z wyciągniętymi ramionami. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 List przetrwał w archiwum w Gdańsku. To najstarszy ślad zwykłego mieszkańca tej wsi, a przynajmniej kogoś, kto w niej umarł.
-
-Niemieckie opracowanie z 1976 roku podaje, że w 1411 roku wieś z kościołem spalili pomorscy rycerze. Dokumentu z tamtych czasów nie znaleźliśmy. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg)
 
 ## 1466–1772 · Kościół, dwór i granica za polem
 
@@ -56,9 +58,9 @@ Jeszcze w 1793 roku z powodu tej jednej filii zasiadał w pomorskim zgromadz
 
 Po prawej Prusy Zachodnie, po lewej Pomorze. Kościół w Dolgen stoi już za granicą, choć obsługiwał go pastor ze Schönau. [45](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
-### Rok 1638
+### Dżuma i czarownice
 
-To samo opracowanie z 1976 roku pisze, że w 1638 roku dżuma zabrała tu około 130 osób. Dwie kobiety miano wtedy spalić jako czarownice. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) Autor nie podał, skąd to wie. Zapisujemy to, bo milczenie byłoby gorsze, ale źródła nadal szukamy.
+Opracowanie z 1976 roku, które pisze o spaleniu wsi, podaje też, że w 1638 roku dżuma zabrała tu około 130 osób. Dwie kobiety miano wtedy spalić jako czarownice. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) Autor nie podał, skąd to wie. Starszego źródła nie znaleźliśmy.
 
 ### Panna Kleist
 
@@ -70,13 +72,11 @@ Przed 1652 rokiem było tu już sześciu ewangelickich pastorów. Nazwisko znamy
 
 Grützmacher służył w Schönau do 1790 roku. Zaczynał za polskiego króla Augusta III, a kończył jako poddany króla pruskiego. [11](http://poewangelicku.pl/przewodnik/dziedzictwo/drzonowo.html)
 
-W 1815 roku urodził się w Drzonowie inny Grützmacher, Otto Casimir Theodor, syn ówczesnego pastora. Zdał maturę w Szczecinku i studiował teologię w Królewcu. Własnej parafii nie doczekał. Umarł na gruźlicę 28 listopada 1842 roku w [Sąpolnie](https://adamzorib.github.io/sapolno/). [98](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n22)
-
 ## 1772–1871 · Spór o kościół i ułan, który zniknął
 
 ### Trzydzieści dymów
 
-W 1789 roku wieś miała 30 domów, trzy folwarki i trzech właścicieli. [14](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=349) Około 1818 roku mieszkało w niej 158 osób. [16](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=272) W 1800 roku stanął nowy, drewniany kościół z osobną dzwonnicą. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
+W 1789 roku wieś miała 30 domów, trzy folwarki i trzech właścicieli. [14](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=349) W 1800 roku stanął nowy, drewniany kościół z osobną dzwonnicą. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) Około 1818 roku we wsi mieszkało 158 osób. [16](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=272)
 
 ![Trzydzieści dymów, trzech panów](assets/goldbeck1789.webp)
 
@@ -85,6 +85,10 @@ Nagłówek tabeli i wiersz wsi. Kościół luterański, macierzysty dla Dyminka
 ### Mimo sprzeciwu pastora
 
 Mieszkańcy osady Wehnershof należeli do tej samej parafii. W 1818 roku kilku gospodarzy zbudowało sobie własny kościół, mały i drewniany. Kronikarz zapisał, że zrobili to „mimo protestu pastora ze Schönau”. [10](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up) Tym pastorem był pewnie Otto Grützmacher, powołany około 1812 roku. [90](https://archive.org/details/familiengeschichtliche-blatter-jg-18) Dziś to [Międzybórz](https://adamzorib.github.io/miedzyborz/).
+
+### Syn pastora
+
+W 1815 roku urodził się w Drzonowie Otto Casimir Theodor Grützmacher, syn ówczesnego pastora. Zdał maturę w Szczecinku i studiował teologię w Królewcu. Własnej parafii nie doczekał. Umarł na gruźlicę 28 listopada 1842 roku w [Sąpolnie](https://adamzorib.github.io/sapolno/). [98](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n22)
 
 ### Drzewa pana von Deminskiego
 
@@ -118,9 +122,13 @@ W 1866 roku Prusy walczyły z Austrią. Na liście strat stoi fizylier Bernha
 
 ## 1871–1918 · Pociąg o 5:52
 
-### 1 października 1878 roku
+### Siedziba okręgu
 
-Tego dnia otwarto kolej ze Szczecinka w stronę Słupska i wybrzeża. [25](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372) Schönau dostało przystanek. Pociąg do Słupska odjeżdżał o 5:52 rano i o 2:57 po południu. Do Szczecinka o 9:34 i o 8:36 wieczorem. Jazda do Szczecinka trwała niecałą godzinę. [26](https://www.digitale-sammlungen.de/de/view/bsb11370493?page=268)
+W 1874 roku Schönau zostało siedzibą [okręgu urzędowego](https://adamzorib.github.io/czarne/slownik.html#okreg). Należało do niego dziesięć gmin i dworów z okolicy. Naczelnikiem został Hartwig, właściciel dóbr. [24](http://www.territorial.de/pommern/schlocha/schoenau.htm) Hartwig był też patronem szkoły. W 1887 roku Volkmar Freiberg, lat dwadzieścia pięć, uczył w niej sam sto dzieci. [77](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up)
+
+### Pierwszy pociąg
+
+1 października 1878 roku otwarto kolej ze Szczecinka w stronę Słupska i wybrzeża. [25](https://www.digitale-sammlungen.de/de/view/bsb11363799?page=372) Schönau dostało przystanek. Pociąg do Słupska odjeżdżał o 5:52 rano i o 2:57 po południu. Do Szczecinka o 9:34 i o 8:36 wieczorem. Jazda do Szczecinka trwała niecałą godzinę. [26](https://www.digitale-sammlungen.de/de/view/bsb11370493?page=268)
 
 Dworzec postawiono pod lasem, półtora kilometra od wsi. [46](https://maps.mapywig.org/) [39](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) Stoi do dziś.
 
@@ -132,9 +140,17 @@ Schönau jest w trzecim wierszu. Do Słupska pociąg odchodził o 5:52 rano i�
 
 Dworzec stoi półtora kilometra od wsi. Fot. Tomasz Sienicki, 27 września 2016, Wikimedia Commons, CC BY 4.0. [74](https://commons.wikimedia.org/wiki/File:Drzonowo_Stacja_2_20160927_ubt.jpg)
 
+### Nowy kościół
+
+28 października 1883 roku poświęcono murowany kościół. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) To ten sam, który stoi w Drzonowie do dziś. W 1890 roku parafia liczyła 1100 osób. W jednym roku były w niej 63 chrzty, 18 ślubów i 24 pogrzeby. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
+
+![Kościół z 1883 roku](assets/kosciol.webp)
+
+Dziś pod wezwaniem Krzyża Świętego. Fot. Torrosbak, 15 września 2025, Wikimedia Commons, CC BY-SA 4.0. [70](https://commons.wikimedia.org/wiki/File:Drzonowo_11.jpg)
+
 ### Listy i depesze
 
-21 kwietnia 1887 roku na przystanku otwarto pocztę. Listonosz chodził stąd do siedmiu miejscowości. [29](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=298) W 1893 roku doszedł telegraf. [30](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=473) Piętnaście lat po pierwszym pociągu wieś miała połączenie z całym światem.
+21 kwietnia 1887 roku na przystanku otwarto pocztę. Listonosz chodził stąd do siedmiu miejscowości. [29](https://www.digitale-sammlungen.de/de/view/bsb11575913?page=298) W 1893 roku doszedł telegraf. [30](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=473)
 
 ![Listonosz z przystanku](assets/poczta1887.webp)
 
@@ -147,18 +163,6 @@ Na poczcie można było odbierać listy bez podawania nazwiska. W czerwcu 1896�
 Ogłoszenie leśniczego z odpowiedzią na pocztę w Schönau, czerwiec 1896 roku. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_142_257705/page/n6)
 
 W 1901 roku pocztę przejął Buchholz, który był już agentem kolejowym. Poprzednik, Becker, odszedł z własnej woli. [88](https://www.digitale-sammlungen.de/de/view/bsb12048224?page=52)
-
-### Siedziba okręgu
-
-W 1874 roku Schönau zostało siedzibą [okręgu urzędowego](https://adamzorib.github.io/czarne/slownik.html#okreg). Należało do niego dziesięć gmin i dworów z okolicy. Naczelnikiem został Hartwig, właściciel dóbr. [24](http://www.territorial.de/pommern/schlocha/schoenau.htm) Hartwig był też patronem szkoły. W 1887 roku Volkmar Freiberg, lat dwadzieścia pięć, uczył w niej sam sto dzieci. [77](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up)
-
-### Nowy kościół
-
-28 października 1883 roku poświęcono murowany kościół. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) To ten sam, który stoi w Drzonowie do dziś. W 1890 roku parafia liczyła 1100 osób. W jednym roku były w niej 63 chrzty, 18 ślubów i 24 pogrzeby. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
-
-![Kościół z 1883 roku](assets/kosciol.webp)
-
-Dziś pod wezwaniem Krzyża Świętego. Fot. Torrosbak, 15 września 2025, Wikimedia Commons, CC BY-SA 4.0. [70](https://commons.wikimedia.org/wiki/File:Drzonowo_11.jpg)
 
 ### Dwa protokoły w Dyminku
 
@@ -182,7 +186,7 @@ Dwaj inni Hartwigowie, Otto i Franz, zostali urzędnikami. Urodzili się w 184
 
 W 1898 roku pan Schüler z pobliskiego Fernheide ogłaszał się w gazecie. Sprzedawał ozdobne ptaki, czternaście marek za parę. [35](https://www.digitale-sammlungen.de/de/view/bsb11855493?page=434)
 
-### „Jak pan mógł?!”
+### Głos przeciw landratowi
 
 3 listopada 1898 roku w Chojnicach wybierano posła. Głosowało się wtedy jawnie. Nauczyciel Buttke z Dyminka oddał głos przeciw landratowi. Według skargi, która trafiła do sejmu, podbiegł do niego powiatowy inspektor szkolny Lettau, chwycił go za pierś i zapytał tak głośno, że słyszeli wszyscy dookoła: „Jak pan mógł głosować na Hilgendorffa?!”. Jednym ze świadków był Hartwig ze Schönwalde. [38](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22) Skargę pisała przegrana strona, więc drugiej wersji nie znamy.
 
@@ -192,7 +196,7 @@ W lipcu 1900 roku pastor Pietsch napisał do berlińskiej gazety dla ewangelik
 
 Niecałe trzy tygodnie później pastor podziękował czytelnikom. Wydrukowano spis darów, najczęściej po kilka marek. Radość chorego „była wzruszająca”, napisał pastor. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FUG3RR5ULP4JUYIZOJIG2OGAYZNJ3DIM?issuepage=4)
 
-### Czterdzieści osiem lat
+### Medal za 48 lat służby
 
 We dworze Hartwigów był nadzorca robotników, Hasemann. Pod koniec 1902 roku izba rolnicza dała mu srebrny medal za 48 lat służby bez zarzutu w jednym dworze. O nagrodę wystąpił sam Hartwig. [87](https://archive.org/details/pbc.gda.pl.X_533_2_1902_nr302/page/n8) Hasemann zaczynał więc około 1854 roku.
 
@@ -200,7 +204,7 @@ We dworze Hartwigów był nadzorca robotników, Hasemann. Pod koniec 1902 roku 
 
 Lista nagrodzonych w gazecie z Gdańska, 27 grudnia 1902 roku. [87](https://archive.org/details/pbc.gda.pl.X_533_2_1902_nr302/page/n8)
 
-### Dwieście trzydzieści dwie świnie
+### Zwierzęta w majątkach
 
 W 1903 roku książka adresowa policzyła zwierzęta w okolicznych majątkach. Schönwalde miało wtedy innego właściciela, doktora Ericha Weissa. Trzymał 21 koni, 76 sztuk bydła i 232 świnie. Karlshof miał osobno 92 owce. W samym Schönau działała gorzelnia na parę. [39](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up)
 
@@ -210,13 +214,13 @@ W marcu 1905 roku berlińska gazeta podała, dokąd można już dzwonić z Be
 
 ### Koniec kasy
 
-We wsi działała kasa oszczędności i pożyczek. 11 listopada 1906 roku członkowie postanowili ją rozwiązać. Jej sprawy mieli zamknąć pastor Pietsch i gospodarz Röder. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BJQHCXRY4AWDTEVRKQBJQ36A3LOWSOIU?issuepage=29) Kiedy powstała i dlaczego ją zamknięto, nie wiemy. Pastor Pietsch sześć lat wcześniej prosił o pomoc czytelników gazety. W pierwszej wojnie światowej stracił jedynego syna. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2HRY5TM3XVLBHMK2QRMTK2PG57IRHN3F?issuepage=4)
+We wsi działała kasa oszczędności i pożyczek. 11 listopada 1906 roku członkowie postanowili ją rozwiązać. Jej sprawy mieli zamknąć pastor Pietsch i gospodarz Röder. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BJQHCXRY4AWDTEVRKQBJQ36A3LOWSOIU?issuepage=29) Kiedy powstała i dlaczego ją zamknięto, nie wiemy.
 
 ![Pastor i gospodarz zamykają kasę](assets/u_kasadrzonowo1906.webp)
 
 Członkowie rozwiązali kasę 11 listopada 1906 roku. Schönau to Drzonowo. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BJQHCXRY4AWDTEVRKQBJQ36A3LOWSOIU?issuepage=29)
 
-### Czwartek, szósta wieczorem
+### Zderzenie na stacji
 
 W czwartek 22 listopada 1906 roku, około szóstej wieczorem, na stacji Schönau pociąg towarowy wjechał w pociąg z robotnikami. Dwóch robotników zginęło na miejscu. Kilku było ciężko rannych. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1)
 
@@ -232,9 +236,9 @@ Po polsku: wypadek na kolei. Początek drugiej wiadomości, „Bahnhof Schönau�
 
 8 lipca 1907 roku botanik Fritz Römer jechał porannym pociągiem z Białego Boru do Schönau. Już z okna wagonu spisywał wierzby i dziewannę. Lipiec był bardzo mokry. Koło dworca zobaczył wielkie wrzosowiska, a we wsi dwa jeziorka połączone rowem. [41](https://archive.org/details/schriften484919071908phys)
 
-Na torfowisku ludzie pływali rowami w łódkach, które przypominały mu niecki do ciasta. Na cmentarzu w Fernheide ludzie najchętniej sadzili na grobach rojnik. [41](https://archive.org/details/schriften484919071908phys) Szukał roślin, a przy okazji zostawił nam jeden z najżywszych opisów okolicy.
+Na torfowisku ludzie pływali rowami w łódkach, które przypominały mu niecki do ciasta. Na cmentarzu w Fernheide ludzie najchętniej sadzili na grobach rojnik. [41](https://archive.org/details/schriften484919071908phys)
 
-### Nowy właściciel dóbr
+### Dobra zmieniają właścicieli
 
 W lutym 1910 roku gazeta napisała, że baron von Scheinvogel sprzedał Schönau. Majątek miał przejść na Isaaksohna z Berlina za 650 000 marek. Baron miał go dopiero od roku i dał za niego 400 000. Isaaksohn kupił też od von Zitzewitza dwa sąsiednie majątki, Karlshof i Dohnrey. [113](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_049_165074/page/n1)
 
@@ -248,15 +252,19 @@ Rok później gazeta pisała co innego. Na początku 1911 roku Schönau sprzeda
 
 Po polsku: dobra rycerskie Schönau. Wiadomość o sprzedaży za 530 000 marek. [111](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_029_166047/page/n1)
 
-W sierpniu tego samego roku władze prowincji dały powiatowi 11 182 marki. Była to pierwsza rata na szosę ze Schönau do Schönwalde. [110](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_200_166298/page/n1) Chodzi najpewniej o folwark o tej nazwie.
+### Pieniądze na szosę
 
-W listopadzie 1913 roku gazety pisały o kolejnej sprzedaży. Najpierw podały, że resztę majątku Schönau kupił za 375 000 marek Friedrich Hohmann ze Szczecinka. [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_269_168515/page/n5) 25 listopada przyszło sprostowanie. Kupił ją Stübs z Kołobrzegu za 395 000 marek. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZZUXYNCOSM5SW7TRHFWCF4NFXOHAWQY?issuepage=7) Było to 1400 mórg, jedna trzecia tego, co w 1911 roku kupił Cohn. Kto sprzedawał, gazety nie napisały.
+W sierpniu 1911 roku władze prowincji dały powiatowi 11 182 marki. Była to pierwsza rata na szosę ze Schönau do Schönwalde. [110](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_200_166298/page/n1) Chodzi najpewniej o folwark o tej nazwie.
 
-Wiadomo, jak dzielono ziemię. We wrześniu 1913 roku ogłoszenie zapraszało chętnych na 15 dzień miesiąca, od ósmej rano, do karczmarza Lietza. Można było kupić działkę dowolnej wielkości, czasem z budynkami. Osobno sprzedawano resztę majątku, około 1250 mórg z jeziorem i gorzelnią. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W74HGFUUL6BKZNMS5TK4RXEYZOVWFRK2?issuepage=10)
+### Działki i reszta majątku
+
+We wrześniu 1913 roku ogłoszenie zapraszało chętnych na 15 dzień miesiąca, od ósmej rano, do karczmarza Lietza. Można było kupić działkę dowolnej wielkości, czasem z budynkami. Osobno sprzedawano resztę majątku, około 1250 mórg z jeziorem i gorzelnią. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W74HGFUUL6BKZNMS5TK4RXEYZOVWFRK2?issuepage=10)
 
 ![Okazja do kupna](assets/u_dzialki1913.webp)
 
 Ogłoszenie o podziale majątku Schönau. Działki sprzedawano u karczmarza Lietza. 4 września 1913 roku. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W74HGFUUL6BKZNMS5TK4RXEYZOVWFRK2?issuepage=10)
+
+W listopadzie 1913 roku gazety pisały, kto kupił resztę majątku. Najpierw podały, że Friedrich Hohmann ze Szczecinka za 375 000 marek. [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_269_168515/page/n5) 25 listopada przyszło sprostowanie. Kupił ją Stübs z Kołobrzegu za 395 000 marek. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZZUXYNCOSM5SW7TRHFWCF4NFXOHAWQY?issuepage=7) Było to 1400 mórg, jedna trzecia tego, co w 1911 roku kupił Cohn. Kto sprzedawał, gazety nie napisały.
 
 ### Jeden przypadek ospy
 
@@ -280,7 +288,7 @@ Wiosną 1915 roku, w czasie wojny, toruńska gazeta napisała o procesie robo
 
 Po polsku: robotnik sezonowy Johann Wenderlich. Wiadomość zaczyna się na końcu pierwszego wiersza. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_115_168997/page/n5)
 
-### Pod młotek
+### Licytacja 680 hektarów
 
 W czerwcu 1916 roku gazeta z Torunia wydrukowała listę przymusowych licytacji. Jest na niej M. Cohn ze Schönau, najpewniej ten, który kupił dobra w 1911 roku. 23 czerwca o dziesiątej rano sąd w Białym Borze miał sprzedać 680 hektarów jego ziemi. [130](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_142_169778/page/n7) W 1911 roku kupił ponad tysiąc hektarów. W 1913 roku majątek dzielono na działki, a około 350 hektarów wziął Stübs. Może te 680 hektarów to ziemia, której wtedy nie sprzedano. Czy do licytacji doszło i kto kupił, nie wiemy. W 1928 roku Stübs miał tu już więcej ziemi niż w 1913.
 
@@ -300,7 +308,7 @@ Według innej gazety wszystko trwało trzy godziny. Spłonęło ponad 12 000 ce
 
 ### Trzy klasy, dwóch nauczycieli
 
-W 1927 roku do szkoły w Schönau chodziło 85 dzieci, 40 chłopców i 45 dziewcząt. Uczyło ich dwóch nauczycieli. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up)
+W 1927 roku do szkoły w Schönau chodziło 85 dzieci, 40 chłopców i 45 dziewcząt. Uczyło ich dwóch nauczycieli w trzech klasach. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up)
 
 ### Majątek za gotówkę
 
@@ -320,17 +328,17 @@ W 1932 roku ziemię dworu podzielono na 40 gospodarstw dla osadników. [5](htt
 
 W 1934 roku na wschód od wsi zbudowano odcinek Wału Pomorskiego, czyli niemieckich umocnień. Według miłośników fortyfikacji z Miastka było tu ponad pięćdziesiąt schronów i rów przeciwczołgowy. [50](https://web.archive.org/web/20090601063305/http://pkeu_miastko.republika.pl/pkeu/DANE/drzonowo.htm)
 
-### Noc z 25 na 26 lutego 1945 roku
-
-Około północy przed wieś dotarły czołgi radzieckiej 18. Brygady Pancernej Gwardii. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) O świcie Drzonowo było zdobyte. Zaatakowały je dwa oddziały jednocześnie. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3325) Marszałek Rokossowski, który dowodził całym frontem, wspominał potem też walkę o stację. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69605) Jego żołnierze, pisał, „rozgromili duże zgrupowanie wroga, zagarnęli łupy i wzięli wielu jeńców”. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69605) Co przeżyli mieszkańcy, nie wiemy. Relacji z tamtej nocy nie znaleźliśmy.
-
-Na powojennej liście zaginionych jest rolnik Friedrich Ruchotzke z Schönau, 42 lata, najpewniej stąd. Wymieniono go wśród ludzi z Volkssturmu, czyli z oddziałów, do których pod koniec wojny brano cywilów. Ostatni raz wiedziano o nim w styczniu 1945 roku, w samej wsi. [83](https://archive.org/details/vc-vermiss/page/n4)
-
 ### Dziecko z plebanii
 
 11 czerwca 1943 roku urodził się w Schönau Helmut Domke, [86](https://de.wikipedia.org/wiki/Helmut_Domke_(Politiker)) syn pastora. [85](https://archive.org/details/oapen-20.500.12657-47748) Nie miał jeszcze dwóch lat, gdy rodzina musiała uciekać. Zrobił maturę w Bad Wilsnack w Brandenburgii i został fizykiem. Od 1966 do 1990 roku pracował w obserwatorium astrofizycznym w Poczdamie. [86](https://de.wikipedia.org/wiki/Helmut_Domke_(Politiker))
 
 W 1990 roku, w ostatnich miesiącach NRD, był sekretarzem stanu w ministerstwie spraw zagranicznych, czyli kimś w rodzaju wiceministra. [86](https://de.wikipedia.org/wiki/Helmut_Domke_(Politiker)) Potem przez cztery lata zajmował się w Brandenburgii wyjazdem radzieckich wojsk. Na starość kierował fundacją, która zbliża Niemców z ludźmi na Wschodzie. [85](https://archive.org/details/oapen-20.500.12657-47748) Zmarł w 2021 roku. [86](https://de.wikipedia.org/wiki/Helmut_Domke_(Politiker))
+
+### Front w Drzonowie
+
+W nocy z 25 na 26 lutego 1945 roku, około północy, przed wieś dotarły czołgi radzieckiej 18. Brygady Pancernej Gwardii. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) O świcie Drzonowo było zdobyte. Zaatakowały je dwa oddziały jednocześnie. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3325) Marszałek Rokossowski, który dowodził całym frontem, wspominał potem też walkę o stację. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69605) Jego żołnierze, pisał, „rozgromili duże zgrupowanie wroga, zagarnęli łupy i wzięli wielu jeńców”. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69605) Co przeżyli mieszkańcy, nie wiemy. Relacji z tamtej nocy nie znaleźliśmy.
+
+Na powojennej liście zaginionych jest rolnik Friedrich Ruchotzke z Schönau, 42 lata, najpewniej stąd. Wymieniono go wśród ludzi z Volkssturmu, czyli z oddziałów, do których pod koniec wojny brano cywilów. Ostatni raz wiedziano o nim w styczniu 1945 roku, w samej wsi. [83](https://archive.org/details/vc-vermiss/page/n4)
 
 ## Od 1945 · Iskry, wiecha i pisarze w szkole
 
@@ -346,19 +354,11 @@ Dziennik urzędowy z listą gromad. W pierwszych wierszach Drzonowo i jego da
 
 We wrześniu 1947 roku mieszkało tu 19 rodzin polskich i 27 ukraińskich. Ukraińcy stanowili więc ponad połowę wsi. Nie przyjechali z własnej woli. Wojsko wysiedliło ich z południowego wschodu Polski w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [75](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
-### Od piątej rano
+### Wybory w 1965 roku
 
 30 maja 1965 roku były wybory. Partia dbała, żeby głosowali wszyscy. W Drzonowie ludzie zbierali się pod lokalem już od piątej rano. Przed jedenastą zagłosowało ponad osiemdziesiąt procent. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65851)
 
-W lipcu tego samego roku przyjechały dzieci z kolonii wrocławskiej fabryki wagonów. Na święto państwowe wystąpiły przed mieszkańcami. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65882)
-
-### Fajka
-
-We wrześniu 1966 roku dwaj pracownicy gorzelni poszli na dożynki do pobliskiego PGR-u. Według prokuratora jeden z nich miał nową fajkę z kiosku i dawał ją innym do spróbowania. Potem zobaczył fajkę u innego gościa i uznał ją za swoją. Doszło do bójki. Ten gość po kilkunastu dniach zmarł w szpitalu. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66557)
-
-### Nocny strażnik
-
-W nocy z 24 na 25 sierpnia 1967 roku ktoś włamał się do sklepów w Drzonowie. Zginął wtedy nocny strażnik Bronisław Sulima. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70948) [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71009) Dwa miesiące później ci sami ludzie zabili kobietę w innej wsi. Główny sprawca dostał najpierw dożywocie. W styczniu 1971 roku Sąd Najwyższy zmienił karę na śmierć. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69651) [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71009)
+W lipcu 1965 roku przyjechały dzieci z kolonii wrocławskiej fabryki wagonów. Na święto państwowe wystąpiły przed mieszkańcami. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65882)
 
 ### Listonosz z nagrodą
 
@@ -370,23 +370,33 @@ W 1967 roku gazeta nazwała go Henrykiem. Pewnie się pomyliła, ale mogło te
 
 Dom numer 2 przy głównej ulicy. Fot. Torrosbak, 15 września 2025, Wikimedia Commons, CC BY-SA 4.0. [72](https://commons.wikimedia.org/wiki/File:Drzonowo_21.jpg)
 
+### Bójka na dożynkach
+
+We wrześniu 1966 roku dwaj pracownicy gorzelni poszli na dożynki do pobliskiego PGR-u. Według prokuratora jeden z nich miał nową fajkę z kiosku i dawał ją innym do spróbowania. Potem zobaczył fajkę u innego gościa i uznał ją za swoją. Doszło do bójki. Ten gość po kilkunastu dniach zmarł w szpitalu. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66557)
+
+### Nocny strażnik
+
+W nocy z 24 na 25 sierpnia 1967 roku ktoś włamał się do sklepów w Drzonowie. Zginął wtedy nocny strażnik Bronisław Sulima. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70948) [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71009) Dwa miesiące później ci sami ludzie zabili kobietę w innej wsi. Główny sprawca dostał najpierw dożywocie. W styczniu 1971 roku Sąd Najwyższy zmienił karę na śmierć. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69651) [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71009)
+
 ### Dwadzieścia trzy pożary
 
 Sierpień 1969 roku był bardzo suchy. Parowozy na linii Drzonowo–[Gwda Wielka](https://adamzorib.github.io/gwda-wielka/) sypały iskrami. 1 sierpnia od tych iskier wybuchło 18 pożarów, a następnego dnia 23. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69985) Paliły się lasy i pola przy torach, mniej więcej raz na godzinę.
-
-Dwa lata później, o szóstej rano, zapaliło się w samej wsi. Spłonęły dwie stodoły i dwie obory. Zginęły koń, kilka krów i około stu sztuk drobiu. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71142)
 
 ### Zapisani bez pytania
 
 W marcu 1971 roku gazeta opisała rolników ze Stępienia. Włączono ich do spółki wodnej z siedzibą w Drzonowie, ale nikt z nimi wcześniej nie rozmawiał. Pisali do gazety, radia i ministerstwa. Po wyjaśnieniach zgodzili się płacić składki. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70786)
 
+### Pożar we wsi
+
+W sierpniu 1971 roku, o szóstej rano, zapaliło się w samej wsi. Spłonęły dwie stodoły i dwie obory. Zginęły koń, kilka krów i około stu sztuk drobiu. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71142)
+
 ### Pociąg o 4.36
 
-W grudniu 1971 roku na trasie ze Szczecinka do Słupska trwały roboty i poranny pociąg często się spóźniał. Jeździli nim ludzie do pracy i uczniowie do szkół. Gazeta zapowiedziała, że od poniedziałku 20 grudnia będzie wyjeżdżał ze Szczecinka dwadzieścia minut wcześniej. Z Drzonowa miał odjeżdżać o 4.36. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71470) Stacja leży półtora kilometra od wsi. [74](https://commons.wikimedia.org/wiki/File:Drzonowo_Stacja_2_20160927_ubt.jpg) O tym samym pociągu piszą kroniki [Gwdy Małej](https://adamzorib.github.io/gwda-mala/#iskry) i [Białego Boru](https://adamzorib.github.io/bialy-bor/#pociag1971).
+W grudniu 1971 roku na trasie ze Szczecinka do Słupska trwały roboty i poranny pociąg często się spóźniał. Jeździli nim ludzie do pracy i uczniowie do szkół. Gazeta zapowiedziała, że od poniedziałku 20 grudnia będzie wyjeżdżał ze Szczecinka dwadzieścia minut wcześniej. Z Drzonowa miał odjeżdżać o 4.36. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71470) O tym samym pociągu piszą kroniki [Gwdy Małej](https://adamzorib.github.io/gwda-mala/#iskry) i [Białego Boru](https://adamzorib.github.io/bialy-bor/#pociag1971).
 
 ### Kościół za kaplicę
 
-Według kroniki kościelnej dawny ewangelicki kościół należał po wojnie do prawosławnych. Katolicy dostali go w zamian za kaplicę na cmentarzu. Po remoncie poświęcono go 14 września 1974 roku. [11](http://poewangelicku.pl/przewodnik/dziedzictwo/drzonowo.html) Dokumentu z tamtych lat nie widzieliśmy.
+Według kroniki kościelnej dawny ewangelicki kościół należał po wojnie do prawosławnych. Katolicy dostali go w zamian za kaplicę na cmentarzu. Po remoncie poświęcono go 14 września 1974 roku. [11](http://poewangelicku.pl/przewodnik/dziedzictwo/drzonowo.html) Dokumentu o tej zamianie nie widzieliśmy. W 1989 roku powstała tu parafia Krzyża Świętego. [11](http://poewangelicku.pl/przewodnik/dziedzictwo/drzonowo.html)
 
 ### Trzy tysiące siedemset metrów w dół
 
@@ -404,13 +414,15 @@ W 1989 roku do szkoły przyjechali pisarze i malarze z grupy GAL. Spotkali s
 
 W końcu wzięto się do roboty. Po drodze zepsuła się koparka. 11 czerwca woda wróciła, a dyrektor zakładu napisał do gazety: „serdecznie przepraszam wszystkich mieszkańców Drzonowa”. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3427)
 
-Z lekarzem też było trudno. W 1986 roku punkt felczerski w Drzonowie od kilku miesięcy nie działał. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3470) Trzy lata później gabinety lekarza i dentysty stały puste, bo nikt nie chciał dojeżdżać. „Ludzie jeżdżą więc do nich”, pisała gazeta. W całej gminie było wtedy „półtora lekarza”: jeden na cały etat i jeden na pół. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3979)
-
 ### Nowy dach
 
 W styczniu 1986 roku gazeta opisała świetlice i sale wiejskie w gminie Biały Bór. Trzy lata wcześniej sprawdzono trzynaście takich miejsc i wynik „nie był budujący”. Potem zaczęły się remonty. W Drzonowie wymieniono dach, odnowiono budynek z zewnątrz i zrobiono potrzebne prace elektryczne. Czy była to świetlica, czy sala wiejska, gazeta nie napisała jasno. Pieniądze na takie remonty dawał Fundusz Rozwoju Kultury, utworzony w 1982 roku. Gazeta chwaliła, że zrobiono wiele, „ale nie wszystko”. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3531)
 
-### Starsza niż wieś?
+### Brakuje lekarza
+
+W listopadzie 1986 roku punkt felczerski w Drzonowie nie działał już od kilku miesięcy. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3470) Trzy lata później gabinety lekarza i dentysty stały puste, bo nikt nie chciał dojeżdżać. „Ludzie jeżdżą więc do nich”, pisała gazeta. W całej gminie było wtedy „półtora lekarza”: jeden na cały etat i jeden na pół. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3979)
+
+### Figura na ołtarzu
 
 W kościele w Drzonowie jest na ołtarzu figura Chrystusa na krzyżu. W wykazie zabytków nazwano ją późnoromańską. Do rejestru wpisano ją 10 marca 1998 roku. [81](https://bip.bialybor.com.pl/dokumenty/3211) Późnoromańskie są zwykle rzeźby z XIII wieku. Jeśli to prawda, figura jest starsza niż pierwszy dokument wsi i o kilkaset lat starsza niż dzisiejszy kościół.
 
@@ -433,6 +445,8 @@ Jezioro leży tuż za dawnym dworem. Fot. Torrosbak, 15 września 2025, Wikimedi
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **13 XII 1378** — Przywilej na 60 włók dla rodziny Zcenge. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**1411** — Według książki z 1976 roku wieś palą pomorscy rycerze. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg)
 
 **29 VIII 1438** — List w sprawie spadku po Michelu Parchelynie. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -476,17 +490,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **20 IV 1896** — Sąd odbiera Paulowi Hartwigowi zarząd majątkiem. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_146_257709)
 
-**19 VI 1896** — Leśniczy szuka panny do dzieci. Listy na pocztę w Schönau. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_142_257705/page/n6)
-
 **3 XI 1898** — Awantura na wyborach w Chojnicach. [38](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
 
 **VII 1900** — Pastor Pietsch prosi czytelników gazety o pomoc dla chorego. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4FUSSTCUTPXRK4YUS6TL75ZCVZJ4EQDU?issuepage=4)
 
 **XII 1902** — Srebrny medal dla Hasemanna za 48 lat służby. [87](https://archive.org/details/pbc.gda.pl.X_533_2_1902_nr302/page/n8)
-
-**III 1905** — Z Berlina można już zadzwonić do Schönau. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G4BGT3BIZIP62DS6UJ2ANMJRGBXT2F2D?issuepage=5)
-
-**11 XI 1906** — Członkowie rozwiązują kasę oszczędności i pożyczek. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BJQHCXRY4AWDTEVRKQBJQ36A3LOWSOIU?issuepage=29)
 
 **22 XI 1906** — Wypadek pociągu z robotnikami na stacji. Gazeta pisze raz o dwóch zabitych, raz o jednym. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1) [109](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592499/page/n0)
 
@@ -498,17 +506,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **15 IX 1913** — Zapowiedziany dzień sprzedaży działek z majątku. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W74HGFUUL6BKZNMS5TK4RXEYZOVWFRK2?issuepage=10)
 
-**XI 1913** — Gazeta pisze, że resztę majątku Schönau kupił Hohmann. To była przedwczesna wiadomość. [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_269_168515/page/n5)
-
-**25 XI 1913** — Gazeta prostuje: resztę majątku kupił Stübs z Kołobrzegu. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZZUXYNCOSM5SW7TRHFWCF4NFXOHAWQY?issuepage=7)
+**25 XI 1913** — Gazeta podaje, że resztę majątku kupił Stübs z Kołobrzegu. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZZUXYNCOSM5SW7TRHFWCF4NFXOHAWQY?issuepage=7)
 
 **V 1914** — Jeden przypadek ospy wśród robotników z Galicji w Karlshofie. [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_112_168661/page/n4)
 
 **23 X 1914** — Hans Pietsch, najpewniej syn pastora, ciężko ranny w Belgii. Wkrótce umiera. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2HRY5TM3XVLBHMK2QRMTK2PG57IRHN3F?issuepage=4)
 
 **1914–1919** — Listy strat z wojny. Przy 8 nazwiskach słowo „nie żyje”. [108](https://doi.org/10.5281/zenodo.18330751)
-
-**1915** — Robotnik z Karlshofu dostaje dwa tygodnie więzienia, bo odszedł bez zgody urzędu. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_115_168997/page/n5)
 
 **23 VI 1916** — Wyznaczona licytacja 680 hektarów w Schönau. [130](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_142_169778/page/n7)
 
@@ -517,6 +521,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **V 1928** — Gazeta pisze, że Stübs sprzedał majątek bankowi osadniczemu. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HXOH5CQUYPSJPPRQIHTPGFECGP5UCSKQ?issuepage=52)
 
 **1932** — Podział majątku na 40 gospodarstw. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg)
+
+**1934** — Na wschód od wsi powstają schrony Wału Pomorskiego. [50](https://web.archive.org/web/20090601063305/http://pkeu_miastko.republika.pl/pkeu/DANE/drzonowo.htm)
 
 **3 IX 1934** — Statut wspólnej gorzelni. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U6WHRDIBU7GUAUPIFLPO57OG7PIZM4JJ?issuepage=16)
 
@@ -542,8 +548,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VIII 1971** — Płoną dwie stodoły i dwie obory. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71142)
 
-**19 XII 1971** — Gazeta zapowiada, że poranny pociąg pojedzie wcześniej. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71470)
-
 **14 IX 1974** — Poświęcenie kościoła po remoncie. [11](http://poewangelicku.pl/przewodnik/dziedzictwo/drzonowo.html)
 
 **1977** — Otwór badawczy o głębokości 3716 metrów. [68](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0161objasnienia.pdf)
@@ -551,8 +555,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XI 1982** — Wiecha na nowej części szkoły. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3698)
 
 **VI 1985** — Po dziesiątkach awarii wraca woda. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3427)
-
-**I 1986** — Gazeta pisze o nowym dachu na świetlicy albo sali wiejskiej. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3531)
 
 **1989** — Powstaje parafia Krzyża Świętego. [11](http://poewangelicku.pl/przewodnik/dziedzictwo/drzonowo.html)
 
@@ -583,12 +585,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 ### Imiona i nazwiska
 
-**Johann Jacob Reichnow** — pastor od 1652 roku
-
-**Erich Weiss** — właściciel Schönwalde w 1903 roku
-
-**Schüler** — sprzedawca ptaków z Fernheide
-
 **Herman Zcenge** — pierwszy znany właściciel, 1378 rok
 
 **Kuneke Zcenger** — krewny Hermana, ojciec obdarowanych dzieci
@@ -598,6 +594,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Claus Parchelyn** — krawiec spod Białogardu, ojciec Michela
 
 **Hennig Hertzberg** — właściciel w 1570 roku
+
+**Johann Jacob Reichnow** — pastor od 1652 roku
 
 **Johann Peter Eckhardi** — pastor do 1737 roku
 
@@ -613,6 +611,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Carl Hartwig** — właściciel folwarku Karlshof
 
+**Schüler** — sprzedawca ptaków z Fernheide
+
+**Erich Weiss** — właściciel Schönwalde w 1903 roku
+
 **Hasemann** — nadzorca robotników, służył we dworze 48 lat
 
 **Buttke** — nauczyciel z Dyminka
@@ -627,7 +629,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Bronisław Sulima** — nocny strażnik, zginął w 1967 roku
 
-**Henryk Mielczarek** — listonosz
+**Henryk Mielczarek** — tak gazeta nazwała listonosza w 1967 roku, pewnie pomyłka
 
 ### Gdzie szukać śladów rodziny?
 
