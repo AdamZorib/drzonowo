@@ -110,7 +110,7 @@ Franz Steindorf, 23 lata. Mówił, że urodził się gdzie indziej, ale lista po
 
 ### Nowy folwark, nowa nazwa
 
-W 1847 roku na polach dóbr powstał nowy folwark. Urząd zgodził się, by nazwać go Schönwalde. [19](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=320) Po wojnie dostał nazwę Dąbrówka. [52](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120) Osobno leżały Karlshof i Dohnrey. W grudniu 1867 roku we wsi, we dworze i na folwarkach mieszkało razem 377 osób. Cztery lata później było ich 359. Prawie wszyscy byli ewangelikami, katolików było pięcioro. [76](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504)
+W 1847 roku na polach dóbr powstał nowy folwark. Urząd zgodził się, by nazwać go Schönwalde. [19](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=320) Po wojnie dostał nazwę Dąbrówka. [52](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406120) Osobno leżały Karlshof i Dohnrey. Na początku 1862 roku ogłoszono, że Dohnrey i Dyminek przechodzą spod sądu w Białym Borze pod sąd w Czarnem. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NHN37U4LRRS6RBIF7KHUOKGAIC4KWUFD?issuepage=6) W grudniu 1867 roku we wsi, we dworze i na folwarkach mieszkało razem 377 osób. Cztery lata później było ich 359. Prawie wszyscy byli ewangelikami, katolików było pięcioro. [76](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504)
 
 ### Bernhard Manske
 
@@ -1087,6 +1087,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 125. [Szkoła Podstawowa im. Juliana Tuwima w Drzonowie: „O nas”](https://szkoladrzonowo.eu/O_NAS.html) · PL  
    Szkoła zbiorcza dla dzieci z okolicznych wsi. O początku roku szkolnego 2026/27 na stronie „Aktualności”. — Sprawdzono ze źródłem · XII 2026
+
+126. [Justiz-Ministerialblatt, 3 I 1862](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NHN37U4LRRS6RBIF7KHUOKGAIC4KWUFD?issuepage=6) · DE  
+   S. 6: „Demmin und Dohnerey” przechodzą z sądu w Białym Borze do sądu w Czarnem. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
