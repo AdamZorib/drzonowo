@@ -86,14 +86,6 @@ Nagłówek tabeli i wiersz wsi. Kościół luterański, macierzysty dla Dyminka
 
 Mieszkańcy osady Wehnershof należeli do tej samej parafii. W 1818 roku kilku gospodarzy zbudowało sobie własny kościół, mały i drewniany. Kronikarz zapisał, że zrobili to „mimo protestu pastora ze Schönau”. [10](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n271/mode/1up) Tym pastorem był pewnie Otto Grützmacher, powołany około 1812 roku. [90](https://archive.org/details/familiengeschichtliche-blatter-jg-18) Dziś to [Międzybórz](https://adamzorib.github.io/miedzyborz/).
 
-### Ułan o dwóch miejscach urodzenia
-
-28 lutego 1843 roku z garnizonu w Gryficach zniknął ułan Franz Steindorf. Służył cztery miesiące. Mówił, że urodził się w Schönebeck. Lista poborowa podawała Schönau. Szukano człowieka o jasnych włosach, z dużym zakrzywionym nosem i lekkim seplenieniem. [18](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158) Czy go znaleziono, nie wiemy.
-
-![List gończy za ułanem](assets/dezerter1843.webp)
-
-Franz Steindorf, 23 lata. Mówił, że urodził się gdzie indziej, ale lista poborowa wskazała Schönau. [18](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158)
-
 ### Drzewa pana von Deminskiego
 
 W 1821 roku dobra w Schönau miał pan von Deminski. 31 sierpnia przyszła tu na piechotę cała szkoła z [Białego Boru](https://adamzorib.github.io/bialy-bor/#powrot1821). Dzieci czekały na swojego pastora, który wracał z podróży. Von Deminski pozwolił im jeść wiśnie ze swoich drzew, a niektórym dał obiad. Czujki wypatrywały powozu. Kiedy się pokazał, pobiegły z powrotem do wsi. Pastora przywitano śpiewem i wiankami z kwiatów. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HHN5LDRXQ2SLVPIPQGNDMXMU4RYQMSYY?issuepage=9)
@@ -107,6 +99,14 @@ Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [103](https://
 ### Na koszt następcy tronu
 
 Friedrich von Greiffenberg urodził się w Drzonowie i uczył w gimnazjum w Chojnicach. W 1838 roku miał szesnaście lat. Szkoła ogłosiła, że od kilku lat w całości utrzymuje go następca tronu, późniejszy król Fryderyk Wilhelm IV. [99](https://archive.org/details/kpbc.umk.pl.534_konitz_programmwomit_1838_001_211290/page/n54) [100](https://archive.org/details/kpbc.umk.pl.534_konitz_programmwomit_1838_001_211290/page/n47) Dlaczego właśnie jego, nie wyjaśniła.
+
+### Ułan o dwóch miejscach urodzenia
+
+28 lutego 1843 roku z garnizonu w Gryficach zniknął ułan Franz Steindorf. Służył cztery miesiące. Mówił, że urodził się w Schönebeck. Lista poborowa podawała Schönau. Szukano człowieka o jasnych włosach, z dużym zakrzywionym nosem i lekkim seplenieniem. [18](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158) Czy go znaleziono, nie wiemy.
+
+![List gończy za ułanem](assets/dezerter1843.webp)
+
+Franz Steindorf, 23 lata. Mówił, że urodził się gdzie indziej, ale lista poborowa wskazała Schönau. [18](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158)
 
 ### Nowy folwark, nowa nazwa
 
@@ -192,13 +192,13 @@ We dworze Hartwigów był nadzorca robotników, Hasemann. Pod koniec 1902 roku 
 
 Lista nagrodzonych w gazecie z Gdańska, 27 grudnia 1902 roku. [87](https://archive.org/details/pbc.gda.pl.X_533_2_1902_nr302/page/n8)
 
-### Dwieście trzydzieści dwie świnie
-
-W 1903 roku książka adresowa policzyła zwierzęta w okolicznych majątkach. Schönwalde miało wtedy innego właściciela, doktora Ericha Weissa. Trzymał 21 koni, 76 sztuk bydła i 232 świnie. Karlshof miał osobno 92 owce. W samym Schönau działała gorzelnia na parę. [39](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up)
-
 ### Ptaki po czternaście marek
 
 W 1898 roku pan Schüler z pobliskiego Fernheide ogłaszał się w gazecie. Sprzedawał ozdobne ptaki, czternaście marek za parę. [35](https://www.digitale-sammlungen.de/de/view/bsb11855493?page=434)
+
+### Dwieście trzydzieści dwie świnie
+
+W 1903 roku książka adresowa policzyła zwierzęta w okolicznych majątkach. Schönwalde miało wtedy innego właściciela, doktora Ericha Weissa. Trzymał 21 koni, 76 sztuk bydła i 232 świnie. Karlshof miał osobno 92 owce. W samym Schönau działała gorzelnia na parę. [39](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up)
 
 ### „Jak pan mógł?!”
 
@@ -370,6 +370,14 @@ W 1982 roku dzieci uczyły się w trzech różnych budynkach. Najmłodsze dow
 
 W 1989 roku do szkoły przyjechali pisarze i malarze z grupy GAL. Spotkali się z dziećmi za darmo. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/4009)
 
+### Kościół za kaplicę
+
+Według kroniki kościelnej dawny ewangelicki kościół należał po wojnie do prawosławnych. Katolicy dostali go w zamian za kaplicę na cmentarzu. Po remoncie poświęcono go 14 września 1974 roku. [11](http://poewangelicku.pl/przewodnik/dziedzictwo/drzonowo.html) Dokumentu z tamtych lat nie widzieliśmy.
+
+### Trzy tysiące siedemset metrów w dół
+
+W 1977 roku wywiercono koło Drzonowa otwór badawczy. Miał 3716 metrów głębokości i sięgnął skał sprzed około trzystu milionów lat. [68](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0161objasnienia.pdf)
+
 ### „Człowiek tylko odkręci kurek”
 
 „Miało być tak: człowiek tylko odkręci kurek”, zatytułował swój reportaż dziennikarz „Głosu Pomorza”. Był czerwiec 1985 roku i Drzonowo po raz kolejny nie miało wody. Rury miały leżeć 1,6 metra pod ziemią. Wykonawca położył je na 1,2 metra, miejscami jeszcze płycej. W samym kwietniu i maju naprawiano je 21 razy. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3427)
@@ -377,14 +385,6 @@ W 1989 roku do szkoły przyjechali pisarze i malarze z grupy GAL. Spotkali s
 W końcu wzięto się do roboty. Po drodze zepsuła się koparka. 11 czerwca woda wróciła, a dyrektor zakładu napisał do gazety: „serdecznie przepraszam wszystkich mieszkańców Drzonowa”. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3427)
 
 Z lekarzem też było trudno. W 1986 roku punkt felczerski w Drzonowie od kilku miesięcy nie działał. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3470) Trzy lata później gabinety lekarza i dentysty stały puste, bo nikt nie chciał dojeżdżać. „Ludzie jeżdżą więc do nich”, pisała gazeta. W całej gminie było wtedy „półtora lekarza”: jeden na cały etat i jeden na pół. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3979)
-
-### Trzy tysiące siedemset metrów w dół
-
-W 1977 roku wywiercono koło Drzonowa otwór badawczy. Miał 3716 metrów głębokości i sięgnął skał sprzed około trzystu milionów lat. [68](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0161objasnienia.pdf)
-
-### Kościół za kaplicę
-
-Według kroniki kościelnej dawny ewangelicki kościół należał po wojnie do prawosławnych. Katolicy dostali go w zamian za kaplicę na cmentarzu. Po remoncie poświęcono go 14 września 1974 roku. [11](http://poewangelicku.pl/przewodnik/dziedzictwo/drzonowo.html) Dokumentu z tamtych lat nie widzieliśmy.
 
 ### Starsza niż wieś?
 
