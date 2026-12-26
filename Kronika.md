@@ -48,7 +48,7 @@ Rejestr podatkowy. Hennig Hertzberg ma folwark, a chłopi uprawiają 32 włóki
 
 ### Pastor przekracza granicę
 
-Około 1585 roku zbudowano nowy kościół i plebanię. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) Później do parafii doszły dwie filie. W 1638 roku stanął kościół w Dyminku. W 1683 roku drugi, w Dołgiem. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) Dołgie leżało już na Pomorzu. Pastor w drodze do części swoich wiernych przekraczał więc granicę państwa.
+Około 1585 roku zbudowano nowy kościół i plebanię. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) Później do parafii doszły dwie filie. W 1638 roku stanął kościół w Dyminku. W 1683 roku drugi, w Dołgiem. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) Dołgie leżało już na Pomorzu. [12](https://www.digitale-sammlungen.de/de/view/bsb10449712?page=163) Pastor w drodze do części swoich wiernych przekraczał więc granicę państwa.
 
 Jeszcze w 1793 roku z powodu tej jednej filii zasiadał w pomorskim zgromadzeniu duchownych w Szczecinku, choć mieszkał w Prusach Zachodnich. [15](https://www.digitale-sammlungen.de/de/view/bsb10429208?page=552)
 
