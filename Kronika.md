@@ -220,7 +220,7 @@ W maju 1914 roku gazeta napisała, że w Karlshofie wykryto czarną ospę. Ch
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 43 wpisy z miejscem Schönau w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Schönan. To 34 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 8 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [108](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1914 roku: Karl Kath. Z 1915 roku: Hermann Koglin, Hans Pietsch, Helmut Papenfuß, Karl Zell. Z 1916 roku: Paul Kuchenbecker, Paul Kunde, Max Schulz. [108](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Na listach z 1914 roku: Karl Kath. Z 1915 roku: Hermann Koglin, Hans Pietsch, Helmut Papenfuß, Karl Zell. Z 1916 roku: Paul Kuchenbecker, Paul Kunde, Max Schulz. Karl Kath z 1914 roku najpewniej przeżył. W styczniu 1916 roku podano, że wrócił. [108](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Hans Pietsch z 211. rezerwowego pułku piechoty był w styczniu 1915 roku na liście zaginionych. W październiku podano, że nie żyje. [108](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
