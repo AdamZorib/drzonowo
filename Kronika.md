@@ -186,11 +186,11 @@ W 1898 roku pan Schüler z pobliskiego Fernheide ogłaszał się w gazecie. 
 
 3 listopada 1898 roku w Chojnicach wybierano posła. Głosowało się wtedy jawnie. Nauczyciel Buttke z Dyminka oddał głos przeciw landratowi. Według skargi, która trafiła do sejmu, podbiegł do niego powiatowy inspektor szkolny Lettau, chwycił go za pierś i zapytał tak głośno, że słyszeli wszyscy dookoła: „Jak pan mógł głosować na Hilgendorffa?!”. Jednym ze świadków był Hartwig ze Schönwalde. [38](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22) Skargę pisała przegrana strona, więc drugiej wersji nie znamy.
 
-### Prośba pastora Pischa
+### Prośba pastora Pietscha
 
-W lipcu 1900 roku pastor Pisch napisał do berlińskiej gazety dla ewangelików. Prosił o pomoc dla człowieka ze swojej parafii. W 1891 roku miał on wypadek. Złamał kręgosłup, nogi miał bezwładne i od tego czasu leżał w łóżku. Renty nie dostawał, a rodzice nie żyli. Mieszkał u szwagra, biednego robotnika. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4FUSSTCUTPXRK4YUS6TL75ZCVZJ4EQDU?issuepage=4)
+W lipcu 1900 roku pastor Pietsch napisał do berlińskiej gazety dla ewangelików. Wydrukowano go jako „Pischa”. Prosił o pomoc dla człowieka ze swojej parafii. W 1891 roku miał on wypadek. Złamał kręgosłup, nogi miał bezwładne i od tego czasu leżał w łóżku. Renty nie dostawał, a rodzice nie żyli. Mieszkał u szwagra, biednego robotnika. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4FUSSTCUTPXRK4YUS6TL75ZCVZJ4EQDU?issuepage=4)
 
-Niecałe trzy tygodnie później pastor podziękował czytelnikom. Wydrukowano spis darów, najczęściej po kilka marek. Radość chorego „była wzruszająca”, napisał Pisch. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FUG3RR5ULP4JUYIZOJIG2OGAYZNJ3DIM?issuepage=4)
+Niecałe trzy tygodnie później pastor podziękował czytelnikom. Wydrukowano spis darów, najczęściej po kilka marek. Radość chorego „była wzruszająca”, napisał pastor. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FUG3RR5ULP4JUYIZOJIG2OGAYZNJ3DIM?issuepage=4)
 
 ### Czterdzieści osiem lat
 
@@ -207,6 +207,14 @@ W 1903 roku książka adresowa policzyła zwierzęta w okolicznych majątkach
 ### Trzy minuty za markę
 
 W marcu 1905 roku berlińska gazeta podała, dokąd można już dzwonić z Berlina. Na krótkiej liście było Schönau w powiecie człuchowskim. Zwykła rozmowa do trzech minut kosztowała markę. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G4BGT3BIZIP62DS6UJ2ANMJRGBXT2F2D?issuepage=5) Kto miał we wsi telefon, gazeta nie napisała.
+
+### Koniec kasy
+
+We wsi działała kasa oszczędności i pożyczek. 11 listopada 1906 roku członkowie postanowili ją rozwiązać. Jej sprawy mieli zamknąć pastor Pietsch i gospodarz Röder. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BJQHCXRY4AWDTEVRKQBJQ36A3LOWSOIU?issuepage=29) Kiedy powstała i dlaczego ją zamknięto, nie wiemy. Pastor Pietsch sześć lat wcześniej prosił o pomoc czytelników gazety. W pierwszej wojnie światowej stracił jedynego syna. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2HRY5TM3XVLBHMK2QRMTK2PG57IRHN3F?issuepage=4)
+
+![Pastor i gospodarz zamykają kasę](assets/u_kasadrzonowo1906.webp)
+
+Członkowie rozwiązali kasę 11 listopada 1906 roku. Schönau to Drzonowo. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BJQHCXRY4AWDTEVRKQBJQ36A3LOWSOIU?issuepage=29)
 
 ### Czwartek, szósta wieczorem
 
@@ -299,6 +307,10 @@ Gazeta podaje, że majątek miał 3000 mórg. W 1913 roku Stübs kupił tylko 
 ### Koniec majątku
 
 W 1932 roku ziemię dworu podzielono na 40 gospodarstw dla osadników. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg) Na mapie z 1936 roku widać nowe zagrody przy drogach na południe od wsi. Stoją w równych odstępach. [46](https://maps.mapywig.org/) W 1933 roku gmina miała 394 mieszkańców, a w 1939 roku 495. To najwięcej ze wszystkich znanych nam liczb. [78](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg)
+
+### Wspólna gorzelnia
+
+3 września 1934 roku rolnicy uchwalili statut gorzelni w Schönau, czyli Drzonowie. Mieli razem robić spirytus ze swoich kartofli i zboża. Przewodniczył Bruno Wiechert z Karlshofu, a w zarządzie byli też Albert Krüger i Ewald Kathke. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U6WHRDIBU7GUAUPIFLPO57OG7PIZM4JJ?issuepage=16) W marcu 1937 roku uchwalono nowy statut. Resztki po pędzeniu miały wracać do członków. Kto oddał więcej surowca, ten dostawał ich więcej. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C2PZYG573N7D7XJ3N34AP7ZX2PGOCGJD?issuepage=28) Czy założyli ją nowi osadnicy, nie wiemy.
 
 ### Beton w polu
 
@@ -464,11 +476,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **3 XI 1898** — Awantura na wyborach w Chojnicach. [38](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
 
-**VII 1900** — Pastor Pisch prosi czytelników gazety o pomoc dla chorego. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4FUSSTCUTPXRK4YUS6TL75ZCVZJ4EQDU?issuepage=4)
+**VII 1900** — Pastor Pietsch prosi czytelników gazety o pomoc dla chorego. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4FUSSTCUTPXRK4YUS6TL75ZCVZJ4EQDU?issuepage=4)
 
 **XII 1902** — Srebrny medal dla Hasemanna za 48 lat służby. [87](https://archive.org/details/pbc.gda.pl.X_533_2_1902_nr302/page/n8)
 
 **III 1905** — Z Berlina można już zadzwonić do Schönau. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G4BGT3BIZIP62DS6UJ2ANMJRGBXT2F2D?issuepage=5)
+
+**11 XI 1906** — Członkowie rozwiązują kasę oszczędności i pożyczek. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BJQHCXRY4AWDTEVRKQBJQ36A3LOWSOIU?issuepage=29)
 
 **22 XI 1906** — Wypadek pociągu z robotnikami na stacji. Gazeta pisze raz o dwóch zabitych, raz o jednym. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494/page/n1) [109](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592499/page/n0)
 
@@ -497,6 +511,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **V 1928** — Gazeta pisze, że Stübs sprzedał majątek bankowi osadniczemu. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HXOH5CQUYPSJPPRQIHTPGFECGP5UCSKQ?issuepage=52)
 
 **1932** — Podział majątku na 40 gospodarstw. [5](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/baldenburg)
+
+**3 IX 1934** — Statut wspólnej gorzelni. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U6WHRDIBU7GUAUPIFLPO57OG7PIZM4JJ?issuepage=16)
 
 **11 VI 1943** — Rodzi się Helmut Domke, później fizyk i polityk. [86](https://de.wikipedia.org/wiki/Helmut_Domke_(Politiker))
 
@@ -1090,6 +1106,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 126. [Justiz-Ministerialblatt, 3 I 1862](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NHN37U4LRRS6RBIF7KHUOKGAIC4KWUFD?issuepage=6) · DE  
    S. 6: „Demmin und Dohnerey” przechodzą z sądu w Białym Borze do sądu w Czarnem. — Odczyt ze skanu · XII 2026
+
+127. [Deutscher Reichsanzeiger, 4 XII 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BJQHCXRY4AWDTEVRKQBJQ36A3LOWSOIU?issuepage=29) · DE  
+   S. 29, rejestr spółdzielni sądu w Białym Borze, 28 XI 1906: kasa ze Schönau rozwiązana 11 XI 1906. — Odczyt ze skanu · XII 2026
+
+128. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 19 X 1934](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U6WHRDIBU7GUAUPIFLPO57OG7PIZM4JJ?issuepage=16) · DE  
+   S. 16, rejestr spółdzielni sądu w Białym Borze, 15 X 1934: „Brennereigenossenschaft Schönau”, statut z 3 IX 1934. — Odczyt ze skanu · XII 2026
+
+129. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 8 VII 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C2PZYG573N7D7XJ3N34AP7ZX2PGOCGJD?issuepage=28) · DE  
+   S. 28, rejestr spółdzielni sądu w Białym Borze, 14 VI 1937: nowy statut gorzelni z 31 III 1937. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
