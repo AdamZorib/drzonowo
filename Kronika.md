@@ -22,6 +22,8 @@ Dziś na liście stanowisk archeologicznych jest w Drzonowie jedenaście miejsc
 
 13 grudnia 1378 roku, w dniu świętej Łucji, na zamku w [Człuchowie](https://adamzorib.github.io/czluchow/) wielki mistrz Winrich von Kniprode wydał [przywilej](https://adamzorib.github.io/czarne/slownik.html#przywilej). Dał 60 [włók](https://adamzorib.github.io/czarne/slownik.html#wloka) Hermanowi Zcenge i dzieciom jego krewnego Kunekego, który najpewniej już nie żył. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-122)
+
 Rodzina miała wystawiać na wojnę dwóch lekkozbrojnych. Miała też pomagać przy zamkach. Wielki mistrz przyznał, że ziemia jest tu słaba, i obniżył daninę. Od każdej obsadzonej włóki wystarczył jeden korzec owsa. Na znak, kto tu rządzi, trzeba było co roku na świętego Marcina oddać dwa funty wosku i dwa feniki. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ![Przywilej dla Hermana Zcenge](assets/przywilej1378.webp)
@@ -34,7 +36,9 @@ Niemieckie opracowanie z 1976 roku podaje, że w 1411 roku wieś z kościo�
 
 ### Kto dziedziczy po Michelu?
 
-W 1438 roku rada miejska w Białogardzie napisała do komtura w Człuchowie. We wsi Schonowe zmarł Michel Parchelyn. Rada poświadczyła, kto jest jego najbliższym krewnym: Claus Kartzeke. Ojciec zmarłego też miał na imię Claus. Był krawcem i pochodził spod Białogardu. Świadkowie przysięgli to z wyciągniętymi ramionami. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+W 1438 roku rada miejska w Białogardzie napisała do komtura w Człuchowie. We wsi Schonowe zmarł Michel Parchelyn. Rada poświadczyła, kto jest jego najbliższym krewnym: Claus Kartzeke, mieszczanin z Białogardu. Byli braćmi ciotecznymi, bo matka Clausa, Grete, była siostrą ojca zmarłego. Ten ojciec też miał na imię Claus, a nazywano go również „Claws scroder”, czyli Claus krawiec. Rodzina pochodziła ze wsi Damen koło Białogardu. Świadkowie przysięgli to z wyciągniętymi ramionami. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-177)
 
 List przetrwał w archiwum w Gdańsku. To najstarszy ślad zwykłego mieszkańca tej wsi, a przynajmniej kogoś, kto w niej umarł.
 
@@ -76,7 +80,7 @@ Grützmacher służył w Schönau do 1790 roku. Zaczynał za polskiego króla 
 
 ### Trzydzieści dymów
 
-W 1789 roku wieś miała 30 domów, trzy folwarki i trzech właścicieli. [14](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=349) W 1800 roku stanął nowy, drewniany kościół z osobną dzwonnicą. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) Około 1818 roku we wsi mieszkało 158 osób. [16](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=272)
+W 1789 roku wieś miała 30 domów, trzy folwarki i trzech właścicieli. [14](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=349) W 1800 roku stanął nowy, drewniany kościół z osobną dzwonnicą. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) Słownik wydany w 1823 roku podał tu 158 mieszkańców. [16](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=272)
 
 ![Trzydzieści dymów, trzech panów](assets/goldbeck1789.webp)
 
@@ -454,9 +458,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **ok. 1585** — Nowy kościół i plebania. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
 
-**1638** — Kościół w Dyminku. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
+**1638** — Staje kościół w Dyminku, filia parafii w Drzonowie. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
 
-**1683** — Kościół w Dołgiem, po drugiej stronie granicy. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
+**1683** — Staje kościół w Dołgiem na Pomorzu, druga filia parafii w Drzonowie. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
 
 **1737** — Pastorem zostaje Wilhelm Grützmacher. [11](http://poewangelicku.pl/przewodnik/dziedzictwo/drzonowo.html)
 
@@ -568,7 +572,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
-| ok. 1818 | 158 | Według słownika z 1823 roku. Co dokładnie policzono, nie podano. [16](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=272) |
+| 1823 | 158 | Według słownika z tego roku. Co dokładnie policzono, nie podano. [16](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=272) |
 | 1847 | 239 | 30 domów. [20](https://www.digitale-sammlungen.de/de/view/bsb11416183?page=944) |
 | 1864 | 340 | Wieś z dworem 220, Schönwalde 85, Karlshof 35. Druk z 1868 roku. [22](https://archive.org/details/bub_gb_cQMrAQAAMAAJ) |
 | 1867 | 377 | We wsi 41, na ziemi dworskiej 336. [76](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) |
@@ -589,7 +593,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Kuneke Zcenger** — krewny Hermana, ojciec obdarowanych dzieci
 
-**Michel Parchelyn** — zmarł we wsi przed 1438 rokiem
+**Michel Parchelyn** — zmarł we wsi najpóźniej w 1438 roku
 
 **Claus Parchelyn** — krawiec spod Białogardu, ojciec Michela
 
@@ -1129,4 +1133,4 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część drobnych druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Wiadomości o roku 1411, o dżumie i o procesach czarownic z 1638 roku znamy tylko z niemieckiej książki z 1976 roku. Okładka to fragment zdjęcia z 15 września 2025 roku, autor podpisuje się Torrosbak, Wikimedia Commons, licencja CC BY-SA 4.0. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część drobnych druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Wiadomości o roku 1411, o dżumie i o procesach czarownic z 1638 roku znamy tylko z niemieckiej książki z 1976 roku. Okładka to fragment zdjęcia z 15 września 2025 roku, autor podpisuje się Torrosbak, Wikimedia Commons, licencja CC BY-SA 4.0. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Drzonowa, w: Ziemia Czarne, https://adamzorib.github.io/drzonowo/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
