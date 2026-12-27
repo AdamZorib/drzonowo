@@ -106,7 +106,7 @@ Friedrich von Greiffenberg urodził się w Drzonowie i uczył w gimnazjum w 
 
 ### Ułan o dwóch miejscach urodzenia
 
-28 lutego 1843 roku z garnizonu w Gryficach zniknął ułan Franz Steindorf. Służył cztery miesiące. Mówił, że urodził się w Schönebeck. Lista poborowa podawała Schönau. Szukano człowieka o jasnych włosach, z dużym zakrzywionym nosem i lekkim seplenieniem. [18](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158) Czy go znaleziono, nie wiemy.
+28 lutego 1843 roku z garnizonu w Gryficach zniknął ułan Franz Steindorf. Służył cztery miesiące. Do wojska wzięto go w [Kołdowie](https://adamzorib.github.io/koldowo/#ulan1843). Mówił, że urodził się w Schönebeck. Lista poborowa podawała Schönau. Szukano człowieka o jasnych włosach, z dużym zakrzywionym nosem i lekkim seplenieniem. [18](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=158) Czy go znaleziono, nie wiemy.
 
 ![List gończy za ułanem](assets/dezerter1843.webp)
 
